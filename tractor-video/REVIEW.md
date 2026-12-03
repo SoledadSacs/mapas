@@ -14,6 +14,9 @@
 - **No se escuchó la voz.** La transcripción automática falló porque este entorno no tiene acceso a huggingface.co, así que la pronunciación de Kokoro (por ejemplo "Fordson", "Ferguson", "cardán", "PTO") no se verificó.
 - No hay música: requiere iniciar sesión en HeyGen (`npx hyperframes auth login`) para usar el catálogo. Efectos: barrido en cada cambio de capítulo e impacto grave en el vuelco.
 
+- Render: `renders/hitos-tractor-final.mp4` (5:29, 1080p). Audio medido, no escuchado: −15.6 LUFS integrados y pico verdadero de −1.4 dBTP, sin recortes. Se normalizó con ffmpeg loudnorm porque el render salía a −20.1 LUFS.
+- Voz de ElevenLabs lista (`tools/make_vo_el.py`, voz `TX3LPaxmHKxFdv7VOQHJ`, eleven_v3) pero no se generó: a la cuenta no le alcanzaban los créditos. Se entregó con Dora a pedido del usuario.
+
 ## Lo más débil y qué cambiaría
 - Hito 3: el giro del cardán se sugiere con rayas que avanzan; se lee como movimiento, pero no del todo como rotación.
 - Hito 2: el pistón y la biela suben y bajan rectos (la biela no oscila), una simplificación.

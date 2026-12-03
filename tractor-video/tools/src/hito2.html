@@ -43,11 +43,11 @@
             <g id="h2-pist">
               <path d="M1192 330 L1468 330 L1468 450 L1192 450 Z" class="w" fill="#6F7378" opacity="0"/>
               {{P("M1192 330 L1468 330 L1468 450 L1192 450 Z M1192 350 L1468 350 M1192 368 L1468 368 M1192 386 L1468 386")}}
-              {{P("M1330 410 L1330 720")}}
               <circle cx="1330" cy="410" r="12" fill="#2A231D" class="w" opacity="0"/>
             </g>
             {{P("M1100 720 L1100 960 L1560 960 L1560 720 L1480 720 M1180 720 L1100 720")}}
-            <g transform="translate(1330,850)"><g id="h2-crank">{{bbox(0,0,80)}}{{C(0,0,70)}}{{L(0,0,0,-60)}}</g></g>
+            <g transform="translate(1330,850)">{{C(0,0,105)}}<g id="h2-crank">{{L(0,0,0,-90, "d", 'style="stroke-width:9"')}}<circle cx="0" cy="-90" r="11" fill="#2A231D" class="w" opacity="0"/><circle cx="0" cy="0" r="9" fill="#2A231D" class="w" opacity="0"/></g></g>
+            {{P("M1330 410 L1330 760", "d", 'id="h2-rod" style="stroke-width:9"')}}
             <g id="h2-in">{{grains("h2-g2", 1205, 262, 250, 60, 7, seed=9, size=10)}}</g>
             <g id="h2-scr">{{"".join(L(x, y, x + (1 if i % 2 else -1) * 2, y + 50 + (i*13) % 40, "d", 'style="stroke:#A2502A;stroke-width:3"') for i, (x, y) in enumerate([(1186 + (i%2)*284 + ((i*7)%9 - 4), 270 + (i*37) % 400) for i in range(22)]))}}</g>
           </g>
@@ -155,8 +155,17 @@
     print("#h2-k3", @{h2e} + 1.4);
     draw("#h2-air", @{h2e} + 1.2, 3, 0, "none");
     wash("#h2-air", @{h2e} + 1.2, 0.5);
-    tl.fromTo("#h2-pist", { y: 0 }, { y: 220, duration: 0.55, ease: "sine.inOut", yoyo: true, repeat: 27 }, @{h2e} + 2.0);
-    spin("#h2-crank", @{h2e} + 2.0, 28 * 0.55, 14 * 360);
+    // biela-manivela: manivela r=90 en (1330,850), biela 350; el bulón sube y baja y la biela oscila
+    const pist = document.querySelector("#h2-pist"), rod = document.querySelector("#h2-rod"), crank = document.querySelector("#h2-crank");
+    const mech = { a: 0 };
+    const setMech = () => {
+      const a = mech.a * Math.PI / 180, r = 90, Lr = 350, sx = r * Math.sin(a), cy = r * Math.cos(a);
+      const pinY = 850 - (cy + Math.sqrt(Lr * Lr - sx * sx));
+      pist.setAttribute("transform", `translate(0,${(pinY - 410).toFixed(2)})`);
+      rod.setAttribute("d", `M1330 ${pinY.toFixed(2)} L${(1330 + sx).toFixed(2)} ${(850 - cy).toFixed(2)}`);
+      crank.setAttribute("transform", `rotate(${(mech.a % 360).toFixed(2)})`);
+    };
+    tl.fromTo(mech, { a: 0 }, { a: 14 * 360, duration: 28 * 0.55, ease: "none", onUpdate: setMech }, @{h2e} + 2.0);
     draw("#h2-g2 .grain", @{h2e} + 2.4, 0.3, 0.1);
     wash("#h2-g2 .w", @{h2e} + 2.4, 0.4, 0.9);
     // rayado

@@ -68,15 +68,27 @@
           <g transform="translate(1350,840) scale(.95)">{{tractor("h3-tc")}}</g>
           <g id="h3-shaft">
             {{P("M1184 728 L840 688 M1181 752 L837 712")}}
-            <g clip-path="url(#h3-shclip)"><g id="h3-str">{{"".join(L(800 + i*28, 760, 820 + i*28, 670, "s", 'style="stroke:#A2502A;stroke-width:5"') for i in range(28))}}</g></g>
+            <g clip-path="url(#h3-shclip)"><g id="h3-str">{{"".join(L(800 + i*28, 760, 850 + i*28, 670, "s", 'style="stroke:#A2502A;stroke-width:5"') for i in range(28))}}</g></g>
             <g id="h3-uj1">{{P("M1184 718 L1184 762 M1170 740 L1200 740", "d", 'style="stroke-width:7"')}}</g>
             <g id="h3-uj2">{{P("M840 678 L840 722 M826 700 L856 700", "d", 'style="stroke-width:7"')}}</g>
+          </g>
+          <!-- corte del eje: se ve girar -->
+          <g id="h3-xs">
+            {{P("M1010 706 L1010 560", "d", 'style="stroke-width:3;stroke-dasharray:.04 .03"')}}
+            <circle cx="1010" cy="470" r="86" fill="#EEE7D8" class="w" opacity="0"/>
+            {{C(1010, 470, 86, "d", 'style="stroke-width:6"')}}
+            <g transform="translate(1010,470)"><g id="h3-xr">
+              {{C(0, 0, 52)}}
+              {{P("M-52 0 L52 0 M0 -52 L0 52", "d", 'style="stroke-width:7"')}}
+              <circle cx="38" cy="-38" r="12" fill="#A2502A" class="w" opacity="0"/>
+            </g></g>
+            {{arc_arrow(1010, 470, 112, -150, -30, w=6)}}
           </g>
         </g>
       </svg>
       <p id="h3-c1" class="lbl" style="left:1210px;top:240px">Caja de cambios</p>
       <p id="h3-c2" class="t rust" style="left:250px;top:150px;font-size:96px">Toma de fuerza</p>
-      <p id="h3-c3" class="lbl" style="left:900px;top:600px">Eje cardán</p>
+      <p id="h3-c3" class="lbl" style="left:930px;top:752px">Eje cardán</p>
       <p id="h3-c4" class="lbl" style="left:300px;top:460px">Implemento</p>
       <p id="h3-s1" class="t" style="left:800px;top:900px;font-size:72px">Seco</p>
       <p id="h3-s2" class="t" style="left:800px;top:900px;font-size:72px;color:#EEE7D8">Mojado</p>
@@ -148,6 +160,9 @@
     tl.fromTo("#h3-str", { x: 0 }, { x: -28 * 24, duration: 0.3 * 24 * 1.2, ease: "none" }, G + 0.2);
     tl.fromTo("#h3-uj1, #h3-uj2", { scaleY: 1 }, { scaleY: -1, duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 47, transformOrigin: "50% 50%" }, G + 0.2);
     spin("#h3-fly", G + 0.2, @{h3i} - G - 0.2, 2400);
+    draw("#h3-xs .d", G + 0.3, 0.7, 0.05);
+    wash("#h3-xs .w", G + 0.5, 0.4);
+    tl.fromTo("#h3-xr", { attr: { transform: "rotate(0)" } }, { attr: { transform: "rotate(2400)" }, duration: @{h3i} - G - 0.2, ease: "none" }, G + 0.2);
     print("#h3-c3", G + 0.8);
     // seco · mojado · suelto
     wash("#h3-g1", @{h3h}, 0.3, 0.6);

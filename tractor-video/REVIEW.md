@@ -18,8 +18,8 @@
 - Voz de ElevenLabs lista (`tools/make_vo_el.py`, voz `TX3LPaxmHKxFdv7VOQHJ`, eleven_v3) pero no se generó: a la cuenta no le alcanzaban los créditos. Se entregó con Dora a pedido del usuario.
 
 ## Lo más débil y qué cambiaría
-- Hito 3: el giro del cardán se sugiere con rayas que avanzan; se lee como movimiento, pero no del todo como rotación.
-- Hito 2: el pistón y la biela suben y bajan rectos (la biela no oscila), una simplificación.
+- ~~Hito 3: el giro del cardán no se leía como rotación.~~ Corregido: corte transversal del eje con yugo y marca que giran, flecha de giro y rayas helicoidales.
+- ~~Hito 2: la biela no oscilaba.~~ Corregido: mecanismo biela-manivela real (manivela r=90, biela 350); el pistón sigue la cinemática y la biela oscila.
 - La voz sintética suena plana en un video de 5 minutos. Una voz de HeyGen o una grabación propia mejoraría mucho el resultado.
 
 ## Avisos que se mantienen

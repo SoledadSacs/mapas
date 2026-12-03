@@ -6,12 +6,19 @@ root = sys.argv[1]
 cfg = json.load(open(f"{root}/narration.json"))
 k = Kokoro("/root/.cache/hyperframes/tts/models/kokoro-v1.0.onnx", "/root/.cache/hyperframes/tts/voices/voices-v1.0.bin")
 LEAD, TAIL = 0.6, 0.8
+# Pronunciación: {"palabra": "fonemas IPA"}; reemplaza los fonemas por defecto de esa palabra.
+PRON = cfg.get("pron", {})
+def phon(text):
+    ph = k.tokenizer.phonemize(text, "es")
+    for w, ipa in PRON.items():
+        ph = ph.replace(k.tokenizer.phonemize(w, "es"), ipa)
+    return ph
 timing = {}
 for ch in cfg["chapters"]:
     parts, t, sr = [], LEAD, 24000
     lines = {}
     for lid, text in ch["lines"]:
-        a, sr = k.create(text, voice=cfg["voice"], speed=cfg["speed"], lang="es")
+        a, sr = k.create(phon(text), voice=cfg["voice"], speed=cfg["speed"], lang="es", is_phonemes=True)
         # recorta silencio al inicio y final
         nz = np.where(np.abs(a) > 0.01)[0]
         a = a[max(nz[0]-240,0): nz[-1]+480] if len(nz) else a

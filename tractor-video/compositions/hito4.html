@@ -26,7 +26,7 @@
     <svg class="fibre" viewBox="0 0 1920 1080"><filter id="hito4-fib"><feTurbulence type="fractalNoise" baseFrequency="0.9 0.06" numOctaves="3" seed="11"/><feColorMatrix values="0 0 0 0 0.35  0 0 0 0 0.28  0 0 0 0 0.2  0 0 0 0.9 0"/></filter><rect width="1920" height="1080" filter="url(#hito4-fib)"/></svg>
 
     <!-- A · cartel -->
-    <div id="h4-a" class="clip layer" data-start="0" data-duration="3.79" data-track-index="1">
+    <div id="h4-a" class="clip layer" data-start="0" data-duration="3.81" data-track-index="1">
       <p id="h4-n" class="num" style="left:230px;top:170px;font-size:700px">4</p>
       <p id="h4-t1" class="t" style="left:640px;top:330px;font-size:112px">La física<br>de la tracción</p>
       <p id="h4-t2" class="lbl" style="left:646px;top:590px;font-size:54px">y el suelo</p>
@@ -34,7 +34,7 @@
     </div>
 
     <!-- B · rueda de hierro -->
-    <div id="h4-b" class="clip layer" data-start="3.79" data-duration="22.2" data-track-index="1">
+    <div id="h4-b" class="clip layer" data-start="3.81" data-duration="22.2" data-track-index="1">
       <svg class="art" viewBox="0 0 1920 1080">
         <g filter="url(#hito4-wob)">
           <path d="M-20 880 L1940 880 L1940 1100 L-20 1100 Z" class="w" fill="#8A6844" opacity=".3" filter="url(#hito4-wash)"/>
@@ -66,7 +66,7 @@
     </div>
 
     <!-- C · neumático de baja presión -->
-    <div id="h4-c" class="clip layer" data-start="26.02" data-duration="20.6" data-track-index="1">
+    <div id="h4-c" class="clip layer" data-start="26.04" data-duration="20.6" data-track-index="1">
       <svg class="art" viewBox="0 0 1920 1080">
         <defs><clipPath id="h4-trclip"><rect x="1150" y="160" width="380" height="740"/></clipPath></defs>
         <g filter="url(#hito4-wob)">
@@ -115,7 +115,7 @@ const strike = (s, t, d = 0.45) => tl.fromTo(s, { scaleX: 0 }, { scaleX: 1, dura
 const out = (s, t, d = 0.4) => tl.to(s, { opacity: 0, duration: d, ease: "power2.in" }, t);
 const cam = (s, t, d, a, b) => tl.fromTo(s, a, { ...b, duration: d, ease: "sine.inOut" }, t);
 const spin = (s, t, d, deg) => tl.fromTo(s, { rotation: 0 }, { rotation: deg, duration: d, ease: "none", transformOrigin: "50% 50%" }, t);
-const DUR = 46.58;
+const DUR = 46.60;
 
     // A — cartel
     stamp("#h4-n", 0.02);
@@ -123,63 +123,63 @@ const DUR = 46.58;
     print("#h4-t2", 1.9, 0.6);
     draw("#h4-ul", 2.3, 0.6);
     // B — rueda de hierro que rueda
-    const B = 3.79;
+    const B = 3.81;
     draw("#h4-iw .d", B + 0.1, 1.4, 0.008);
     print("#h4-k1", B + 1.2);
-    const ROLL = 26.02 - B;
+    const ROLL = 26.04 - B;
     spin("#h4-iw", B + 1.2, ROLL - 1.2, 300);
     tl.fromTo("#h4-gm, #h4-dots", { x: 0 }, { x: -1360 * 0.83, duration: ROLL - 1.2, ease: "none" }, B + 1.2);
     // impactos
-    tl.fromTo("#h4-hit", { opacity: 0 }, { opacity: 1, duration: 0.06, yoyo: true, repeat: 41, ease: "none", repeatDelay: 0.16 }, 9.05 + 0.4);
-    tl.fromTo("#h4-iw", { y: 0 }, { y: -6, duration: 0.11, yoyo: true, repeat: 43, ease: "power2.out" }, 9.05 + 0.4);
-    draw("#h4-sgax", 9.05 + 0.5, 0.4);
-    draw("#h4-sg", 9.05 + 0.8, 3.6, 0, "none");
-    print("#h4-k2", 9.05 + 1.2);
+    tl.fromTo("#h4-hit", { opacity: 0 }, { opacity: 1, duration: 0.06, yoyo: true, repeat: 41, ease: "none", repeatDelay: 0.16 }, 9.08 + 0.4);
+    tl.fromTo("#h4-iw", { y: 0 }, { y: -6, duration: 0.11, yoyo: true, repeat: 43, ease: "power2.out" }, 9.08 + 0.4);
+    draw("#h4-sgax", 9.08 + 0.5, 0.4);
+    draw("#h4-sg", 9.08 + 0.8, 3.6, 0, "none");
+    print("#h4-k2", 9.08 + 1.2);
     // tornillos que se aflojan
-    draw("#h4-eng .d", 14.41, 1.0, 0.02);
-    wash("#h4-eng .w", 14.41 + 0.5, 0.6, 0.45);
-    print("#h4-k3", 14.41 + 0.6);
+    draw("#h4-eng .d", 14.44, 1.0, 0.02);
+    wash("#h4-eng .w", 14.44 + 0.5, 0.6, 0.45);
+    print("#h4-k3", 14.44 + 0.6);
     [0, 1, 2, 3, 4, 5].forEach((i) => {
-      tl.fromTo(`#h4-bolt${i}`, { rotation: 0, y: 0 }, { rotation: 24 + i * 9, y: -3, duration: 0.09, ease: "none", yoyo: true, repeat: 23, transformOrigin: "50% 50%" }, 14.41 + 1.4 + i * 0.35);
+      tl.fromTo(`#h4-bolt${i}`, { rotation: 0, y: 0 }, { rotation: 24 + i * 9, y: -3, duration: 0.09, ease: "none", yoyo: true, repeat: 23, transformOrigin: "50% 50%" }, 14.44 + 1.4 + i * 0.35);
     });
-    tl.to("#h4-bolt2", { y: 330, rotation: 200, duration: 0.8, ease: "power2.in", transformOrigin: "50% 50%" }, 14.41 + 4.0);
+    tl.to("#h4-bolt2", { y: 330, rotation: 200, duration: 0.8, ease: "power2.in", transformOrigin: "50% 50%" }, 14.44 + 4.0);
     // suelo compactado
-    tl.fromTo("#h4-comp", { opacity: 0 }, { opacity: 0.8, duration: 2.0, ease: "power1.inOut" }, 19.82 + 0.6);
-    tl.to("#h4-dots", { scaleY: 0.55, duration: 2.0, ease: "power1.inOut", transformOrigin: "50% 0%" }, 19.82 + 0.6);
-    print("#h4-k4", 19.82 + 1.4, 0.7);
-    cam("#h4-cam-s", 19.82 + 3.0, 26.02 - 19.82 - 3.0, { scale: 1.0 }, { scale: 1.08 });
-    stamp("#h4-est", 19.82 + 3.4);
+    tl.fromTo("#h4-comp", { opacity: 0 }, { opacity: 0.8, duration: 2.0, ease: "power1.inOut" }, 19.85 + 0.6);
+    tl.to("#h4-dots", { scaleY: 0.55, duration: 2.0, ease: "power1.inOut", transformOrigin: "50% 0%" }, 19.85 + 0.6);
+    print("#h4-k4", 19.85 + 1.4, 0.7);
+    cam("#h4-cam-s", 19.85 + 3.0, 26.04 - 19.85 - 3.0, { scale: 1.0 }, { scale: 1.08 });
+    stamp("#h4-est", 19.85 + 3.4);
     // C — neumático
-    const C = 26.02;
+    const C = 26.04;
     draw("#h4-tw .d", C + 0.1, 1.4, 0.008);
     wash("#h4-tw .w", C + 0.9, 0.6, 1);
     spin("#h4-tw", C + 1.2, DUR - C - 1.2, 260);
     draw("#h4-tread .d", C + 0.6, 0.6);
     wash("#h4-tread > .w", C + 0.8, 0.4, 0.9);
-    tl.fromTo("#h4-chev", { y: 0 }, { y: 640, duration: 37.33 - C - 1.0, ease: "none" }, C + 1.0);
+    tl.fromTo("#h4-chev", { y: 0 }, { y: 640, duration: 37.36 - C - 1.0, ease: "none" }, C + 1.0);
     print("#h4-c1", C + 1.4);
     [0, 1, 2, 3, 4, 5].forEach((i) => {
       tl.fromTo(`#h4-mb${i}`, { x: 0, opacity: 0 }, { x: i % 2 ? -150 : 150, opacity: 1, duration: 0.7, ease: "power2.out" }, C + 3.2 + i * 0.25);
     });
     print("#h4-c2", C + 3.8);
     // amortigua
-    tl.fromTo("#h4-bump-g", { x: 400 }, { x: -380, duration: 2.4, ease: "none" }, 32.29);
-    tl.fromTo("#h4-tsq", { scaleY: 1 }, { scaleY: 0.93, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 1, transformOrigin: "50% 100%" }, 32.29 + 0.95);
-    draw("#h4-sgax2", 32.29 + 0.1, 0.4);
-    draw("#h4-sg2", 32.29 + 0.4, 2.6, 0, "none");
-    print("#h4-c3", 32.29 + 0.8);
+    tl.fromTo("#h4-bump-g", { x: 400 }, { x: -380, duration: 2.4, ease: "none" }, 32.32);
+    tl.fromTo("#h4-tsq", { scaleY: 1 }, { scaleY: 0.93, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 1, transformOrigin: "50% 100%" }, 32.32 + 0.95);
+    draw("#h4-sgax2", 32.32 + 0.1, 0.4);
+    draw("#h4-sg2", 32.32 + 0.4, 2.6, 0, "none");
+    print("#h4-c3", 32.32 + 0.8);
     // huella
-    out("#h4-tread, #h4-c1, #h4-c2", 37.33, 0.35);
-    tl.fromTo("#h4-fp rect", { opacity: 0 }, { opacity: 0.85, duration: 0.25, stagger: 0.06 }, 37.33 + 0.5);
-    print("#h4-c4", 37.33 + 0.7);
-    tl.fromTo("#h4-fp ellipse", { opacity: 0, scale: 0.3 }, { opacity: 0.85, scale: 1, duration: 0.8, ease: "expo.out", transformOrigin: "50% 50%" }, 37.33 + 1.6);
-    print("#h4-c5", 37.33 + 1.9);
-    print("#h4-c6", 37.33 + 2.6, 0.7);
+    out("#h4-tread, #h4-c1, #h4-c2", 37.36, 0.35);
+    tl.fromTo("#h4-fp rect", { opacity: 0 }, { opacity: 0.85, duration: 0.25, stagger: 0.06 }, 37.36 + 0.5);
+    print("#h4-c4", 37.36 + 0.7);
+    tl.fromTo("#h4-fp ellipse", { opacity: 0, scale: 0.3 }, { opacity: 0.85, scale: 1, duration: 0.8, ease: "expo.out", transformOrigin: "50% 50%" }, 37.36 + 1.6);
+    print("#h4-c5", 37.36 + 1.9);
+    print("#h4-c6", 37.36 + 2.6, 0.7);
     // menos presión
-    draw("#h4-pa .d", 41.69 + 0.2, 0.5);
-    draw("#h4-pb .d", 41.69 + 0.9, 0.3, 0.06);
-    wash("#h4-loose", 41.69 + 1.6, 1.2, 0.7);
-    print("#h4-c7", 41.69 + 2.0, 0.7);
+    draw("#h4-pa .d", 41.72 + 0.2, 0.5);
+    draw("#h4-pb .d", 41.72 + 0.9, 0.3, 0.06);
+    wash("#h4-loose", 41.72 + 1.6, 1.2, 0.7);
+    print("#h4-c7", 41.72 + 2.0, 0.7);
     window.__timelines["hito4"] = tl;
   </script>
 </template>

@@ -55,271 +55,271 @@
   }
  },
  "hito1": {
-  "duration": 73.421,
+  "duration": 73.321,
   "lines": {
    "h1a": {
     "start": 0.6,
-    "end": 4.034,
+    "end": 3.984,
     "text": "Hito uno: el enganche de tres puntos, y el fin de los vuelcos."
    },
    "h1b": {
-    "start": 4.484,
-    "end": 11.16,
+    "start": 4.434,
+    "end": 11.11,
     "text": "En los tractores primitivos, como el Fordson clásico, el arado se tiraba desde un punto de anclaje trasero convencional."
    },
    "h1c": {
-    "start": 11.61,
-    "end": 14.025,
+    "start": 11.56,
+    "end": 13.975,
     "text": "Mientras la tierra cedía, todo funcionaba."
    },
    "h1d": {
-    "start": 14.475,
-    "end": 16.759,
+    "start": 14.425,
+    "end": 16.709,
     "text": "Pero el campo esconde piedras y raíces."
    },
    "h1e": {
-    "start": 17.209,
-    "end": 21.492,
+    "start": 17.159,
+    "end": 21.442,
     "text": "Si la cuchilla chocaba contra una de ellas, el suelo frenaba el arado en seco."
    },
    "h1f": {
-    "start": 21.942,
-    "end": 25.052,
+    "start": 21.892,
+    "end": 25.002,
     "text": "El motor, en cambio, seguía girando con todo su torque."
    },
    "h1g": {
-    "start": 25.502,
-    "end": 30.906,
+    "start": 25.452,
+    "end": 30.856,
     "text": "Las ruedas ya no podían avanzar, así que el tractor rotaba sobre sus propias ruedas traseras."
    },
    "h1h": {
-    "start": 31.356,
-    "end": 36.616,
+    "start": 31.306,
+    "end": 36.566,
     "text": "La parte delantera se levantaba, y la máquina caía encima del conductor en menos de un segundo."
    },
    "h1i": {
-    "start": 37.066,
-    "end": 40.479,
+    "start": 37.016,
+    "end": 40.429,
     "text": "No era un problema de potencia. Era un problema de geometría."
    },
    "h1j": {
-    "start": 40.929,
-    "end": 42.968,
+    "start": 40.879,
+    "end": 42.868,
     "text": "Harry Ferguson lo atacó justo ahí."
    },
    "h1k": {
-    "start": 43.418,
-    "end": 50.37,
+    "start": 43.318,
+    "end": 50.27,
     "text": "En lugar de arrastrar el arado como una cuerda, creó una geometría de tres puntos rígidos: dos brazos abajo y uno arriba."
    },
    "h1l": {
-    "start": 50.82,
-    "end": 52.785,
+    "start": 50.72,
+    "end": 52.685,
     "text": "Y la unió a un control hidráulico."
    },
    "h1m": {
-    "start": 53.235,
-    "end": 59.543,
+    "start": 53.135,
+    "end": 59.443,
     "text": "Con este sistema, cuanto más resistencia opone la tierra, más peso transfiere hacia abajo, sobre el eje trasero."
    },
    "h1n": {
-    "start": 59.993,
-    "end": 61.982,
+    "start": 59.893,
+    "end": 61.882,
     "text": "Más peso significa más agarre."
    },
    "h1o": {
-    "start": 62.432,
-    "end": 67.832,
+    "start": 62.332,
+    "end": 67.733,
     "text": "Y si el arado se traba, el hidráulico levanta la carga automáticamente para liberar la tensión."
    },
    "h1p": {
-    "start": 68.282,
-    "end": 72.171,
+    "start": 68.183,
+    "end": 72.071,
     "text": "La misma fuerza que antes volcaba el tractor, ahora lo pegaba al suelo."
    }
   }
  },
  "hito2": {
-  "duration": 72.987,
+  "duration": 72.962,
   "lines": {
    "h2a": {
     "start": 0.6,
-    "end": 2.789,
+    "end": 2.764,
     "text": "Hito dos: la supervivencia del motor."
    },
    "h2b": {
-    "start": 3.239,
-    "end": 7.814,
+    "start": 3.214,
+    "end": 7.789,
     "text": "Uno pensaría que el enemigo de un motor agrícola es la carga de trabajo. No lo era."
    },
    "h2c": {
-    "start": 8.264,
-    "end": 10.253,
+    "start": 8.239,
+    "end": 10.229,
     "text": "El enemigo mortal era el polvo."
    },
    "h2d": {
-    "start": 10.703,
-    "end": 16.383,
+    "start": 10.678,
+    "end": 16.358,
     "text": "La tierra del campo lleva sílice microscópica: granos minerales diminutos, duros y afilados."
    },
    "h2e": {
-    "start": 16.833,
-    "end": 22.021,
+    "start": 16.808,
+    "end": 21.996,
     "text": "Al entrar al motor, esa sílice actuaba como pasta de lijar dentro de las cámaras de combustión."
    },
    "h2f": {
-    "start": 22.471,
-    "end": 26.156,
+    "start": 22.446,
+    "end": 26.131,
     "text": "Cada subida y bajada del pistón rayaba un poco más el cilindro."
    },
    "h2g": {
-    "start": 26.606,
-    "end": 32.467,
+    "start": 26.581,
+    "end": 32.442,
     "text": "Los primeros motores a gasolina o queroseno perdían compresión en pocas semanas de cosecha intensa."
    },
    "h2h": {
-    "start": 32.917,
-    "end": 35.651,
+    "start": 32.892,
+    "end": 35.626,
     "text": "La solución llegó con dos cambios simultáneos."
    },
    "h2i": {
-    "start": 36.101,
-    "end": 39.023,
+    "start": 36.076,
+    "end": 38.998,
     "text": "Primero: el diésel industrial de bajas revoluciones."
    },
    "h2j": {
-    "start": 39.473,
-    "end": 45.762,
+    "start": 39.448,
+    "end": 45.737,
     "text": "Menos revoluciones significan menos ciclos de desgaste por minuto. Y el diésel entrega un torque sostenido."
    },
    "h2k": {
-    "start": 46.212,
-    "end": 47.877,
+    "start": 46.187,
+    "end": 47.852,
     "text": "Segundo: los filtros de aire."
    },
    "h2l": {
-    "start": 48.327,
-    "end": 54.48,
+    "start": 48.302,
+    "end": 54.455,
     "text": "En un filtro ciclónico, el aire entra girando y las partículas pesadas salen despedidas contra las paredes."
    },
    "h2m": {
-    "start": 54.93,
-    "end": 60.219,
+    "start": 54.905,
+    "end": 60.195,
     "text": "En un filtro en baño de aceite, el aire choca contra el aceite, y el polvo se queda atrapado en él."
    },
    "h2n": {
-    "start": 60.669,
-    "end": 68.578,
+    "start": 60.645,
+    "end": 68.553,
     "text": "Estos filtros eran capaces de atrapar el noventa y nueve por ciento de las partículas abrasivas antes de que rozaran un solo cilindro."
    },
    "h2o": {
-    "start": 69.028,
-    "end": 71.737,
+    "start": 69.003,
+    "end": 71.712,
     "text": "El motor dejó de morir por el aire que respiraba."
    }
   }
  },
  "hito3": {
-  "duration": 53.756,
+  "duration": 53.731,
   "lines": {
    "h3a": {
     "start": 0.6,
-    "end": 3.835,
+    "end": 3.81,
     "text": "Hito tres: la toma de fuerza, y la transferencia de torque."
    },
    "h3b": {
-    "start": 4.285,
-    "end": 9.089,
+    "start": 4.26,
+    "end": 9.064,
     "text": "Al principio, si querías mover una trilladora o una segadora, tenías dos opciones."
    },
    "h3c": {
-    "start": 9.539,
-    "end": 14.477,
+    "start": 9.514,
+    "end": 14.452,
     "text": "La primera: correas planas, largas y peligrosas, tendidas entre el tractor y la máquina."
    },
    "h3d": {
-    "start": 14.927,
-    "end": 19.611,
+    "start": 14.902,
+    "end": 19.586,
     "text": "La segunda: las ruedas del propio implemento, que movían sus mecanismos al rodar."
    },
    "h3e": {
-    "start": 20.061,
-    "end": 25.946,
+    "start": 20.036,
+    "end": 25.921,
     "text": "Pero en el barro, esas ruedas resbalaban. Y cuando la rueda se detenía, la máquina se detenía con ella."
    },
    "h3f": {
-    "start": 26.396,
-    "end": 32.46,
+    "start": 26.371,
+    "end": 32.435,
     "text": "La solución fue estandarizar un eje de transmisión directo, conectado a la caja de cambios: la toma de fuerza."
    },
    "h3g": {
-    "start": 32.91,
-    "end": 38.069,
+    "start": 32.885,
+    "end": 38.044,
     "text": "Un eje cardán lleva el giro del tractor hasta el implemento, sin correas y sin depender del suelo."
    },
    "h3h": {
-    "start": 38.519,
-    "end": 41.084,
+    "start": 38.494,
+    "end": 41.059,
     "text": "Seco, mojado o suelto: el eje sigue girando."
    },
    "h3i": {
-    "start": 41.534,
-    "end": 45.273,
+    "start": 41.509,
+    "end": 45.248,
     "text": "Así, el tractor dejó de ser un simple sustituto del caballo de tiro."
    },
    "h3j": {
-    "start": 45.723,
-    "end": 52.506,
+    "start": 45.698,
+    "end": 52.481,
     "text": "Se convirtió en una central de energía móvil, capaz de mover maquinaria compleja sin importar las condiciones del suelo."
    }
   }
  },
  "hito4": {
-  "duration": 46.578,
+  "duration": 46.603,
   "lines": {
    "h4a": {
     "start": 0.6,
-    "end": 3.338,
+    "end": 3.363,
     "text": "Hito cuatro: la física de la tracción, y el suelo."
    },
    "h4b": {
-    "start": 3.788,
-    "end": 8.602,
+    "start": 3.813,
+    "end": 8.627,
     "text": "Las primeras ruedas eran de hierro, con orejetas metálicas para clavarse en la tierra."
    },
    "h4c": {
-    "start": 9.052,
-    "end": 13.965,
+    "start": 9.077,
+    "end": 13.99,
     "text": "Agarraban, sí. Pero cada orejeta que golpeaba el suelo devolvía un impacto a la máquina."
    },
    "h4d": {
-    "start": 14.415,
-    "end": 19.374,
+    "start": 14.44,
+    "end": 19.399,
     "text": "Esas vibraciones llegaban al bloque del motor y desajustaban, uno a uno, cada tornillo."
    },
    "h4e": {
-    "start": 19.824,
-    "end": 25.565,
+    "start": 19.849,
+    "end": 25.59,
     "text": "Y el daño no se quedaba en el tractor: las ruedas de hierro compactaban la tierra hasta volverla estéril."
    },
    "h4f": {
-    "start": 26.015,
-    "end": 31.842,
+    "start": 26.04,
+    "end": 31.867,
     "text": "La solución: neumáticos inflados a baja presión, con un dibujo en espiga direccional y autolimpiante."
    },
    "h4g": {
-    "start": 32.292,
-    "end": 36.881,
+    "start": 32.317,
+    "end": 36.906,
     "text": "La elasticidad del caucho empezó a actuar como amortiguador para toda la mecánica."
    },
    "h4h": {
-    "start": 37.331,
-    "end": 41.244,
+    "start": 37.356,
+    "end": 41.269,
     "text": "Y la baja presión repartió la carga en una huella mucho más ancha."
    },
    "h4i": {
-    "start": 41.694,
-    "end": 45.328,
+    "start": 41.719,
+    "end": 45.353,
     "text": "El mismo peso, sobre más superficie, aprieta menos la tierra."
    }
   }

@@ -1,0 +1,210 @@
+<template>
+  <style>{{CSS}}</style>
+  <div id="root" data-composition-id="hito1" data-width="1920" data-height="1080">
+    {{DEFS}}
+    {{FIBRE}}
+
+    <!-- A · cartel -->
+    <div id="h1-a" class="clip layer" data-start="0" data-duration="@{h1b}" data-track-index="1">
+      <p id="h1-n" class="num" style="left:250px;top:170px;font-size:700px">1</p>
+      <p id="h1-t1" class="t" style="left:640px;top:330px;font-size:112px">El enganche<br>de tres puntos</p>
+      <p id="h1-t2" class="lbl" style="left:646px;top:590px;font-size:54px">y el fin de los vuelcos</p>
+      <svg class="art" viewBox="0 0 1920 1080"><g filter="url(#{{P}}-wob)">{{P("M640 690 Q1050 665 1480 690", "d", 'id="h1-ul" style="stroke:#A2502A;stroke-width:6"')}}</g></svg>
+    </div>
+
+    <!-- B · el vuelco -->
+    <div id="h1-b" class="clip layer" data-start="@{h1b}" data-duration="{{f(T('h1i')-T('h1b'))}}" data-track-index="1">
+      <svg class="art" viewBox="0 0 1920 1080">
+        <g filter="url(#{{P}}-wob)">
+          <path d="M-20 820 L1940 820 L1940 1100 L-20 1100 Z" class="w" id="h1-soil" fill="#8A6844" opacity="0" filter="url(#{{P}}-wash)"/>
+          {{P("M-20 820 L1940 820", "d", 'id="h1-ground" style="stroke-width:5"')}}
+          <g id="h1-scroll">
+            {{"".join(P(f"M{x} {850 + (x*7)%60} l22 -6 M{x+40} {900 + (x*13)%80} l18 4", "s", 'style="stroke-width:3;stroke:#5b4630"') for x in range(-200, 4200, 150))}}
+            <g transform="translate(2620,870)">
+              <path d="M-70 10 L-55 -40 L0 -58 L60 -40 L78 8 L40 48 L-30 50 Z" class="w" fill="#8f8a84" opacity="1"/>
+              {{P("M-70 10 L-55 -40 L0 -58 L60 -40 L78 8 L40 48 L-30 50 Z", "s", 'style="stroke-width:5"')}}
+            </g>
+            {{P("M2300 830 Q2350 880 2330 930 Q2310 980 2380 1010 M2340 900 L2420 920", "s", 'style="stroke-width:4;stroke:#4a3826"')}}
+          </g>
+          <g transform="translate(1050,820) scale(1.15)">
+            <g id="h1-plow">
+              {{P("M-70 -118 L-300 -40 L-330 30")}}
+              <path d="M-336 46 L-300 -26 L-252 -6 L-288 62 Z" class="w" fill="#6F7378" opacity="0"/>
+              {{P("M-336 46 L-300 -26 L-252 -6 L-288 62 Z")}}
+            </g>
+            {{tractor("h1-tr")}}
+            <circle id="h1-hitch" cx="-70" cy="-118" r="14" fill="#A2502A" opacity="0"/>
+            <g id="h1-hit">{{"".join(L(-345 + 40*math.cos(a), 40 + 40*math.sin(a), -345 + 75*math.cos(a), 40 + 75*math.sin(a), "d", 'style="stroke:#A2502A;stroke-width:5"') for a in [i*math.pi/4 for i in range(8)])}}</g>
+            {{arrow(-260, 120, -560, 120, id="h1-res")}}
+            {{arc_arrow(0, -150, 215, -150, 60, id="h1-torque")}}
+          </g>
+        </g>
+      </svg>
+      <p id="h1-l1" class="lbl" style="left:560px;top:560px">Punto de anclaje</p>
+      <p id="h1-l2" class="lbl rust" style="left:300px;top:990px">El suelo frena</p>
+      <p id="h1-l3" class="lbl rust" style="left:1340px;top:300px">El motor sigue girando</p>
+      <p id="h1-1s" class="num" style="left:1380px;top:150px;font-size:300px">&lt; 1 s</p>
+    </div>
+
+    <!-- B' · inserto: la cuchilla -->
+    <div id="h1-reja" class="clip layer" data-start="@{h1e}" data-duration="1.9" data-track-index="2">
+      <div class="paper"></div>
+      <div id="h1-cam-r" class="cam"><img src="assets/img/reja.webp" alt="Reja de arado de hierro oxidada" style="left:448px;top:28px;width:1024px;height:1024px" /></div>
+      <p id="h1-l4" class="lbl" style="left:1300px;top:820px">La cuchilla</p>
+    </div>
+
+    <!-- C · potencia no; geometría. Ferguson -->
+    <div id="h1-c" class="clip layer" data-start="@{h1i}" data-duration="{{f(T('h1j')-T('h1i'))}}" data-track-index="1">
+      <p id="h1-pot" class="t" style="left:300px;top:330px;font-size:130px">Potencia</p>
+      <div id="h1-pot-x" class="strike" style="left:280px;top:410px;width:620px"></div>
+      <p id="h1-geo" class="t rust" style="left:700px;top:560px;font-size:170px">Geometría</p>
+    </div>
+    <div id="h1-c2" class="clip layer" data-start="@{h1j}" data-duration="{{f(T('h1k')-T('h1j')+0.5)}}" data-track-index="1">
+      <div id="h1-cam-t" class="cam"><img src="assets/img/taller.webp" alt="Taller con pizarra que muestra un enganche de tres puntos" /></div>
+      <div style="position:absolute;left:1180px;top:760px;transform:rotate(-2deg)">
+        <div id="h1-fer" class="strip" style="position:relative"><p class="t" style="position:relative;font-size:76px">Harry Ferguson</p></div>
+      </div>
+    </div>
+
+    <!-- D · tres puntos -->
+    <div id="h1-d" class="clip layer" data-start="{{f(T('h1k')+0.5)}}" data-duration="{{f(DUR-T('h1k')-0.5)}}" data-track-index="1">
+      <svg class="art" viewBox="0 0 1920 1080">
+        <g filter="url(#{{P}}-wob)">
+          <path d="M-20 880 L1940 880 L1940 1100 L-20 1100 Z" class="w" fill="#8A6844" opacity=".35" filter="url(#{{P}}-wash)"/>
+          {{P("M-20 880 L1940 880", "s", 'style="stroke-width:5"')}}
+          <g id="h1-trk">
+            {{P("M1940 420 L1660 420 L1620 500 L1620 700 L1940 700", "s")}}
+            <path d="M1940 420 L1660 420 L1620 500 L1620 700 L1940 700 Z" class="w" fill="#6F7378" opacity=".3"/>
+            {{P("M1190 520 Q1450 300 1710 520", "s", 'style="stroke-width:6"')}}
+            <g transform="translate(1450,650)"><g id="h1-tire">{{wheel("h1-rw2", 230, 10, tire=True, cls="s")}}</g></g>
+          </g>
+          <path id="h1-tri" d="M1130 760 L1110 520 L790 560 L760 790 Z" class="w" fill="#A2502A" opacity="0" filter="url(#{{P}}-wash)"/>
+          <g id="h1-impl">
+            {{P("M760 790 L790 560 M760 790 L420 800 M420 800 L400 850 M600 796 L585 850")}}
+            <path d="M370 880 L400 830 L440 846 L410 896 Z M555 880 L585 830 L625 846 L595 896 Z" class="w" fill="#6F7378" opacity="0"/>
+            {{P("M370 880 L400 830 L440 846 L410 896 Z M555 880 L585 830 L625 846 L595 896 Z")}}
+          </g>
+          {{P("M1130 760 L760 790", "d", 'id="h1-low1" style="stroke-width:9"')}}
+          {{P("M1150 772 L780 802", "d", 'id="h1-low2" style="stroke-width:5;opacity:.55"')}}
+          {{P("M1110 520 L790 560", "d", 'id="h1-top" style="stroke-width:9"')}}
+          <g id="h1-hyd">
+            <path d="M1160 400 L1270 400 L1270 470 L1160 470 Z" class="w" fill="#C08A2E" opacity="0"/>
+            {{P("M1160 400 L1270 400 L1270 470 L1160 470 Z M1180 435 L1040 500")}}
+            {{P("M1040 500 L975 776", "d", 'id="h1-rod"')}}
+          </g>
+          {{arrow(1450, 130, 1450, 395, w=10, head=36, id="h1-peso")}}
+          {{arrow(470, 940, 250, 940, id="h1-res2")}}
+          {{arrow(1215, 380, 1215, 250, color="#C08A2E", w=9, id="h1-up")}}
+          <g id="h1-grip">{{"".join(L(x, 884, x - 18, 908, "d", 'style="stroke-width:4"') for x in range(1300, 1620, 26))}}</g>
+          <g transform="translate(360,930)"><g id="h1-stone">
+            <path d="M-50 10 L-40 -28 L0 -40 L44 -28 L56 6 L28 34 L-22 36 Z" class="w" fill="#8f8a84" opacity="1"/>
+            {{P("M-50 10 L-40 -28 L0 -40 L44 -28 L56 6 L28 34 L-22 36 Z", "s", 'style="stroke-width:5"')}}
+          </g></g>
+          <g id="h1-tense">{{P("M330 790 l14 -14 l10 14 l14 -14 l10 14 M470 770 l14 -14 l10 14 l14 -14", "s", 'style="stroke:#A2502A;stroke-width:4"')}}</g>
+        </g>
+      </svg>
+      <p id="h1-k1" class="lbl" style="left:800px;top:820px;font-size:30px">2 brazos inferiores</p>
+      <p id="h1-k2" class="lbl" style="left:800px;top:470px;font-size:30px">Brazo superior</p>
+      <p id="h1-k3" class="lbl" style="left:1010px;top:390px;font-size:30px">Hidráulico</p>
+      <p id="h1-k4" class="lbl rust" style="left:1490px;top:150px">Peso sobre el eje trasero</p>
+      <p id="h1-k5" class="lbl rust" style="left:250px;top:980px;font-size:30px">Resistencia de la tierra</p>
+      <p id="h1-k6" class="lbl" style="left:1660px;top:900px">Agarre</p>
+      <p id="h1-k7" class="lbl" style="left:1000px;top:200px;color:#8a5f14">Levanta la carga</p>
+      <p id="h1-fin1" class="t" style="left:240px;top:150px;font-size:80px">Misma fuerza.</p>
+      <p id="h1-fin2" class="t rust" style="left:240px;top:250px;font-size:80px">Otra dirección.</p>
+    </div>
+  </div>
+  <script>
+    {{JS}}
+    // A — cartel
+    stamp("#h1-n", 0.02);
+    print("#h1-t1", 0.25, 0.7);
+    print("#h1-t2", 2.4, 0.7);
+    draw("#h1-ul", 2.8, 0.7);
+    // B — el vuelco
+    const B = @{h1b};
+    draw("#h1-ground", B, 0.8);
+    wash("#h1-soil", B + 0.3, 1, 0.35);
+    draw("#h1-tr-body .d", B + 0.2, 2.2, 0.004);
+    wash("#h1-tr-body .w", B + 1.6, 0.8, 0.5);
+    draw("#h1-plow .d", B + 1.4, 1.0, 0.2);
+    wash("#h1-plow .w", B + 2.0, 0.6, 0.5);
+    wash("#h1-hitch", B + 3.6, 0.3, 1);
+    print("#h1-l1", B + 3.7);
+    // avanza: el suelo corre hacia la izquierda hasta el choque
+    const HIT = @{h1e} + 2.0;
+    tl.fromTo("#h1-scroll", { x: 0 }, { x: -1863, duration: HIT - @{h1c}, ease: "none" }, @{h1c});
+    spin("#h1-tr-rw", @{h1c}, HIT - @{h1c}, 1300);
+    spin("#h1-tr-fw", @{h1c}, HIT - @{h1c}, 2600);
+    out("#h1-l1", @{h1c}, 0.3);
+    // choque
+    draw("#h1-hit .d", HIT, 0.25);
+    tl.fromTo("#h1-plow", { x: 0 }, { x: 6, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }, HIT);
+    draw("#h1-res .d", HIT + 0.3, 0.5);
+    print("#h1-l2", HIT + 0.5);
+    // el motor sigue
+    draw("#h1-torque .d", @{h1f} + 0.2, 0.7);
+    print("#h1-l3", @{h1f} + 0.8);
+    tl.to("#h1-tr-rw", { rotation: "+=900", duration: @{h1h} + 3.0 - @{h1f}, ease: "none" }, @{h1f});
+    // vuelco
+    out("#h1-hit, #h1-l2", @{h1g}, 0.3);
+    tl.fromTo("#h1-tr-body", { rotation: 0 }, { rotation: -14, duration: 4.5, ease: "power1.in", transformOrigin: "50% 50%" }, @{h1g} + 0.6);
+    tl.to("#h1-tr-body", { rotation: -34, duration: 2.4, ease: "power1.inOut" }, @{h1h});
+    tl.to("#h1-tr-body", { rotation: -104, duration: 0.7, ease: "power3.in" }, @{h1h} + 2.95);
+    out("#h1-torque, #h1-l3", @{h1h} + 2.9, 0.2);
+    tl.fromTo("#h1-b svg", { x: 0 }, { x: -12, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }, @{h1h} + 3.65);
+    stamp("#h1-1s", @{h1h} + 3.75);
+    // inserto de la cuchilla
+    cam("#h1-cam-r", @{h1e}, 1.9, { scale: 1.0 }, { scale: 1.1 });
+    print("#h1-l4", @{h1e} + 0.3);
+    // C — potencia / geometría
+    print("#h1-pot", @{h1i} + 0.1, 0.6);
+    strike("#h1-pot-x", @{h1i} + 1.5);
+    stamp("#h1-geo", @{h1i} + 2.3);
+    // Ferguson y la pizarra
+    tl.fromTo("#h1-cam-t", { scale: 1.0, x: 0, y: 0 }, { scale: 1.15, duration: @{h1k} - @{h1j} - 0.2, ease: "sine.inOut", transformOrigin: "780px 380px" }, @{h1j});
+    tl.to("#h1-cam-t", { scale: 3.2, duration: 0.7, ease: "power3.in", transformOrigin: "780px 380px" }, @{h1k} - 0.2);
+    stamp("#h1-fer", @{h1j} + 0.25);
+    out("#h1-fer", @{h1k} - 0.3, 0.25);
+    // D — tres puntos
+    const D = @{h1k} + 0.5;
+    draw("#h1-trk .s", D, 0.01);
+    tl.fromTo("#h1-trk", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, D);
+    draw("#h1-impl .d", D + 0.3, 1.0, 0.1);
+    wash("#h1-impl .w", D + 0.8, 0.6, 0.5);
+    draw("#h1-low1, #h1-low2", D + 1.4, 0.8, 0.2);
+    print("#h1-k1", D + 1.9);
+    draw("#h1-top", @{h1k} + 4.9, 0.8);
+    print("#h1-k2", @{h1k} + 5.3);
+    wash("#h1-tri", @{h1k} + 5.9, 0.9, 0.35);
+    draw("#h1-hyd .d", @{h1l} + 0.1, 0.9, 0.1);
+    draw("#h1-rod", @{h1l} + 0.6, 0.5);
+    wash("#h1-hyd .w", @{h1l} + 0.6, 0.6, 0.6);
+    print("#h1-k3", @{h1l} + 0.8);
+    // resistencia → peso abajo
+    draw("#h1-res2 .d", @{h1m} + 1.4, 0.6);
+    print("#h1-k5", @{h1m} + 1.8);
+    draw("#h1-peso .d", @{h1m} + 3.6, 0.8);
+    print("#h1-k4", @{h1m} + 4.0);
+    tl.fromTo("#h1-tire", { scaleY: 1 }, { scaleY: 0.955, duration: 0.6, ease: "power2.out", transformOrigin: "50% 100%" }, @{h1m} + 4.0);
+    draw("#h1-grip .d", @{h1n} + 0.2, 0.6, 0.03);
+    print("#h1-k6", @{h1n} + 0.6);
+    // se traba: el hidráulico levanta
+    out("#h1-k1, #h1-k2, #h1-k5, #h1-res2", @{h1o}, 0.3);
+    tl.fromTo("#h1-stone", { x: 260 }, { x: 0, duration: 1.4, ease: "power2.out" }, @{h1o});
+    tl.fromTo("#h1-tense", { opacity: 0 }, { opacity: 1, duration: 0.15 }, @{h1o} + 1.4);
+    draw("#h1-up .d", @{h1o} + 2.6, 0.5);
+    print("#h1-k7", @{h1o} + 2.8);
+    const LIFT = @{h1o} + 3.0;
+    tl.to("#h1-impl, #h1-tri", { y: -90, duration: 1.1, ease: "power2.inOut" }, LIFT);
+    tl.to("#h1-low1", { attr: { d: "M1130 760 L760 700" }, duration: 1.1, ease: "power2.inOut" }, LIFT);
+    tl.to("#h1-low2", { attr: { d: "M1150 772 L780 712" }, duration: 1.1, ease: "power2.inOut" }, LIFT);
+    tl.to("#h1-top", { attr: { d: "M1110 520 L790 470" }, duration: 1.1, ease: "power2.inOut" }, LIFT);
+    tl.to("#h1-rod", { attr: { d: "M1040 500 L975 686" }, duration: 1.1, ease: "power2.inOut" }, LIFT);
+    out("#h1-tense", LIFT + 0.6, 0.3);
+    // cierre del hito
+    print("#h1-fin1", @{h1p} + 0.4, 0.6);
+    print("#h1-fin2", @{h1p} + 1.6, 0.6);
+    window.__timelines["hito1"] = tl;
+  </script>
+</template>

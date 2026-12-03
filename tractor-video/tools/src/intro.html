@@ -1,0 +1,144 @@
+<template>
+  <style>{{CSS}}</style>
+  <div id="root" data-composition-id="intro" data-width="1920" data-height="1080">
+    {{DEFS}}
+    {{FIBRE}}
+
+    <!-- A · el suelo cambia: asfalto, fábrica, terreno -->
+    <div id="in-a" class="clip layer" data-start="0" data-duration="@{i05}" data-track-index="1">
+      <svg class="art" viewBox="0 0 1920 1080">
+        <g filter="url(#{{P}}-wob)">
+          <path id="in-flat" d="M120 760 L1800 760" class="s"/>
+          <g id="in-lanes">{{"".join(f'<path d="M{x} 800 L{x+70} 800" class="s" style="stroke-width:5"/>' for x in range(0, 3900, 190))}}</g>
+          <g transform="translate(760,760) scale(1.5)"><g id="in-truck">{{truck("in-tk", cls="s")}}</g></g>
+          <g id="in-fac">
+            {{P("M260 330 L260 260 " + " ".join(f"L{x+140} 200 L{x+140} 260" for x in range(260, 1660, 140)) + " L1660 330")}}
+            {{P("M260 330 L260 760 M1660 330 L1660 760")}}
+            {{P("M820 760 L820 470 L1100 470 L1100 760 M860 760 L860 700 L1060 700 L1060 760")}}
+            <g id="in-ram">{{P("M900 520 L1020 520 L1020 600 L900 600 Z")}}<path d="M900 520 L1020 520 L1020 600 L900 600 Z" class="w" fill="#6F7378" opacity="0"/></g>
+          </g>
+          <path id="in-terr-w" d="{{terrain(5,790,36,70)}} L1960 1100 L-40 1100 Z" class="w" fill="#8A6844" opacity="0" filter="url(#{{P}}-wash)"/>
+          {{P(terrain(5,790,36,70), "d", 'id="in-terr" style="stroke-width:5"')}}
+          <g id="in-dust">
+            <ellipse cx="420" cy="690" rx="190" ry="90" class="w" fill="#B79A74" opacity="0" filter="url(#{{P}}-wash)"/>
+            <ellipse cx="250" cy="640" rx="230" ry="120" class="w" fill="#C8B091" opacity="0" filter="url(#{{P}}-wash)"/>
+          </g>
+          <g transform="translate(760,800) scale(1.25)">{{tractor("in-tm", lugs=False)}}</g>
+        </g>
+      </svg>
+      <p id="in-l1" class="lbl" style="left:200px;top:850px">Asfalto plano</p>
+      <p id="in-l2" class="lbl" style="left:300px;top:850px">Piso nivelado · bajo techo</p>
+      <p id="in-l3" class="lbl" style="left:200px;top:930px">Terreno irregular · plena carga</p>
+      <p id="in-12" class="num" style="left:1300px;top:120px;font-size:330px">12 h</p>
+      <div style="position:absolute;left:250px;top:200px;transform:rotate(-4deg)">
+        <p id="in-stamp" class="t rust" style="position:relative;font-size:84px;border:8px solid #A2502A;padding:6px 26px">No se puede romper</p>
+      </div>
+    </div>
+
+    <!-- B · el tractor de 1910 vibra y se parte -->
+    <div id="in-b" class="clip layer" data-start="@{i05}" data-duration="{{f(T('i07')-T('i05'))}}" data-track-index="1">
+      <svg class="art" viewBox="0 0 1920 1080">
+        <defs>
+          <clipPath id="in-cl"><rect x="-700" y="-800" width="900" height="1100"/></clipPath>
+          <clipPath id="in-cr"><rect x="200" y="-800" width="900" height="1100"/></clipPath>
+        </defs>
+        <g filter="url(#{{P}}-wob)">
+          {{P("M100 880 L1820 880", "s")}}
+          <g id="in-ticks">{{"".join(L(x, 900, x+30, 900, "s", 'style="stroke-width:3"') for x in range(140, 1800, 120))}}</g>
+          <g transform="translate(820,880) scale(1.2)">
+            <g id="in-old">
+              <g id="in-half-l"><g clip-path="url(#in-cl)">{{tractor("in-oa")}}</g></g>
+              <g id="in-half-r"><g clip-path="url(#in-cr)">{{tractor("in-ob")}}</g></g>
+              {{P("M205 -330 L190 -280 L215 -240 L188 -200 L212 -160 L195 -120 L210 -60", "d", 'id="in-crack" style="stroke:#A2502A;stroke-width:6"')}}
+              <g id="in-smoke">
+                <ellipse cx="300" cy="-380" rx="40" ry="28" class="w" fill="#8d8680" opacity="0" filter="url(#{{P}}-wash)"/>
+                <ellipse cx="330" cy="-450" rx="62" ry="40" class="w" fill="#9d968f" opacity="0" filter="url(#{{P}}-wash)"/>
+                <ellipse cx="380" cy="-540" rx="90" ry="56" class="w" fill="#aba49c" opacity="0" filter="url(#{{P}}-wash)"/>
+              </g>
+              <g id="in-shake">{{"".join(P(d, "d", 'style="stroke-width:3"') for d in ["M-200 -60 L-230 -70 M-205 -110 L-240 -120", "M470 -50 L505 -60 M465 -95 L500 -108", "M-190 -230 L-225 -250"])}}</g>
+            </g>
+          </g>
+        </g>
+      </svg>
+      <p id="in-1910" class="num" style="left:200px;top:140px;font-size:300px">1910</p>
+      <p id="in-l4" class="lbl" style="left:1330px;top:930px">Ruedas de hierro</p>
+      <p id="in-l5" class="lbl rust" style="left:1250px;top:250px">Una temporada, como mucho</p>
+    </div>
+
+    <!-- C · hoy: la nube de tierra -->
+    <div id="in-c" class="clip layer" data-start="@{i07}" data-duration="{{f(T('i09')-T('i07'))}}" data-track-index="1">
+      <div id="in-cam-c" class="cam"><img src="assets/img/polvo-empacadora.webp" alt="Remolque y empacadora en un campo segado bajo una nube de polvo" /></div>
+      <div style="position:absolute;left:1180px;top:640px;transform:rotate(-2deg)">
+        <div id="in-como" class="strip" style="position:relative"><p class="t" style="position:relative;font-size:120px">¿Cómo?</p></div>
+      </div>
+    </div>
+
+    <!-- D · el mito, y los cuatro fallos -->
+    <div id="in-d" class="clip layer" data-start="@{i09}" data-duration="{{f(DUR-T('i09'))}}" data-track-index="1">
+      <p id="in-myth" class="t" style="left:240px;top:420px;font-size:110px">Piezas más grandes</p>
+      <div id="in-myth-x" class="strike" style="left:220px;top:486px;width:1040px"></div>
+      <p id="in-4" class="num" style="left:300px;top:250px;font-size:620px">4</p>
+      <p id="in-f1" class="t" style="left:720px;top:430px;font-size:104px">Fallos críticos</p>
+      <p id="in-f2" class="lbl" style="left:726px;top:566px;font-size:48px">de física y de diseño</p>
+      <svg class="art" viewBox="0 0 1920 1080"><g filter="url(#{{P}}-wob)">{{P("M720 650 Q1050 630 1420 655", "d", 'id="in-ul" style="stroke:#A2502A;stroke-width:6"')}}</g></svg>
+    </div>
+  </div>
+  <script>
+    {{JS}}
+    // A — asfalto
+    tl.fromTo("#in-lanes", { x: 0 }, { x: -1520, duration: @{i02}+0.6, ease: "none" }, 0);
+    ["#in-tk-w0", "#in-tk-w1", "#in-tk-w2"].forEach((w) => spin(w, 0, @{i02}+0.6, -1440));
+    // A — fábrica
+    tl.to("#in-truck", { x: 1300, duration: 0.6, ease: "power3.in" }, @{i02});
+    out("#in-l1, #in-lanes", @{i02}, 0.3);
+    draw("#in-fac > .d", @{i02}+0.2, 1.4, 0.15);
+    draw("#in-ram .d", @{i02}+0.9, 0.5);
+    wash("#in-ram .w", @{i02}+1.2, 0.6, 0.4);
+    tl.fromTo("#in-ram", { y: 0 }, { y: 70, duration: 0.45, ease: "power2.in", yoyo: true, repeat: 7 }, @{i02}+1.6);
+    print("#in-l2", @{i02}+1.2);
+    // A — terreno irregular
+    out("#in-fac, #in-l2, #in-flat", @{i03}, 0.4);
+    draw("#in-terr", @{i03}+0.1, 1.1);
+    wash("#in-terr-w", @{i03}+0.5, 1.0, 0.35);
+    draw("#in-tm-body .d", @{i03}+0.4, 1.4, 0.01);
+    wash("#in-tm-body .w", @{i03}+1.2, 0.8, 0.55);
+    tl.fromTo("#in-tm-body", { rotation: -2.5, y: 0 }, { rotation: 2.5, y: -10, duration: 0.42, ease: "sine.inOut", yoyo: true, repeat: 17, transformOrigin: "50% 50%" }, @{i03}+0.4);
+    spin("#in-tm-rw", @{i03}+0.4, 8, 720);
+    spin("#in-tm-fw", @{i03}+0.4, 8, 1440);
+    wash("#in-dust ellipse", @{i03}+2.6, 1.6, 0.6);
+    print("#in-l3", @{i03}+0.9);
+    stamp("#in-12", @{i03}+4.4);
+    // A — no se puede romper
+    stamp("#in-stamp", @{i04}+0.1);
+    // B — 1910
+    const B = @{i05};
+    draw("#in-oa-body .d, #in-ob-body .d", B + 0.05, 2.2, 0.004);
+    wash("#in-oa-body .w, #in-ob-body .w", B + 1.4, 1.0, 0.5);
+    draw("#in-ticks .s", B, 0.1);
+    stamp("#in-1910", B + 0.9);
+    tl.fromTo("#in-old", { y: 0, rotation: 0 }, { y: -4, rotation: 0.5, duration: 0.05, ease: "none", yoyo: true, repeat: 99, transformOrigin: "50% 100%" }, B + 1.8);
+    draw("#in-shake .d", B + 2.4, 0.4, 0.15);
+    print("#in-l4", B + 3.2);
+    spin("#in-oa-rw", B + 1.8, 9, 300); spin("#in-ob-rw", B + 1.8, 9, 300);
+    spin("#in-oa-fw", B + 1.8, 9, 600); spin("#in-ob-fw", B + 1.8, 9, 600);
+    print("#in-l5", @{i06}+0.6);
+    wash("#in-smoke ellipse", @{i06}+1.4, 1.4, 0.75);
+    draw("#in-crack", @{i06}+3.3, 0.5);
+    out("#in-shake", @{i06}+3.6, 0.2);
+    out("#in-l4", @{i06}+3.6, 0.2);
+    tl.to("#in-half-l", { rotation: -7, x: -60, duration: 0.7, ease: "power3.out", transformOrigin: "100% 100%" }, @{i06}+3.8);
+    tl.to("#in-half-r", { rotation: 8, x: 70, y: 18, duration: 0.7, ease: "power3.out", transformOrigin: "0% 100%" }, @{i06}+3.8);
+    // C — hoy
+    cam("#in-cam-c", @{i07}, @{i09}-@{i07}, { scale: 1.0, x: 0 }, { scale: 1.12, x: 90 });
+    stamp("#in-como", @{i08}+0.4);
+    // D — mito y cuatro fallos
+    print("#in-myth", @{i09}+0.2, 0.7);
+    strike("#in-myth-x", @{i09.e}-0.3);
+    out("#in-myth, #in-myth-x", @{i10}+0.2, 0.35);
+    stamp("#in-4", @{i10}+0.9);
+    print("#in-f1", @{i10}+1.4, 0.7);
+    print("#in-f2", @{i10}+2.4, 0.7);
+    draw("#in-ul", @{i10}+2.9, 0.6);
+    window.__timelines["intro"] = tl;
+  </script>
+</template>

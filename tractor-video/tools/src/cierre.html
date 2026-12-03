@@ -1,0 +1,107 @@
+<template>
+  <style>{{CSS}}</style>
+  <div id="root" data-composition-id="cierre" data-width="1920" data-height="1080">
+    {{DEFS}}
+    {{FIBRE}}
+
+    <!-- A · los cuatro hitos, uno por frase -->
+    <div id="ci-a" class="clip layer" data-start="0" data-duration="@{c02}" data-track-index="1">
+      <svg class="art" viewBox="0 0 1920 1080">
+        <g filter="url(#{{P}}-wob)">
+          {{P("M120 700 Q960 690 1800 704", "s", 'id="ci-line" style="stroke-width:5"')}}
+          <g id="ci-m1">
+            <path d="M440 640 L430 470 L280 490 L270 650 Z" class="w" fill="#A2502A" opacity="0" filter="url(#{{P}}-wash)"/>
+            {{P("M440 640 L270 650 M430 470 L280 490 M270 650 L280 490 M270 650 L190 660", "d", 'style="stroke-width:7"')}}
+            {{C(510, 560, 120)}}
+          </g>
+          <g id="ci-m2">
+            {{P("M680 380 L860 380 L860 540 L800 680 L740 680 L680 540 Z M750 380 L750 300 M790 380 L790 300 M680 410 L600 410")}}
+            {{P("M610 400 L700 400 Q850 420 840 450 Q820 480 700 490 Q690 520 830 540 Q800 580 720 590", "s", 'style="stroke:#5E7F96;stroke-width:4;stroke-dasharray:14 9"')}}
+          </g>
+          <g id="ci-m3">
+            {{P("M1000 600 L1300 560 M1000 624 L1300 584 M1000 590 L1000 634 M1300 550 L1300 594")}}
+            {{C(1360, 520, 70)}}
+            {{arc_arrow(1360, 520, 100, -140, -40, w=5)}}
+          </g>
+          <g id="ci-m4">
+            {{C(1600, 560, 130, "d", 'style="stroke-width:12"')}}
+            {{"".join(P(f"M{1545} {y+28} L1600 {y} L1655 {y+28}", "d", 'style="stroke:#A2502A;stroke-width:7"') for y in range(470, 640, 40))}}
+          </g>
+        </g>
+      </svg>
+      <p id="ci-l1" class="lbl" style="left:250px;top:740px;font-size:30px">Tres puntos</p>
+      <p id="ci-l2" class="lbl" style="left:660px;top:740px;font-size:30px">Aire filtrado</p>
+      <p id="ci-l3" class="lbl" style="left:1040px;top:740px;font-size:30px">Toma de fuerza</p>
+      <p id="ci-l4" class="lbl" style="left:1480px;top:740px;font-size:30px">Baja presión</p>
+    </div>
+
+    <!-- B · atardecer: identificar, iterar, aplicar -->
+    <div id="ci-b" class="clip layer" data-start="@{c02}" data-duration="{{f(T('c04')-T('c02'))}}" data-track-index="1">
+      <div id="ci-cam" class="cam"><img src="assets/img/surco-atardecer.webp" alt="Campo arado al atardecer con un arado en el surco" /></div>
+      <div style="position:absolute;left:250px;top:150px;transform:rotate(-1.5deg)">
+        <div id="ci-ind" class="strip" style="position:relative"><p class="t" style="position:relative;font-size:64px">Un motor indestructible</p></div>
+        <div id="ci-ind-x" class="strike" style="left:20px;top:58px;width:690px"></div>
+      </div>
+      <div style="position:absolute;left:250px;top:300px;transform:rotate(-1.5deg)">
+        <div id="ci-v1" class="strip" style="position:relative"><p class="t" style="position:relative;font-size:84px">Identificar</p></div>
+      </div>
+      <div style="position:absolute;left:330px;top:450px;transform:rotate(1deg)">
+        <div id="ci-v2" class="strip" style="position:relative"><p class="t" style="position:relative;font-size:84px">Iterar</p></div>
+      </div>
+      <div style="position:absolute;left:410px;top:600px;transform:rotate(-1deg)">
+        <div id="ci-v3" class="strip" style="position:relative"><p class="t rust" style="position:relative;font-size:84px">Aplicar</p></div>
+      </div>
+    </div>
+
+    <!-- C · tarjetas finales -->
+    <div id="ci-c" class="clip layer" data-start="@{c04}" data-duration="{{f(DUR-T('c04'))}}" data-track-index="1">
+      <svg class="art" viewBox="0 0 1920 1080">
+        <g filter="url(#{{P}}-wob)">
+          {{P("M200 700 L860 700", "s", 'style="stroke-width:5"')}}
+          <g transform="translate(560,700) scale(.62)"><g id="ci-flip">{{tractor("ci-tr")}}</g></g>
+        </g>
+      </svg>
+      <p id="ci-q1" class="t" style="left:250px;top:150px;font-size:64px">¿Conocías el peligro<br>de los vuelcos?</p>
+      <p id="ci-q2" class="lbl rust" style="left:256px;top:790px;font-size:40px">Cuéntanos en los comentarios</p>
+      <div id="ci-card" style="position:absolute;left:1080px;top:300px;width:600px">
+        <div class="strip" style="position:relative;padding:16px">
+          <img src="assets/img/taller.webp" alt="Taller de mantenimiento" style="display:block;width:568px;height:320px;object-fit:cover" />
+          <p class="lbl" style="position:relative;margin-top:18px;font-size:30px">Siguiente video</p>
+          <p class="t" style="position:relative;font-size:58px;margin-top:4px">Mantenimiento<br>preventivo</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    {{JS}}
+    // A — un hito por frase
+    draw("#ci-m1 .d", 0.1, 0.9, 0.08);
+    wash("#ci-m1 .w", @{c01a} + 0.5, 0.5, 0.4);
+    print("#ci-l1", @{c01a} + 0.4);
+    draw("#ci-m2 .d", @{c01b}, 0.9, 0.08);
+    tl.fromTo("#ci-m2 .s", { opacity: 0, strokeDashoffset: 0 }, { opacity: 1, strokeDashoffset: -46, duration: 2.0, ease: "none" }, @{c01b} + 0.5);
+    print("#ci-l2", @{c01b} + 0.4);
+    draw("#ci-m3 .d", @{c01c}, 0.9, 0.08);
+    print("#ci-l3", @{c01c} + 0.4);
+    draw("#ci-m4 .d", @{c01d}, 0.9, 0.08);
+    print("#ci-l4", @{c01d} + 0.4);
+    // B — atardecer
+    cam("#ci-cam", @{c02}, @{c04} - @{c02}, { scale: 1.14, x: -40 }, { scale: 1.0, x: 0 });
+    stamp("#ci-ind", @{c02} + 1.2);
+    strike("#ci-ind-x", @{c02} + 3.6);
+    out("#ci-ind, #ci-ind-x", @{c03}, 0.3);
+    stamp("#ci-v1", @{c03} + 0.6);
+    stamp("#ci-v2", @{c03} + 2.9);
+    stamp("#ci-v3", @{c03} + 4.7);
+    // C — tarjetas finales
+    const C = @{c04};
+    draw("#ci-c svg .s", C, 0.01);
+    draw("#ci-tr-body .d", C + 0.1, 1.2, 0.003);
+    wash("#ci-tr-body .w", C + 0.8, 0.5, 0.5);
+    tl.fromTo("#ci-flip", { rotation: 0 }, { rotation: -104, duration: 0.9, ease: "power3.in", transformOrigin: "50% 50%" }, C + 1.6);
+    print("#ci-q1", C + 0.2, 0.7);
+    print("#ci-q2", C + 2.8, 0.7);
+    tl.fromTo("#ci-card", { opacity: 0, y: 40, rotation: 3 }, { opacity: 1, y: 0, rotation: 1.5, duration: 0.7, ease: "expo.out" }, @{c05} + 0.3);
+    window.__timelines["cierre"] = tl;
+  </script>
+</template>

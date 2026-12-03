@@ -1,0 +1,149 @@
+<template>
+  <style>{{CSS}}</style>
+  <div id="root" data-composition-id="hito4" data-width="1920" data-height="1080">
+    {{DEFS}}
+    {{FIBRE}}
+
+    <!-- A · cartel -->
+    <div id="h4-a" class="clip layer" data-start="0" data-duration="@{h4b}" data-track-index="1">
+      <p id="h4-n" class="num" style="left:230px;top:170px;font-size:700px">4</p>
+      <p id="h4-t1" class="t" style="left:640px;top:330px;font-size:112px">La física<br>de la tracción</p>
+      <p id="h4-t2" class="lbl" style="left:646px;top:590px;font-size:54px">y el suelo</p>
+      <svg class="art" viewBox="0 0 1920 1080"><g filter="url(#{{P}}-wob)">{{P("M640 690 Q1050 665 1480 690", "d", 'id="h4-ul" style="stroke:#A2502A;stroke-width:6"')}}</g></svg>
+    </div>
+
+    <!-- B · rueda de hierro -->
+    <div id="h4-b" class="clip layer" data-start="@{h4b}" data-duration="{{f(T('h4f')-T('h4b'))}}" data-track-index="1">
+      <svg class="art" viewBox="0 0 1920 1080">
+        <g filter="url(#{{P}}-wob)">
+          <path d="M-20 880 L1940 880 L1940 1100 L-20 1100 Z" class="w" fill="#8A6844" opacity=".3" filter="url(#{{P}}-wash)"/>
+          <path id="h4-comp" d="M-20 880 L1940 880 L1940 1000 L-20 1000 Z" class="w" fill="#4f3a25" opacity="0" filter="url(#{{P}}-wash)"/>
+          {{P("M-20 880 L1940 880", "s", 'style="stroke-width:5"')}}
+          <g id="h4-gm">{{"".join(P(f"M{x} {905 + (x*7)%40} l20 -5", "s", 'style="stroke-width:3;stroke:#5b4630"') for x in range(-100, 4000, 110))}}</g>
+          <g id="h4-dots">{{"".join(f'<circle cx="{x}" cy="{930 + (x*13)%90}" r="5" fill="#5b4630"/>' for x in range(40, 1900, 46))}}</g>
+          <g transform="translate(650,594)">{{wheel("h4-iw", 260, 10, lug=26)}}</g>
+          <g id="h4-hit">{{P("M560 900 l-30 30 M650 905 l0 42 M740 900 l30 30", "d", 'style="stroke:#A2502A;stroke-width:5"')}}</g>
+          {{P("M1120 300 L1720 300 M1120 230 L1120 370", "d", 'id="h4-sgax" style="stroke-width:3"')}}
+          {{P("M1120 300 " + " ".join(f"L{1120 + i*12} {300 + (((-1)**i) * (70 if i % 5 == 0 else 14))}" for i in range(1, 51)), "d", 'id="h4-sg" style="stroke:#A2502A;stroke-width:4"')}}
+          <g id="h4-eng">
+            <path d="M1150 500 L1650 500 L1650 760 L1150 760 Z" class="w" fill="#6F7378" opacity="0"/>
+            {{P("M1150 500 L1650 500 L1650 760 L1150 760 Z M1150 560 L1650 560")}}
+            {{"".join(at(x, 530, f'<g id="h4-bolt{i}">{bbox(0,0,18)}' + P("M-14 0 L-7 -12 L7 -12 L14 0 L7 12 L-7 12 Z", "d", 'style="stroke-width:3"') + '</g>') for i, x in enumerate(range(1200, 1640, 85)))}}
+          </g>
+        </g>
+      </svg>
+      <p id="h4-k1" class="lbl" style="left:330px;top:150px">Rueda de hierro · orejetas</p>
+      <p id="h4-k2" class="lbl rust" style="left:1120px;top:170px">Impactos</p>
+      <p id="h4-k3" class="lbl" style="left:1150px;top:790px">Bloque del motor</p>
+      <p id="h4-k4" class="t rust" style="left:1150px;top:930px;font-size:60px">Tierra compactada</p>
+    </div>
+    <div id="h4-seco" class="clip layer" data-start="{{f(T('h4e')+3.0)}}" data-duration="{{f(T('h4f')-T('h4e')-3.0)}}" data-track-index="2">
+      <div id="h4-cam-s" class="cam"><img src="assets/img/surco-seco.webp" alt="Surco de tierra seca y compactada junto a un poste" /></div>
+      <div style="position:absolute;left:260px;top:180px;transform:rotate(-2deg)">
+        <div id="h4-est" class="strip" style="position:relative"><p class="t rust" style="position:relative;font-size:96px">Estéril</p></div>
+      </div>
+    </div>
+
+    <!-- C · neumático de baja presión -->
+    <div id="h4-c" class="clip layer" data-start="@{h4f}" data-duration="{{f(DUR-T('h4f'))}}" data-track-index="1">
+      <svg class="art" viewBox="0 0 1920 1080">
+        <defs><clipPath id="h4-trclip"><rect x="1150" y="160" width="380" height="740"/></clipPath></defs>
+        <g filter="url(#{{P}}-wob)">
+          <path d="M-20 880 L1940 880 L1940 1100 L-20 1100 Z" class="w" fill="#8A6844" opacity=".3" filter="url(#{{P}}-wash)"/>
+          <path id="h4-loose" d="M-20 880 L1940 880 L1940 1100 L-20 1100 Z" class="w" fill="#B79A74" opacity="0" filter="url(#{{P}}-wash)"/>
+          {{P("M-20 880 L1940 880", "s", 'style="stroke-width:5"')}}
+          <g id="h4-bump-g"><path d="M1000 880 Q1040 850 1080 880" class="s" style="stroke-width:5"/></g>
+          <g transform="translate(600,620)"><g id="h4-tsq">{{wheel("h4-tw", 260, 10, tire=True)}}</g></g>
+          {{P("M250 200 L870 200 M250 140 L250 260", "d", 'id="h4-sgax2" style="stroke-width:3"')}}
+          {{P("M250 200 " + " ".join(f"Q{250 + i*31 - 15} {200 + ((-1)**i) * 10} {250 + i*31} 200" for i in range(1, 21)), "d", 'id="h4-sg2" style="stroke:#5E7F96;stroke-width:4"')}}
+          <g id="h4-tread">
+            <path d="M1150 160 L1530 160 L1530 900 L1150 900 Z" class="w" fill="#3b3631" opacity="0"/>
+            {{P("M1150 160 L1150 900 M1530 160 L1530 900")}}
+            <g clip-path="url(#h4-trclip)"><g id="h4-chev">{{"".join(P(f"M1170 {y+60} L1340 {y} L1510 {y+60}", "s", 'style="stroke:#EEE7D8;stroke-width:14"') for y in range(-640, 960, 80))}}</g></g>
+            <g id="h4-mudbits">{{"".join(f'<circle id="h4-mb{i}" cx="{1160 if i%2 else 1520}" cy="{260 + i*110}" r="{9 + (i%3)*3}" fill="#5b4630"/>' for i in range(6))}}</g>
+          </g>
+          <g id="h4-fp">
+            {{"".join(f'<rect x="{1160 + (i%2)*30}" y="{560 + i*48}" width="30" height="20" fill="#2A231D" opacity=".85"/>' for i in range(6))}}
+            <ellipse cx="1540" cy="690" rx="170" ry="140" fill="#2A231D" opacity=".85"/>
+          </g>
+          <g id="h4-pa">{{arrow(1190, 340, 1190, 540, w=12, head=34)}}</g>
+          <g id="h4-pb">{{"".join(arrow(x, 470, x, 535, w=5, head=18) for x in range(1410, 1700, 52))}}</g>
+        </g>
+      </svg>
+      <p id="h4-c1" class="t" style="left:1150px;top:60px;font-size:60px">Espiga direccional</p>
+      <p id="h4-c2" class="lbl" style="left:1560px;top:400px">Autolimpiante</p>
+      <p id="h4-c3" class="lbl" style="left:250px;top:280px">El caucho amortigua</p>
+      <p id="h4-c4" class="lbl" style="left:1120px;top:890px">Hierro</p>
+      <p id="h4-c5" class="lbl" style="left:1440px;top:890px">Baja presión</p>
+      <p id="h4-c6" class="t rust" style="left:1120px;top:200px;font-size:64px">Huella más ancha</p>
+      <p id="h4-c7" class="lbl rust" style="left:1126px;top:290px">Menos presión sobre la tierra</p>
+    </div>
+  </div>
+  <script>
+    {{JS}}
+    // A — cartel
+    stamp("#h4-n", 0.02);
+    print("#h4-t1", 0.25, 0.7);
+    print("#h4-t2", 1.9, 0.6);
+    draw("#h4-ul", 2.3, 0.6);
+    // B — rueda de hierro que rueda
+    const B = @{h4b};
+    draw("#h4-iw .d", B + 0.1, 1.4, 0.008);
+    print("#h4-k1", B + 1.2);
+    const ROLL = @{h4f} - B;
+    spin("#h4-iw", B + 1.2, ROLL - 1.2, 300);
+    tl.fromTo("#h4-gm, #h4-dots", { x: 0 }, { x: -1360 * 0.83, duration: ROLL - 1.2, ease: "none" }, B + 1.2);
+    // impactos
+    tl.fromTo("#h4-hit", { opacity: 0 }, { opacity: 1, duration: 0.06, yoyo: true, repeat: 41, ease: "none", repeatDelay: 0.16 }, @{h4c} + 0.4);
+    tl.fromTo("#h4-iw", { y: 0 }, { y: -6, duration: 0.11, yoyo: true, repeat: 43, ease: "power2.out" }, @{h4c} + 0.4);
+    draw("#h4-sgax", @{h4c} + 0.5, 0.4);
+    draw("#h4-sg", @{h4c} + 0.8, 3.6, 0, "none");
+    print("#h4-k2", @{h4c} + 1.2);
+    // tornillos que se aflojan
+    draw("#h4-eng .d", @{h4d}, 1.0, 0.02);
+    wash("#h4-eng .w", @{h4d} + 0.5, 0.6, 0.45);
+    print("#h4-k3", @{h4d} + 0.6);
+    [0, 1, 2, 3, 4, 5].forEach((i) => {
+      tl.fromTo(`#h4-bolt${i}`, { rotation: 0, y: 0 }, { rotation: 24 + i * 9, y: -3, duration: 0.09, ease: "none", yoyo: true, repeat: 23, transformOrigin: "50% 50%" }, @{h4d} + 1.4 + i * 0.35);
+    });
+    tl.to("#h4-bolt2", { y: 330, rotation: 200, duration: 0.8, ease: "power2.in", transformOrigin: "50% 50%" }, @{h4d} + 4.0);
+    // suelo compactado
+    tl.fromTo("#h4-comp", { opacity: 0 }, { opacity: 0.8, duration: 2.0, ease: "power1.inOut" }, @{h4e} + 0.6);
+    tl.to("#h4-dots", { scaleY: 0.55, duration: 2.0, ease: "power1.inOut", transformOrigin: "50% 0%" }, @{h4e} + 0.6);
+    print("#h4-k4", @{h4e} + 1.4, 0.7);
+    cam("#h4-cam-s", @{h4e} + 3.0, @{h4f} - @{h4e} - 3.0, { scale: 1.0 }, { scale: 1.08 });
+    stamp("#h4-est", @{h4e} + 3.4);
+    // C — neumático
+    const C = @{h4f};
+    draw("#h4-tw .d", C + 0.1, 1.4, 0.008);
+    wash("#h4-tw .w", C + 0.9, 0.6, 1);
+    spin("#h4-tw", C + 1.2, DUR - C - 1.2, 260);
+    draw("#h4-tread .d", C + 0.6, 0.6);
+    wash("#h4-tread > .w", C + 0.8, 0.4, 0.9);
+    tl.fromTo("#h4-chev", { y: 0 }, { y: 640, duration: @{h4h} - C - 1.0, ease: "none" }, C + 1.0);
+    print("#h4-c1", C + 1.4);
+    [0, 1, 2, 3, 4, 5].forEach((i) => {
+      tl.fromTo(`#h4-mb${i}`, { x: 0, opacity: 0 }, { x: i % 2 ? -150 : 150, opacity: 1, duration: 0.7, ease: "power2.out" }, C + 3.2 + i * 0.25);
+    });
+    print("#h4-c2", C + 3.8);
+    // amortigua
+    tl.fromTo("#h4-bump-g", { x: 400 }, { x: -380, duration: 2.4, ease: "none" }, @{h4g});
+    tl.fromTo("#h4-tsq", { scaleY: 1 }, { scaleY: 0.93, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 1, transformOrigin: "50% 100%" }, @{h4g} + 0.95);
+    draw("#h4-sgax2", @{h4g} + 0.1, 0.4);
+    draw("#h4-sg2", @{h4g} + 0.4, 2.6, 0, "none");
+    print("#h4-c3", @{h4g} + 0.8);
+    // huella
+    out("#h4-tread, #h4-c1, #h4-c2", @{h4h}, 0.35);
+    tl.fromTo("#h4-fp rect", { opacity: 0 }, { opacity: 0.85, duration: 0.25, stagger: 0.06 }, @{h4h} + 0.5);
+    print("#h4-c4", @{h4h} + 0.7);
+    tl.fromTo("#h4-fp ellipse", { opacity: 0, scale: 0.3 }, { opacity: 0.85, scale: 1, duration: 0.8, ease: "expo.out", transformOrigin: "50% 50%" }, @{h4h} + 1.6);
+    print("#h4-c5", @{h4h} + 1.9);
+    print("#h4-c6", @{h4h} + 2.6, 0.7);
+    // menos presión
+    draw("#h4-pa .d", @{h4i} + 0.2, 0.5);
+    draw("#h4-pb .d", @{h4i} + 0.9, 0.3, 0.06);
+    wash("#h4-loose", @{h4i} + 1.6, 1.2, 0.7);
+    print("#h4-c7", @{h4i} + 2.0, 0.7);
+    window.__timelines["hito4"] = tl;
+  </script>
+</template>

@@ -1,0 +1,309 @@
+{
+ "voice": "ef_dora",
+ "speed": 1.0,
+ "gap": 0.45,
+ "chapters": [
+  {
+   "id": "intro",
+   "lines": [
+    [
+     "i01",
+     "Un camión de carga rueda sobre asfalto plano."
+    ],
+    [
+     "i02",
+     "Una máquina de fábrica trabaja sobre un piso nivelado, bajo techo."
+    ],
+    [
+     "i03",
+     "Un tractor trabaja en terreno irregular, a plena carga, tragando polvo fino durante doce horas seguidas."
+    ],
+    [
+     "i04",
+     "Y no tiene derecho a romperse."
+    ],
+    [
+     "i05",
+     "Pero no siempre fue así. Hacia mil novecientos diez, los tractores avanzaban vibrando con violencia sobre ruedas de hierro."
+    ],
+    [
+     "i06",
+     "Muchos no duraban ni una temporada completa sin fundir el motor, o sin partirse por la mitad."
+    ],
+    [
+     "i07",
+     "Hoy, un tractor arrastra implementos pesados bajo una nube densa de tierra, sin detenerse."
+    ],
+    [
+     "i08",
+     "¿Cómo se convirtió en la máquina más resistente del campo?"
+    ],
+    [
+     "i09",
+     "La respuesta no fue hacer piezas más grandes."
+    ],
+    [
+     "i10",
+     "Fue resolver cuatro fallos críticos de física y de diseño."
+    ]
+   ]
+  },
+  {
+   "id": "hito1",
+   "lines": [
+    [
+     "h1a",
+     "Hito uno: el enganche de tres puntos, y el fin de los vuelcos."
+    ],
+    [
+     "h1b",
+     "En los tractores primitivos, como el Fordson clásico, el arado se tiraba desde un punto de anclaje trasero convencional."
+    ],
+    [
+     "h1c",
+     "Mientras la tierra cedía, todo funcionaba."
+    ],
+    [
+     "h1d",
+     "Pero el campo esconde piedras y raíces."
+    ],
+    [
+     "h1e",
+     "Si la cuchilla chocaba contra una de ellas, el suelo frenaba el arado en seco."
+    ],
+    [
+     "h1f",
+     "El motor, en cambio, seguía girando con todo su torque."
+    ],
+    [
+     "h1g",
+     "Las ruedas ya no podían avanzar, así que el tractor rotaba sobre sus propias ruedas traseras."
+    ],
+    [
+     "h1h",
+     "La parte delantera se levantaba, y la máquina caía encima del conductor en menos de un segundo."
+    ],
+    [
+     "h1i",
+     "No era un problema de potencia. Era un problema de geometría."
+    ],
+    [
+     "h1j",
+     "Harry Ferguson lo atacó justo ahí."
+    ],
+    [
+     "h1k",
+     "En lugar de arrastrar el arado como una cuerda, creó una geometría de tres puntos rígidos: dos brazos abajo y uno arriba."
+    ],
+    [
+     "h1l",
+     "Y la unió a un control hidráulico."
+    ],
+    [
+     "h1m",
+     "Con este sistema, cuanto más resistencia opone la tierra, más peso transfiere hacia abajo, sobre el eje trasero."
+    ],
+    [
+     "h1n",
+     "Más peso significa más agarre."
+    ],
+    [
+     "h1o",
+     "Y si el arado se traba, el hidráulico levanta la carga automáticamente para liberar la tensión."
+    ],
+    [
+     "h1p",
+     "La misma fuerza que antes volcaba el tractor, ahora lo pegaba al suelo."
+    ]
+   ]
+  },
+  {
+   "id": "hito2",
+   "lines": [
+    [
+     "h2a",
+     "Hito dos: la supervivencia del motor."
+    ],
+    [
+     "h2b",
+     "Uno pensaría que el enemigo de un motor agrícola es la carga de trabajo. No lo era."
+    ],
+    [
+     "h2c",
+     "El enemigo mortal era el polvo."
+    ],
+    [
+     "h2d",
+     "La tierra del campo lleva sílice microscópica: granos minerales diminutos, duros y afilados."
+    ],
+    [
+     "h2e",
+     "Al entrar al motor, esa sílice actuaba como pasta de lijar dentro de las cámaras de combustión."
+    ],
+    [
+     "h2f",
+     "Cada subida y bajada del pistón rayaba un poco más el cilindro."
+    ],
+    [
+     "h2g",
+     "Los primeros motores a gasolina o queroseno perdían compresión en pocas semanas de cosecha intensa."
+    ],
+    [
+     "h2h",
+     "La solución llegó con dos cambios simultáneos."
+    ],
+    [
+     "h2i",
+     "Primero: el diésel industrial de bajas revoluciones."
+    ],
+    [
+     "h2j",
+     "Menos revoluciones significan menos ciclos de desgaste por minuto. Y el diésel entrega un torque sostenido."
+    ],
+    [
+     "h2k",
+     "Segundo: los filtros de aire."
+    ],
+    [
+     "h2l",
+     "En un filtro ciclónico, el aire entra girando y las partículas pesadas salen despedidas contra las paredes."
+    ],
+    [
+     "h2m",
+     "En un filtro en baño de aceite, el aire choca contra el aceite, y el polvo se queda atrapado en él."
+    ],
+    [
+     "h2n",
+     "Estos filtros eran capaces de atrapar el noventa y nueve por ciento de las partículas abrasivas antes de que rozaran un solo cilindro."
+    ],
+    [
+     "h2o",
+     "El motor dejó de morir por el aire que respiraba."
+    ]
+   ]
+  },
+  {
+   "id": "hito3",
+   "lines": [
+    [
+     "h3a",
+     "Hito tres: la toma de fuerza, y la transferencia de torque."
+    ],
+    [
+     "h3b",
+     "Al principio, si querías mover una trilladora o una segadora, tenías dos opciones."
+    ],
+    [
+     "h3c",
+     "La primera: correas planas, largas y peligrosas, tendidas entre el tractor y la máquina."
+    ],
+    [
+     "h3d",
+     "La segunda: las ruedas del propio implemento, que movían sus mecanismos al rodar."
+    ],
+    [
+     "h3e",
+     "Pero en el barro, esas ruedas resbalaban. Y cuando la rueda se detenía, la máquina se detenía con ella."
+    ],
+    [
+     "h3f",
+     "La solución fue estandarizar un eje de transmisión directo, conectado a la caja de cambios: la toma de fuerza."
+    ],
+    [
+     "h3g",
+     "Un eje cardán lleva el giro del tractor hasta el implemento, sin correas y sin depender del suelo."
+    ],
+    [
+     "h3h",
+     "Seco, mojado o suelto: el eje sigue girando."
+    ],
+    [
+     "h3i",
+     "Así, el tractor dejó de ser un simple sustituto del caballo de tiro."
+    ],
+    [
+     "h3j",
+     "Se convirtió en una central de energía móvil, capaz de mover maquinaria compleja sin importar las condiciones del suelo."
+    ]
+   ]
+  },
+  {
+   "id": "hito4",
+   "lines": [
+    [
+     "h4a",
+     "Hito cuatro: la física de la tracción, y el suelo."
+    ],
+    [
+     "h4b",
+     "Las primeras ruedas eran de hierro, con orejetas metálicas para clavarse en la tierra."
+    ],
+    [
+     "h4c",
+     "Agarraban, sí. Pero cada orejeta que golpeaba el suelo devolvía un impacto a la máquina."
+    ],
+    [
+     "h4d",
+     "Esas vibraciones llegaban al bloque del motor y desajustaban, uno a uno, cada tornillo."
+    ],
+    [
+     "h4e",
+     "Y el daño no se quedaba en el tractor: las ruedas de hierro compactaban la tierra hasta volverla estéril."
+    ],
+    [
+     "h4f",
+     "La solución: neumáticos inflados a baja presión, con un dibujo en espiga direccional y autolimpiante."
+    ],
+    [
+     "h4g",
+     "La elasticidad del caucho empezó a actuar como amortiguador para toda la mecánica."
+    ],
+    [
+     "h4h",
+     "Y la baja presión repartió la carga en una huella mucho más ancha."
+    ],
+    [
+     "h4i",
+     "El mismo peso, sobre más superficie, aprieta menos la tierra."
+    ]
+   ]
+  },
+  {
+   "id": "cierre",
+   "lines": [
+    [
+     "c01a",
+     "Un enganche que no vuelca."
+    ],
+    [
+     "c01b",
+     "Un motor que respira aire limpio."
+    ],
+    [
+     "c01c",
+     "Un eje que entrega su fuerza."
+    ],
+    [
+     "c01d",
+     "Una rueda que no castiga la tierra."
+    ],
+    [
+     "c02",
+     "La durabilidad que hoy damos por sentada no nació de inventar un motor indestructible de un día para otro."
+    ],
+    [
+     "c03",
+     "Nació de identificar cada fallo de raíz, iterar sobre los puntos débiles y aplicar ingeniería sistemática a cada componente."
+    ],
+    [
+     "c04",
+     "¿Tú conocías el peligro de los vuelcos en los primeros tractores? Cuéntanos en los comentarios."
+    ],
+    [
+     "c05",
+     "Y si quieres que tu maquinaria dure, mira nuestro video sobre mantenimiento preventivo."
+    ]
+   ]
+  }
+ ]
+}

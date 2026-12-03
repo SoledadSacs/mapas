@@ -1,0 +1,168 @@
+<template>
+  <style>{{CSS}}</style>
+  <div id="root" data-composition-id="hito3" data-width="1920" data-height="1080">
+    {{DEFS}}
+    {{FIBRE}}
+
+    <!-- A · cartel -->
+    <div id="h3-a" class="clip layer" data-start="0" data-duration="@{h3b}" data-track-index="1">
+      <p id="h3-n" class="num" style="left:230px;top:170px;font-size:700px">3</p>
+      <p id="h3-t1" class="t" style="left:640px;top:330px;font-size:112px">La toma<br>de fuerza</p>
+      <p id="h3-t2" class="lbl" style="left:646px;top:590px;font-size:54px">y la transferencia de torque</p>
+      <svg class="art" viewBox="0 0 1920 1080"><g filter="url(#{{P}}-wob)">{{P("M640 690 Q1050 665 1480 690", "d", 'id="h3-ul" style="stroke:#A2502A;stroke-width:6"')}}</g></svg>
+    </div>
+
+    <!-- B · correas y ruedas que patinan -->
+    <div id="h3-b" class="clip layer" data-start="@{h3b}" data-duration="{{f(T('h3f')-T('h3b'))}}" data-track-index="1">
+      <svg class="art" viewBox="0 0 1920 1080">
+        <g filter="url(#{{P}}-wob)">
+          <path d="M-20 840 L1940 840 L1940 1100 L-20 1100 Z" class="w" fill="#8A6844" opacity=".3" filter="url(#{{P}}-wash)"/>
+          {{P("M-20 840 L1940 840", "s", 'style="stroke-width:5"')}}
+          <g id="h3-thr">
+            <path d="M200 440 L560 440 L560 800 L200 800 Z" class="w" fill="#9c7a52" opacity="0"/>
+            {{P("M200 440 L560 440 L560 800 L200 800 Z M200 440 L260 380 L520 380 L560 440 M260 380 L230 300 L300 290")}}
+            {{at(270, 800, wheel("h3-tw1", 40, 5))}}{{at(500, 800, wheel("h3-tw2", 40, 5))}}
+            {{at(540, 480, wheel("h3-p1", 46, 4))}}
+          </g>
+          <g id="h3-trA"><g transform="translate(1250,840) scale(-0.9,0.9)">{{tractor("h3-ta")}}</g>{{at(1043, 660, wheel("h3-p2", 28, 3))}}</g>
+          <g id="h3-belt">
+            <path id="h3-bw" d="M540 434 Q790 520 1043 632 L1043 688 Q790 600 540 526 Z" class="w" fill="#A2502A" opacity="0" filter="url(#{{P}}-wash)"/>
+            {{P("M540 434 Q790 520 1043 632", "d", 'id="h3-b1" style="stroke-width:6"')}}
+            {{P("M540 526 Q790 600 1043 688", "d", 'id="h3-b2" style="stroke-width:6"')}}
+          </g>
+          <g id="h3-seg">
+            <ellipse id="h3-mud" cx="700" cy="850" rx="260" ry="46" class="w" fill="#4f3a25" opacity="0" filter="url(#{{P}}-wash)"/>
+            {{P("M150 690 L420 620 L1250 620 M1250 620 L1250 700")}}
+            {{P("M700 710 L1100 560 M700 700 L1094 548", "d", 'style="stroke-width:3"')}}
+            {{P("M950 830 L1380 830 " + " ".join(f"M{x} 830 L{x+10} 812 L{x+20} 830" for x in range(950, 1380, 24)))}}
+            {{P("M1100 560 L1150 830 M1250 700 L1300 830")}}
+            {{at(1100, 560, wheel("h3-reel", 150, 6))}}
+            {{at(700, 710, wheel("h3-gw", 120, 8, lug=10))}}
+            <g id="h3-slip">{{P("M560 870 l-40 0 M600 890 l-50 0 M820 870 l40 0 M790 890 l50 0", "d", 'style="stroke:#A2502A;stroke-width:4"')}}</g>
+          </g>
+        </g>
+      </svg>
+      <p id="h3-k1" class="lbl" style="left:210px;top:220px">Trilladora</p>
+      <p id="h3-k0" class="lbl" style="left:1150px;top:880px">Tractor</p>
+      <p id="h3-k2" class="lbl rust" style="left:620px;top:380px">Correas largas y peligrosas</p>
+      <p id="h3-k3" class="lbl" style="left:260px;top:930px">La rueda mueve la máquina</p>
+      <p id="h3-k4" class="t rust" style="left:1300px;top:240px;font-size:96px">Barro</p>
+      <p id="h3-k5" class="lbl rust" style="left:1306px;top:360px">La rueda patina · la máquina se para</p>
+    </div>
+
+    <!-- C · el cardán -->
+    <div id="h3-c" class="clip layer" data-start="@{h3f}" data-duration="{{f(T('h3i')-T('h3f'))}}" data-track-index="1">
+      <svg class="art" viewBox="0 0 1920 1080">
+        <defs><clipPath id="h3-shclip"><path d="M1184 728 L840 688 L837 712 L1181 752 Z"/></clipPath></defs>
+        <g filter="url(#{{P}}-wob)">
+          <path id="h3-g1" d="M-20 840 L1940 840 L1940 1100 L-20 1100 Z" class="w" fill="#B79A74" opacity="0" filter="url(#{{P}}-wash)"/>
+          <path id="h3-g2" d="M-20 840 L1940 840 L1940 1100 L-20 1100 Z" class="w" fill="#4f3a25" opacity="0" filter="url(#{{P}}-wash)"/>
+          <path id="h3-g3" d="M-20 840 L1940 840 L1940 1100 L-20 1100 Z" class="w" fill="#D3BE98" opacity="0" filter="url(#{{P}}-wash)"/>
+          {{P("M-20 840 L1940 840", "s", 'style="stroke-width:5"')}}
+          <g id="h3-bal">
+            <path d="M260 520 L840 520 L840 800 L260 800 Z" class="w" fill="#7d8a5a" opacity="0"/>
+            {{P("M260 520 L840 520 L840 800 L260 800 Z M260 800 L220 840 M260 560 L180 600 L180 800")}}
+            {{at(360, 800, wheel("h3-bw1", 40, 5))}}{{at(720, 800, wheel("h3-bw2", 40, 5))}}
+            {{at(760, 600, wheel("h3-fly", 90, 6))}}
+          </g>
+          <g transform="translate(1350,840) scale(.95)">{{tractor("h3-tc")}}</g>
+          <g id="h3-shaft">
+            {{P("M1184 728 L840 688 M1181 752 L837 712")}}
+            <g clip-path="url(#h3-shclip)"><g id="h3-str">{{"".join(L(800 + i*28, 760, 820 + i*28, 670, "s", 'style="stroke:#A2502A;stroke-width:5"') for i in range(28))}}</g></g>
+            <g id="h3-uj1">{{P("M1184 718 L1184 762 M1170 740 L1200 740", "d", 'style="stroke-width:7"')}}</g>
+            <g id="h3-uj2">{{P("M840 678 L840 722 M826 700 L856 700", "d", 'style="stroke-width:7"')}}</g>
+          </g>
+        </g>
+      </svg>
+      <p id="h3-c1" class="lbl" style="left:1210px;top:240px">Caja de cambios</p>
+      <p id="h3-c2" class="t rust" style="left:250px;top:150px;font-size:96px">Toma de fuerza</p>
+      <p id="h3-c3" class="lbl" style="left:900px;top:600px">Eje cardán</p>
+      <p id="h3-c4" class="lbl" style="left:300px;top:460px">Implemento</p>
+      <p id="h3-s1" class="t" style="left:800px;top:900px;font-size:72px">Seco</p>
+      <p id="h3-s2" class="t" style="left:800px;top:900px;font-size:72px;color:#EEE7D8">Mojado</p>
+      <p id="h3-s3" class="t" style="left:800px;top:900px;font-size:72px">Suelto</p>
+    </div>
+
+    <!-- D · central de energía móvil -->
+    <div id="h3-d" class="clip layer" data-start="@{h3i}" data-duration="{{f(DUR-T('h3i'))}}" data-track-index="1">
+      <div id="h3-cam-d" class="cam"><img src="assets/img/polvo-empacadora.webp" alt="Remolque y empacadora trabajando en un campo segado" /></div>
+      <div style="position:absolute;left:250px;top:170px;transform:rotate(-1.5deg)">
+        <div id="h3-cab" class="strip" style="position:relative"><p class="t" style="position:relative;font-size:64px">Sustituto del caballo</p></div>
+        <div id="h3-cab-x" class="strike" style="left:20px;top:58px;width:600px"></div>
+      </div>
+      <div style="position:absolute;left:250px;top:330px;transform:rotate(-1.5deg)">
+        <div id="h3-cen" class="strip" style="position:relative"><p class="t rust" style="position:relative;font-size:92px">Central de energía móvil</p></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    {{JS}}
+    // A — cartel
+    stamp("#h3-n", 0.02);
+    print("#h3-t1", 0.25, 0.7);
+    print("#h3-t2", 2.0, 0.7);
+    draw("#h3-ul", 2.5, 0.6);
+    // B — trilladora y correa
+    const B = @{h3b};
+    draw("#h3-thr .d", B + 0.1, 1.4, 0.03);
+    wash("#h3-thr .w", B + 1.0, 0.6, 0.45);
+    print("#h3-k1", B + 1.2);
+    print("#h3-k0", B + 3.2);
+    draw("#h3-trA .d", B + 0.8, 1.6, 0.004);
+    wash("#h3-trA .w", B + 1.8, 0.6, 0.5);
+    draw("#h3-b1, #h3-b2", @{h3c} + 0.4, 0.9);
+    wash("#h3-bw", @{h3c} + 1.6, 0.8, 0.28);
+    print("#h3-k2", @{h3c} + 2.0);
+    tl.to("#h3-b1", { attr: { d: "M540 434 Q790 470 1043 632" }, duration: 0.16, ease: "sine.inOut", yoyo: true, repeat: 27 }, @{h3c} + 1.3);
+    tl.to("#h3-b2", { attr: { d: "M540 526 Q790 650 1043 688" }, duration: 0.19, ease: "sine.inOut", yoyo: true, repeat: 23 }, @{h3c} + 1.3);
+    spin("#h3-p1", @{h3c} + 1.3, 4.6, 1400);
+    spin("#h3-p2", @{h3c} + 1.3, 4.6, 2300);
+    // la rueda del implemento
+    out("#h3-thr, #h3-trA, #h3-belt, #h3-k0, #h3-k1, #h3-k2", @{h3d}, 0.4);
+    draw("#h3-seg .d", @{h3d} + 0.4, 1.6, 0.02);
+    print("#h3-k3", @{h3d} + 1.6);
+    spin("#h3-gw", @{h3d} + 1.8, @{h3e} + 1.6 - @{h3d} - 1.8, 360);
+    spin("#h3-reel", @{h3d} + 1.8, @{h3e} + 1.6 - @{h3d} - 1.8, 520);
+    // barro: patina y se detiene
+    wash("#h3-mud", @{h3e} + 0.4, 1.0, 0.75);
+    stamp("#h3-k4", @{h3e} + 0.6);
+    draw("#h3-slip .d", @{h3e} + 1.4, 0.4, 0.05);
+    tl.to("#h3-gw", { rotation: "+=140", duration: 0.7, ease: "none" }, @{h3e} + 1.6);
+    tl.to("#h3-gw", { rotation: "+=10", duration: 1.1, ease: "power3.out" }, @{h3e} + 2.3);
+    tl.to("#h3-reel", { rotation: "+=30", duration: 2.0, ease: "power3.out" }, @{h3e} + 1.6);
+    out("#h3-slip", @{h3e} + 3.4, 0.3);
+    print("#h3-k5", @{h3e} + 3.2, 0.7);
+    // C — toma de fuerza
+    const C = @{h3f};
+    draw("#h3-bal .d", C + 0.1, 1.2, 0.02);
+    wash("#h3-bal .w", C + 0.8, 0.6, 0.45);
+    print("#h3-c4", C + 0.9);
+    draw("#h3-tc-body .d", C + 0.2, 1.4, 0.004);
+    wash("#h3-tc-body .w", C + 1.0, 0.6, 0.5);
+    print("#h3-c1", C + 2.2);
+    draw("#h3-shaft .d", C + 2.6, 0.9, 0.05);
+    tl.fromTo("#h3-str", { opacity: 0 }, { opacity: 1, duration: 0.3 }, C + 3.2);
+    stamp("#h3-c2", C + 4.4);
+    // gira
+    const G = @{h3g};
+    tl.fromTo("#h3-str", { x: 0 }, { x: -28 * 24, duration: 0.3 * 24 * 1.2, ease: "none" }, G + 0.2);
+    tl.fromTo("#h3-uj1, #h3-uj2", { scaleY: 1 }, { scaleY: -1, duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 47, transformOrigin: "50% 50%" }, G + 0.2);
+    spin("#h3-fly", G + 0.2, @{h3i} - G - 0.2, 2400);
+    print("#h3-c3", G + 0.8);
+    // seco · mojado · suelto
+    wash("#h3-g1", @{h3h}, 0.3, 0.6);
+    print("#h3-s1", @{h3h} + 0.1, 0.4);
+    out("#h3-s1", @{h3h} + 0.75, 0.15);
+    wash("#h3-g2", @{h3h} + 0.8, 0.3, 0.85);
+    print("#h3-s2", @{h3h} + 0.9, 0.4);
+    out("#h3-s2, #h3-g2", @{h3h} + 1.6, 0.15);
+    wash("#h3-g3", @{h3h} + 1.7, 0.3, 0.9);
+    print("#h3-s3", @{h3h} + 1.8, 0.4);
+    // D — central de energía móvil
+    cam("#h3-cam-d", @{h3i}, DUR - @{h3i}, { scale: 1.08, x: -60 }, { scale: 1.2, x: -180 });
+    stamp("#h3-cab", @{h3i} + 0.6);
+    strike("#h3-cab-x", @{h3i} + 3.0);
+    stamp("#h3-cen", @{h3j} + 1.4);
+    window.__timelines["hito3"] = tl;
+  </script>
+</template>

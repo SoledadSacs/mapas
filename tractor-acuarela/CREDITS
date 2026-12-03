@@ -1,0 +1,19 @@
+CUATRO ARREGLOS — la historia del tractor en acuarela (45 s)
+
+Imagen: todo pintado en código (canvas 2D). El motor de pinceladas engine.js y el generador
+de papel paper.py vienen de la demo del estilo Watercolor Brush de la biblioteca Lemo-Opuscar
+(github.com/lemomo-ai/lemo-opuscar). Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab.
+Revise LICENSE y REUSE.toml de la biblioteca para los términos aplicables a ese código.
+
+Voz: Kokoro-82M, voz ef_dora (hexgrad, Apache-2.0), vía kokoro-onnx (MIT).
+
+Tipografías (SIL Open Font License 1.1):
+  Cormorant Garamond — Christian Thalmann
+  Caveat — Impallari Type
+  IBM Plex Mono — IBM Corp.
+
+Música y efectos: sintetizados para esta película con core/audio/pluck.py y core/audio/sfx.py
+de la biblioteca Lemo-Opuscar (guitarra Karplus–Strong, kalimba, contrabajo, pad, viento,
+pincel, lápiz, golpes). Sin grabaciones de terceros.
+
+Datos del guion: proporcionados por la autora.

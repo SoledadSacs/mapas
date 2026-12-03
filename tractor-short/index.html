@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Tractor short</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #EEE7D8; }
+      #root { position: relative; width: 1080px; height: 1920px; }
+    </style>
+  </head>
+  <body>
+    <!-- Generado por tools/build.py: los tiempos salen de vo_timing.json -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="41.22" data-width="1080" data-height="1920">
+      <div id="short" class="clip" data-composition-id="short" data-composition-src="compositions/short.html"
+        data-start="0" data-duration="41.22" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <audio id="vo-short" class="clip" src="assets/vo/short.wav" data-start="0" data-duration="41.22" data-track-index="3" data-volume="1"></audio>
+      <audio id="sfx-vuelco" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="24.02" data-duration="2.12" data-track-index="4" data-volume="0.6"></audio>
+      <audio id="sfx-cut-0" class="clip" src="assets/sfx/whoosh-short.mp3" data-start="24.73" data-duration="0.57" data-track-index="5" data-volume="0.35"></audio>
+      <audio id="sfx-cut-1" class="clip" src="assets/sfx/whoosh.mp3" data-start="27.70" data-duration="0.57" data-track-index="6" data-volume="0.35"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

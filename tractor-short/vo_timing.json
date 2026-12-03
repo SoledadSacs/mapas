@@ -1,0 +1,57 @@
+{
+ "short": {
+  "duration": 41.216,
+  "lines": {
+   "s01": {
+    "start": 0.6,
+    "end": 6.338,
+    "text": "Si manejabas un tractor en 1910, una sola piedra podía hacer que se te cayera encima."
+   },
+   "s02": {
+    "start": 6.638,
+    "end": 9.327,
+    "text": "El arado iba enganchado a un solo punto, atrás."
+   },
+   "s03": {
+    "start": 9.627,
+    "end": 13.51,
+    "text": "Si la cuchilla chocaba contra una piedra, el suelo lo frenaba en seco."
+   },
+   "s04": {
+    "start": 13.81,
+    "end": 16.465,
+    "text": "Pero el motor seguía girando, con todo su torque."
+   },
+   "s05": {
+    "start": 16.765,
+    "end": 21.568,
+    "text": "Las ruedas no podían avanzar, así que el tractor giraba sobre sus ruedas traseras."
+   },
+   "s06": {
+    "start": 21.868,
+    "end": 24.732,
+    "text": "Y en menos de un segundo, caía encima del conductor."
+   },
+   "s07": {
+    "start": 25.032,
+    "end": 27.697,
+    "text": "No era un problema de potencia. Era de geometría."
+   },
+   "s08": {
+    "start": 27.997,
+    "end": 31.724,
+    "text": "Harry Ferguson lo resolvió con tres puntos rígidos y un hidráulico."
+   },
+   "s09": {
+    "start": 32.024,
+    "end": 36.505,
+    "text": "Cuanta más resistencia opone la tierra, más peso carga sobre el eje trasero."
+   },
+   "s10": {
+    "start": 36.805,
+    "end": 40.116,
+    "text": "La misma fuerza que antes lo volcaba, ahora lo pega al suelo."
+   }
+  }
+ }
+}

@@ -1,0 +1,164 @@
+<template>
+  <style>{{CSS}}</style>
+  <div id="root" data-composition-id="short" data-width="1080" data-height="1920">
+    {{DEFS}}
+    {{FIBRE}}
+
+    <!-- A · el vuelco -->
+    <div id="sh-a" class="clip layer" data-start="0" data-duration="@{s07}" data-track-index="1">
+      <svg class="art" viewBox="0 0 1080 1920">
+        <g filter="url(#{{P}}-wob)">
+          <path d="M-20 1150 L1100 1150 L1100 1410 L-20 1410 Z" class="w" id="sh-soil" fill="#8A6844" opacity="0" filter="url(#{{P}}-wash)"/>
+          {{P("M-20 1150 L1100 1150", "s", 'id="sh-ground" style="stroke-width:5"')}}
+          <g id="sh-scroll">
+            {{"".join(P(f"M{x} {1180 + (x*7)%60} l22 -6 M{x+40} {1230 + (x*13)%80} l18 4", "s", 'style="stroke-width:3;stroke:#5b4630"') for x in range(-200, 2400, 150))}}
+            <g transform="translate(1300,1200)">
+              <path d="M-70 10 L-55 -40 L0 -58 L60 -40 L78 8 L40 48 L-30 50 Z" class="w" fill="#8f8a84" opacity="1"/>
+              {{P("M-70 10 L-55 -40 L0 -58 L60 -40 L78 8 L40 48 L-30 50 Z", "s", 'style="stroke-width:5"')}}
+            </g>
+          </g>
+          <g transform="translate(470,1150)">
+            <g id="sh-plow">
+              {{P("M-70 -118 L-300 -40 L-330 30")}}
+              <path d="M-336 46 L-300 -26 L-252 -6 L-288 62 Z" class="w" fill="#6F7378" opacity="0"/>
+              {{P("M-336 46 L-300 -26 L-252 -6 L-288 62 Z")}}
+            </g>
+            {{tractor("sh-tr")}}
+            <circle id="sh-hitch" cx="-70" cy="-118" r="15" fill="#A2502A" opacity="0"/>
+            <g id="sh-hit">{{"".join(L(-300 + 40*math.cos(a), 40 + 40*math.sin(a), -300 + 75*math.cos(a), 40 + 75*math.sin(a), "d", 'style="stroke:#A2502A;stroke-width:5"') for a in [i*math.pi/4 for i in range(8)])}}</g>
+            {{arc_arrow(0, -150, 215, -150, 60, id="sh-torque")}}
+          </g>
+          {{arrow(400, 1290, 160, 1290, id="sh-res")}}
+          {{P("M250 895 Q300 960 392 1024", "d", 'id="sh-lead" style="stroke:#A2502A;stroke-width:4"')}}
+        </g>
+      </svg>
+      <p id="sh-year" class="num" style="left:120px;top:335px;font-size:270px">1910</p>
+      <p id="sh-hook" class="t" style="left:124px;top:590px;font-size:72px">El tractor<br>que volcaba</p>
+      <p id="sh-l1" class="lbl" style="left:120px;top:830px;font-size:40px">Un solo punto</p>
+      <p id="sh-l2" class="lbl rust" style="left:420px;top:1180px;font-size:40px">El suelo frena</p>
+      <p id="sh-l3" class="lbl rust" style="left:120px;top:600px;font-size:46px">El motor sigue girando</p>
+      <p id="sh-1s" class="num" style="left:560px;top:330px;font-size:230px">&lt; 1 s</p>
+    </div>
+
+    <!-- B · potencia no; geometría -->
+    <div id="sh-b" class="clip layer" data-start="@{s07}" data-duration="{{f(T('s08')-T('s07'))}}" data-track-index="1">
+      <p id="sh-pot" class="t" style="left:150px;top:640px;font-size:140px">Potencia</p>
+      <div id="sh-pot-x" class="strike" style="left:130px;top:725px;width:640px"></div>
+      <p id="sh-geo" class="t rust" style="left:130px;top:880px;font-size:150px">Geometría</p>
+    </div>
+
+    <!-- C · tres puntos de Ferguson -->
+    <div id="sh-c" class="clip layer" data-start="@{s08}" data-duration="{{f(DUR-T('s08'))}}" data-track-index="1">
+      <svg class="art" viewBox="0 0 1080 1920">
+        <g filter="url(#{{P}}-wob)">
+          <g transform="translate(-115,619.4) scale(.62)">
+            <path d="M-20 880 L1940 880 L1940 1100 L-20 1100 Z" class="w" fill="#8A6844" opacity=".35" filter="url(#{{P}}-wash)"/>
+            {{P("M-20 880 L1940 880", "s", 'style="stroke-width:6"')}}
+            <g id="sh-trk">
+              {{P("M1940 420 L1660 420 L1620 500 L1620 700 L1940 700", "s", 'style="stroke-width:6"')}}
+              <path d="M1940 420 L1660 420 L1620 500 L1620 700 L1940 700 Z" class="w" fill="#6F7378" opacity=".3"/>
+              {{P("M1190 520 Q1450 300 1710 520", "s", 'style="stroke-width:7"')}}
+              <g transform="translate(1450,650)"><g id="sh-tire">{{wheel("sh-rw2", 230, 10, tire=True, cls="s")}}</g></g>
+            </g>
+            <path id="sh-tri" d="M1130 760 L1110 520 L790 560 L760 790 Z" class="w" fill="#A2502A" opacity="0" filter="url(#{{P}}-wash)"/>
+            <g id="sh-impl">
+              {{P("M760 790 L790 560 M760 790 L420 800 M420 800 L400 850 M600 796 L585 850", "d", 'style="stroke-width:6"')}}
+              <path d="M370 880 L400 830 L440 846 L410 896 Z M555 880 L585 830 L625 846 L595 896 Z" class="w" fill="#6F7378" opacity="0"/>
+              {{P("M370 880 L400 830 L440 846 L410 896 Z M555 880 L585 830 L625 846 L595 896 Z", "d", 'style="stroke-width:6"')}}
+            </g>
+            {{P("M1130 760 L760 790", "d", 'id="sh-low1" style="stroke-width:13"')}}
+            {{P("M1150 772 L780 802", "d", 'id="sh-low2" style="stroke-width:7;opacity:.55"')}}
+            {{P("M1110 520 L790 560", "d", 'id="sh-top" style="stroke-width:13"')}}
+            <g id="sh-hyd">
+              <path d="M1160 400 L1270 400 L1270 470 L1160 470 Z" class="w" fill="#C08A2E" opacity="0"/>
+              {{P("M1160 400 L1270 400 L1270 470 L1160 470 Z M1180 435 L1040 500 M1040 500 L975 776", "d", 'style="stroke-width:6"')}}
+            </g>
+            {{arrow(1450, 130, 1450, 395, w=14, head=46, id="sh-peso")}}
+            {{arrow(470, 1010, 230, 1010, w=12, head=40, id="sh-res2")}}
+            <g id="sh-grip">{{"".join(L(x, 884, x - 18, 908, "d", 'style="stroke-width:6"') for x in range(1300, 1620, 26))}}</g>
+          </g>
+        </g>
+      </svg>
+      <div style="position:absolute;left:120px;top:310px;transform:rotate(-2deg)">
+        <div id="sh-fer" class="strip" style="position:relative"><p class="t" style="position:relative;font-size:76px">Harry Ferguson</p></div>
+      </div>
+      <p id="sh-k1" class="lbl" style="left:360px;top:1136px;font-size:36px">2 abajo</p>
+      <p id="sh-k2" class="lbl" style="left:370px;top:865px;font-size:36px">1 arriba</p>
+      <p id="sh-k3" class="lbl" style="left:575px;top:802px;font-size:36px;color:#8a5f14">Hidráulico</p>
+      <p id="sh-k4" class="lbl rust" style="left:470px;top:630px;font-size:40px">Peso al eje trasero</p>
+      <p id="sh-k5" class="lbl rust" style="left:120px;top:1186px;font-size:32px">Resistencia</p>
+      <p id="sh-k6" class="lbl" style="left:730px;top:1186px;font-size:34px">Agarre</p>
+      <p id="sh-fin1" class="t" style="left:120px;top:310px;font-size:88px">Misma fuerza.</p>
+      <p id="sh-fin2" class="t rust" style="left:120px;top:420px;font-size:88px">Otra dirección.</p>
+    </div>
+  </div>
+  <script>
+    {{JS}}
+    // A — gancho: el texto está desde el cuadro 0
+    draw("#sh-ground", 0, 0.6);
+    wash("#sh-soil", 0.2, 0.8, 0.35);
+    draw("#sh-tr-body .d", 0, 1.6, 0.003);
+    wash("#sh-tr-body .w", 1.0, 0.6, 0.5);
+    out("#sh-year, #sh-hook", @{s02} - 0.2, 0.3);
+    // un solo punto
+    draw("#sh-plow .d", @{s02}, 0.8, 0.15);
+    wash("#sh-plow .w", @{s02} + 0.5, 0.5, 0.5);
+    wash("#sh-hitch", @{s02} + 1.2, 0.3, 1);
+    print("#sh-l1", @{s02} + 1.3);
+    draw("#sh-lead", @{s02} + 1.5, 0.4);
+    // avanza hasta el choque
+    const HIT = @{s03} + 2.1;
+    tl.fromTo("#sh-scroll", { x: 0 }, { x: -1030, duration: HIT - @{s03}, ease: "none" }, @{s03});
+    spin("#sh-tr-rw", @{s03}, HIT - @{s03}, 700);
+    spin("#sh-tr-fw", @{s03}, HIT - @{s03}, 1400);
+    out("#sh-l1, #sh-lead", @{s03}, 0.3);
+    draw("#sh-hit .d", HIT, 0.25);
+    tl.fromTo("#sh-plow", { x: 0 }, { x: 6, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }, HIT);
+    draw("#sh-res .d", HIT + 0.2, 0.5);
+    print("#sh-l2", HIT + 0.4);
+    // el motor sigue
+    draw("#sh-torque .d", @{s04} + 0.2, 0.7);
+    print("#sh-l3", @{s04} + 0.6);
+    tl.to("#sh-tr-rw", { rotation: "+=700", duration: @{s06} + 1.6 - @{s04}, ease: "none" }, @{s04});
+    // vuelco
+    out("#sh-hit, #sh-l2, #sh-res", @{s05}, 0.3);
+    tl.fromTo("#sh-tr-body", { rotation: 0 }, { rotation: -14, duration: 3.6, ease: "power1.in", transformOrigin: "50% 50%" }, @{s05} + 0.6);
+    tl.to("#sh-tr-body", { rotation: -34, duration: 1.6, ease: "power1.inOut" }, @{s05} + 4.2);
+    tl.to("#sh-tr-body", { rotation: -104, duration: 0.6, ease: "power3.in" }, @{s06} + 1.55);
+    out("#sh-torque, #sh-l3", @{s06} + 1.5, 0.2);
+    tl.fromTo("#sh-a svg", { x: 0 }, { x: -12, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }, @{s06} + 2.15);
+    stamp("#sh-1s", @{s06} + 2.25);
+    // B — potencia / geometría
+    print("#sh-pot", @{s07} + 0.05, 0.5);
+    strike("#sh-pot-x", @{s07} + 1.1);
+    stamp("#sh-geo", @{s07} + 1.7);
+    // C — tres puntos
+    const C = @{s08};
+    stamp("#sh-fer", C + 0.05);
+    draw("#sh-c svg .s", C, 0.01);
+    tl.fromTo("#sh-trk", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, C);
+    draw("#sh-impl .d", C + 0.2, 0.8, 0.1);
+    wash("#sh-impl .w", C + 0.6, 0.5, 0.5);
+    draw("#sh-low1, #sh-low2", C + 1.5, 0.6, 0.15);
+    draw("#sh-top", C + 1.9, 0.6);
+    wash("#sh-tri", C + 2.2, 0.7, 0.35);
+    print("#sh-k1", C + 1.8);
+    print("#sh-k2", C + 2.2);
+    draw("#sh-hyd .d", C + 2.7, 0.7, 0.1);
+    wash("#sh-hyd .w", C + 3.0, 0.5, 0.6);
+    print("#sh-k3", C + 3.0);
+    // resistencia → peso abajo
+    draw("#sh-res2 .d", @{s09} + 0.3, 0.6);
+    print("#sh-k5", @{s09} + 0.6);
+    draw("#sh-peso .d", @{s09} + 2.2, 0.7);
+    print("#sh-k4", @{s09} + 2.5);
+    tl.fromTo("#sh-tire", { scaleY: 1 }, { scaleY: 0.955, duration: 0.6, ease: "power2.out", transformOrigin: "50% 100%" }, @{s09} + 2.7);
+    draw("#sh-grip .d", @{s09} + 3.1, 0.6, 0.03);
+    print("#sh-k6", @{s09} + 3.4);
+    // cierre
+    out("#sh-fer", @{s10} - 0.1, 0.25);
+    print("#sh-fin1", @{s10} + 0.2, 0.6);
+    print("#sh-fin2", @{s10} + 1.9, 0.6);
+    window.__timelines["short"] = tl;
+  </script>
+</template>

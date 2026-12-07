@@ -1,0 +1,657 @@
+{
+ "voice": "ef_dora",
+ "speed": 1.08,
+ "gap": 0.32,
+ "seseo": true,
+ "pron": {
+  "OEE": "o e ˈe",
+  "OTIF": "ˈotif",
+  "yield": "jˈiːld",
+  "packout": "pˈækaʊt",
+  "On Time In Full": "ˌɔn tˈaɪm ɪn fˈʊl",
+  "Cost of Goods Sold": "kˈɔst ʌv ɡˈʊdz sˈoʊld"
+ },
+ "chapters": [
+  {
+   "id": "gancho",
+   "lines": [
+    [
+     "g01",
+     "Imagina que llegas a una reunión de resultados."
+    ],
+    [
+     "g02",
+     "Tu gerente de producción te dice que alcanzó un OEE del noventa por ciento."
+    ],
+    [
+     "g03",
+     "Tu equipo de mejora continua reporta que superó la meta de productividad."
+    ],
+    [
+     "g04",
+     "Y mantenimiento te dice que redujo las fallas de los equipos."
+    ],
+    [
+     "g05",
+     "Todos tus indicadores están en verde."
+    ],
+    [
+     "g06",
+     "Pero cuando el director financiero presenta los resultados del mes, descubres que la utilidad bruta de la empresa cayó un treinta y tres por ciento."
+    ],
+    [
+     "g07",
+     "¿Cómo es posible?"
+    ],
+    [
+     "g08",
+     "Porque una cosa es tener procesos eficientes, y otra muy diferente es tener una operación rentable."
+    ],
+    [
+     "g09",
+     "Hoy te voy a enseñar cinco indicadores que te ayudarán a entender cómo piensa un Director de Operaciones y, sobre todo, cómo conecta sus decisiones con el estado de resultados de una empresa."
+    ]
+   ]
+  },
+  {
+   "id": "mentalidad",
+   "lines": [
+    [
+     "m01",
+     "Cuando eres responsable de un proceso, normalmente buscas mejorar su desempeño."
+    ],
+    [
+     "m02",
+     "Pero cuando eres responsable de toda una operación, tu perspectiva tiene que cambiar."
+    ],
+    [
+     "m03",
+     "Ya no puedes tomar decisiones pensando únicamente en una máquina, una línea de producción o un departamento."
+    ],
+    [
+     "m04",
+     "Tienes que comprender cómo interactúan todas las partes del negocio."
+    ],
+    [
+     "m05",
+     "Necesitas saber qué demanda debes atender, qué capacidad tienes disponible, cuánto te cuesta utilizarla y qué valor económico estás generando."
+    ],
+    [
+     "m06",
+     "Y estos son los cinco indicadores con los que comenzaría."
+    ]
+   ]
+  },
+  {
+   "id": "ind1",
+   "lines": [
+    [
+     "a01",
+     "Indicador uno: cumplimiento de los compromisos comerciales."
+    ],
+    [
+     "a02",
+     "El primer indicador no comienza dentro de la planta."
+    ],
+    [
+     "a03",
+     "Comienza con el cliente."
+    ],
+    [
+     "a04",
+     "Antes de preguntarme cuánto produjimos, necesito saber si estamos entregando lo que el negocio se comprometió a vender."
+    ],
+    [
+     "a05",
+     "En la cantidad correcta, en el momento correcto y cumpliendo las especificaciones acordadas."
+    ],
+    [
+     "a06",
+     "Uno de los indicadores que utilizamos para evaluar este desempeño es el OTIF: On Time In Full."
+    ],
+    [
+     "a07",
+     "Supongamos que tenías cien pedidos comprometidos durante la semana, pero solamente noventa fueron entregados completos y a tiempo."
+    ],
+    [
+     "a08",
+     "Tu OTIF es del noventa por ciento."
+    ],
+    [
+     "a09",
+     "Ahora bien, como Director de Operaciones, no me conformaría con conocer ese porcentaje."
+    ],
+    [
+     "a10",
+     "Necesito saber:"
+    ],
+    [
+     "a11",
+     "¿Cuáles fueron los clientes afectados?"
+    ],
+    [
+     "a12",
+     "¿Qué volumen dejamos de entregar?"
+    ],
+    [
+     "a13",
+     "¿Qué ingresos están en riesgo?"
+    ],
+    [
+     "a14",
+     "¿Qué restricciones provocaron el incumplimiento?"
+    ],
+    [
+     "a15",
+     "¿Existe riesgo de perder al cliente?"
+    ],
+    [
+     "a16",
+     "Porque puedo tener una planta altamente productiva y, al mismo tiempo, estar fallándole a mis clientes: produciendo lo que no necesitan, o entregándolo cuando ya no lo necesitan."
+    ]
+   ]
+  },
+  {
+   "id": "ind2",
+   "lines": [
+    [
+     "b01",
+     "Indicador dos: balance entre demanda y capacidad efectiva."
+    ],
+    [
+     "b02",
+     "El segundo indicador me permite pasar de una gestión reactiva a una gestión anticipada."
+    ],
+    [
+     "b03",
+     "Si ya sé lo que el cliente necesita, ahora tengo que determinar si mi operación tiene la capacidad de entregarlo."
+    ],
+    [
+     "b04",
+     "Y aquí existe una diferencia fundamental entre capacidad instalada y capacidad efectiva."
+    ],
+    [
+     "b05",
+     "Imagina que tu empresa necesita producir mil toneladas durante la próxima semana."
+    ],
+    [
+     "b06",
+     "Tus equipos tienen una capacidad instalada de mil doscientas toneladas."
+    ],
+    [
+     "b07",
+     "En teoría, no deberías tener ningún problema."
+    ],
+    [
+     "b08",
+     "Pero cuando consideras la disponibilidad de los equipos, la productividad de las personas, el suministro de materiales y las restricciones logísticas, descubres que solamente puedes producir ochocientas toneladas."
+    ],
+    [
+     "b09",
+     "Tienes una brecha de doscientas toneladas."
+    ],
+    [
+     "b10",
+     "Y lo más importante es que puedes identificarla antes de que ocurra el incumplimiento."
+    ],
+    [
+     "b11",
+     "Aquí es donde entran los indicadores que seguramente ya conoces:"
+    ],
+    [
+     "b12",
+     "OEE, productividad de la mano de obra, disponibilidad de equipos, tiempo de ciclo, capacidad de abastecimiento y restricciones logísticas."
+    ],
+    [
+     "b13",
+     "Pero observa que no estoy intentando maximizar cada uno de ellos de manera independiente."
+    ],
+    [
+     "b14",
+     "Estoy utilizándolos para recuperar la capacidad que el negocio realmente necesita."
+    ],
+    [
+     "b15",
+     "Y si mi capacidad ya cubre la demanda, seguir incrementando la producción podría generar inventarios innecesarios, consumir capital de trabajo y aumentar mis costos de almacenamiento."
+    ],
+    [
+     "b16",
+     "Un Director de Operaciones no necesita producir todo lo que puede."
+    ],
+    [
+     "b17",
+     "Necesita producir lo que el negocio requiere, bajo las condiciones más competitivas posibles."
+    ]
+   ]
+  },
+  {
+   "id": "ind3",
+   "lines": [
+    [
+     "c01",
+     "Indicador tres: recuperación económica de materia prima."
+    ],
+    [
+     "c02",
+     "El tercer indicador es especialmente importante en industrias donde la materia prima representa una proporción significativa del costo del producto."
+    ],
+    [
+     "c03",
+     "Me refiero al rendimiento de materia prima."
+    ],
+    [
+     "c04",
+     "En una planta de procesamiento podemos llamarlo yield. En un empaque agrícola, podemos utilizar el concepto de packout."
+    ],
+    [
+     "c05",
+     "Tradicionalmente calculamos el rendimiento dividiendo las unidades vendibles entre las unidades de materia prima ingresadas."
+    ],
+    [
+     "c06",
+     "Pero desde una perspectiva directiva, necesitamos ir un paso más allá."
+    ],
+    [
+     "c07",
+     "No solamente debemos conocer cuántos kilogramos recuperamos, sino cuánto valor económico recuperamos."
+    ],
+    [
+     "c08",
+     "Supongamos que procesamos cien toneladas de fruta."
+    ],
+    [
+     "c09",
+     "En el primer escenario obtenemos setenta toneladas de primera calidad, veinte de segunda y diez de merma."
+    ],
+    [
+     "c10",
+     "En el segundo escenario, cinco toneladas de primera calidad pasan a segunda."
+    ],
+    [
+     "c11",
+     "En ambos casos tenemos un rendimiento del noventa por ciento."
+    ],
+    [
+     "c12",
+     "Si únicamente miramos ese indicador, podríamos pensar que los dos escenarios son iguales."
+    ],
+    [
+     "c13",
+     "Pero financieramente no lo son."
+    ],
+    [
+     "c14",
+     "Supongamos que la primera calidad se vende a veinticinco pesos por kilogramo, y la segunda a ocho pesos."
+    ],
+    [
+     "c15",
+     "Acabamos de perder ochenta y cinco mil pesos de valor comercial sin que nuestro indicador tradicional de rendimiento detecte una desviación."
+    ],
+    [
+     "c16",
+     "El impacto final en el margen dependerá también de los costos asociados."
+    ],
+    [
+     "c17",
+     "Por eso, cuando analizo una operación, necesito conectar el rendimiento físico con el rendimiento económico."
+    ],
+    [
+     "c18",
+     "Y necesito identificar dónde se está destruyendo ese valor."
+    ],
+    [
+     "c19",
+     "¿En la compra de materia prima?"
+    ],
+    [
+     "c20",
+     "¿Durante el almacenamiento?"
+    ],
+    [
+     "c21",
+     "¿En la selección?"
+    ],
+    [
+     "c22",
+     "¿En las condiciones del proceso?"
+    ],
+    [
+     "c23",
+     "¿En el manejo del producto?"
+    ]
+   ]
+  },
+  {
+   "id": "ind4",
+   "lines": [
+    [
+     "d01",
+     "Indicador cuatro: el costo de los bienes vendidos."
+    ],
+    [
+     "d02",
+     "Ahora llegamos a uno de los indicadores financieros que todo Director de Operaciones debería dominar."
+    ],
+    [
+     "d03",
+     "El costo de los bienes vendidos, conocido como COGS por sus siglas en inglés: Cost of Goods Sold."
+    ],
+    [
+     "d04",
+     "Este indicador representa el costo asociado a los productos que la empresa efectivamente vendió durante un periodo."
+    ],
+    [
+     "d05",
+     "En una empresa manufacturera o agroindustrial, normalmente incorpora el costo de la materia prima, los materiales directos, la mano de obra y los costos indirectos de fabricación que corresponden a esos productos."
+    ],
+    [
+     "d06",
+     "Pero atención: el costo de producción y el costo de los bienes vendidos no son necesariamente lo mismo."
+    ],
+    [
+     "d07",
+     "Si produces cien mil unidades y solamente vendes ochenta mil, parte del costo de las unidades restantes permanece en inventario."
+    ],
+    [
+     "d08",
+     "Producir más no significa automáticamente generar más ingresos, ni recuperar el dinero invertido."
+    ],
+    [
+     "d09",
+     "Ahora veamos un ejemplo."
+    ],
+    [
+     "d10",
+     "Tu empresa tiene ventas mensuales de veinte millones de pesos."
+    ],
+    [
+     "d11",
+     "Presupuestaste un costo de bienes vendidos de catorce millones."
+    ],
+    [
+     "d12",
+     "Sin embargo, al cerrar el mes, el costo real fue de dieciséis millones."
+    ],
+    [
+     "d13",
+     "¿Qué sucedió con esos dos millones de pesos adicionales?"
+    ],
+    [
+     "d14",
+     "Un gerente podría llegar a esta reunión diciendo que la materia prima aumentó un millón de pesos."
+    ],
+    [
+     "d15",
+     "Pero un Director de Operaciones necesita explicar por qué."
+    ],
+    [
+     "d16",
+     "¿Compramos materia prima más cara?"
+    ],
+    [
+     "d17",
+     "¿Disminuyó el rendimiento?"
+    ],
+    [
+     "d18",
+     "¿Incrementamos los consumos por unidad?"
+    ],
+    [
+     "d19",
+     "¿Cambió la mezcla de productos?"
+    ],
+    [
+     "d20",
+     "¿Produjimos un volumen diferente al presupuestado?"
+    ],
+    [
+     "d21",
+     "¿Tuvimos una menor absorción de costos fijos?"
+    ],
+    [
+     "d22",
+     "Lo mismo sucede con la mano de obra."
+    ],
+    [
+     "d23",
+     "No basta con saber que gastamos cuatrocientos mil pesos adicionales."
+    ],
+    [
+     "d24",
+     "Necesito distinguir si fue consecuencia de un incremento salarial, horas extras, tiempos de espera, baja productividad o una planeación inadecuada."
+    ],
+    [
+     "d25",
+     "Este análisis es lo que nos permite conectar los indicadores operativos con las desviaciones financieras."
+    ],
+    [
+     "d26",
+     "El OEE, la productividad, el rendimiento y los consumos específicos dejan de ser números aislados."
+    ],
+    [
+     "d27",
+     "Se convierten en variables que podemos utilizar para explicar el comportamiento de nuestro costo."
+    ],
+    [
+     "d28",
+     "Y algo fundamental: para evaluar correctamente el desempeño, debemos separar el efecto del volumen, del precio, de la mezcla y de la eficiencia, utilizando un presupuesto flexible, es decir, ajustado al volumen real, cuando corresponda."
+    ],
+    [
+     "d29",
+     "De lo contrario, podríamos atribuir a la operación una desviación que realmente surgió de un cambio comercial o externo."
+    ]
+   ]
+  },
+  {
+   "id": "ind5",
+   "lines": [
+    [
+     "e01",
+     "Indicador cinco: rentabilidad y generación de valor."
+    ],
+    [
+     "e02",
+     "Finalmente, llegamos al indicador que conecta todas las decisiones anteriores con el resultado del negocio: la rentabilidad."
+    ],
+    [
+     "e03",
+     "¿Recuerdas la reunión con la que empezamos este video? Es exactamente este caso."
+    ],
+    [
+     "e04",
+     "La empresa vendió veinte millones de pesos."
+    ],
+    [
+     "e05",
+     "Esperaba tener un costo de bienes vendidos de catorce millones, pero terminó gastando dieciséis."
+    ],
+    [
+     "e06",
+     "Veamos cómo impacta esto en el estado de resultados."
+    ],
+    [
+     "e07",
+     "Con exactamente las mismas ventas, nuestra utilidad bruta pasó de seis millones a cuatro millones."
+    ],
+    [
+     "e08",
+     "Una reducción del treinta y tres por ciento."
+    ],
+    [
+     "e09",
+     "Y todavía necesitamos cubrir los gastos administrativos, comerciales y los demás gastos operativos de la empresa."
+    ],
+    [
+     "e10",
+     "Por eso, un Director de Operaciones debe comprender, como mínimo, cuatro conceptos financieros."
+    ],
+    [
+     "e11",
+     "La utilidad bruta me dice cuánto queda después de cubrir el costo de lo que vendimos."
+    ],
+    [
+     "e12",
+     "El margen bruto me ayuda a entender la rentabilidad de los productos vendidos."
+    ],
+    [
+     "e13",
+     "El margen de contribución me permite evaluar decisiones económicas relacionadas con los productos, el volumen y la utilización de recursos limitados."
+    ],
+    [
+     "e14",
+     "Y la utilidad operativa me permite comprender el resultado de la operación del negocio después de considerar sus gastos operativos."
+    ],
+    [
+     "e15",
+     "Imagina ahora que tienes dos productos compitiendo por la capacidad de una misma línea de producción."
+    ],
+    [
+     "e16",
+     "El producto A tiene un mayor margen de contribución por unidad."
+    ],
+    [
+     "e17",
+     "Pero el producto B genera una mayor contribución por cada hora de utilización de la línea."
+    ],
+    [
+     "e18",
+     "Si esa línea es mi cuello de botella y existe demanda suficiente para ambos productos, el producto B podría ser económicamente más atractivo."
+    ],
+    [
+     "e19",
+     "Por supuesto, también necesito considerar los compromisos comerciales, las restricciones de materiales y las demás condiciones del negocio."
+    ],
+    [
+     "e20",
+     "Este es el tipo de decisiones que debe tomar un Director de Operaciones."
+    ],
+    [
+     "e21",
+     "No solamente cómo producir más rápido, sino cómo utilizar los recursos limitados de la empresa para generar el mayor valor posible."
+    ]
+   ]
+  },
+  {
+   "id": "revelacion",
+   "lines": [
+    [
+     "r01",
+     "Ahora observa lo que sucede cuando conectamos estos cinco indicadores."
+    ],
+    [
+     "r02",
+     "La demanda nos dice qué necesita el negocio."
+    ],
+    [
+     "r03",
+     "La capacidad nos dice si podemos cumplirlo."
+    ],
+    [
+     "r04",
+     "La recuperación de materia prima nos dice cuánto valor estamos aprovechando."
+    ],
+    [
+     "r05",
+     "El costo de los bienes vendidos nos muestra cómo se reflejan nuestras decisiones en el resultado financiero."
+    ],
+    [
+     "r06",
+     "Y la rentabilidad nos confirma si estamos generando valor."
+    ],
+    [
+     "r07",
+     "Todo esto, por supuesto, sin comprometer la seguridad de las personas, la calidad, la inocuidad ni el cumplimiento legal."
+    ],
+    [
+     "r08",
+     "Debajo de estos cinco indicadores existen decenas de indicadores operativos que nos ayudan a explicar los resultados."
+    ],
+    [
+     "r09",
+     "Pero el error que muchas organizaciones cometen es gestionar cada indicador de manera independiente."
+    ],
+    [
+     "r10",
+     "Producción intenta maximizar el volumen."
+    ],
+    [
+     "r11",
+     "Mantenimiento intenta maximizar la disponibilidad."
+    ],
+    [
+     "r12",
+     "Compras intenta minimizar el precio."
+    ],
+    [
+     "r13",
+     "Logística intenta reducir el costo de transporte."
+    ],
+    [
+     "r14",
+     "Y cada departamento puede estar cumpliendo sus objetivos mientras la empresa pierde rentabilidad."
+    ],
+    [
+     "r15",
+     "Porque optimizar individualmente las partes de un sistema no garantiza optimizar el sistema completo."
+    ],
+    [
+     "r16",
+     "La función de un Director de Operaciones es sincronizar esas decisiones para alcanzar los resultados del negocio."
+    ]
+   ]
+  },
+  {
+   "id": "cierre",
+   "lines": [
+    [
+     "z01",
+     "En tu próxima reunión de resultados, te invito a hacer un ejercicio diferente."
+    ],
+    [
+     "z02",
+     "No preguntes únicamente por qué disminuyó el OEE, o por qué incumplimos la meta de productividad."
+    ],
+    [
+     "z03",
+     "Comienza preguntando:"
+    ],
+    [
+     "z04",
+     "¿Qué resultado esperaba el negocio?"
+    ],
+    [
+     "z05",
+     "¿Qué resultado obtuvimos?"
+    ],
+    [
+     "z06",
+     "¿Qué desviaciones operativas explican la diferencia?"
+    ],
+    [
+     "z07",
+     "¿Y qué decisiones necesitamos tomar para corregirla?"
+    ],
+    [
+     "z08",
+     "Porque la excelencia operacional no consiste en tener todos los indicadores en verde."
+    ],
+    [
+     "z09",
+     "Consiste en construir un sistema capaz de cumplir sus compromisos, controlar sus riesgos y generar valor económico de manera sostenible."
+    ],
+    [
+     "z10",
+     "Si quieres aprender a conectar los indicadores operativos con los resultados financieros de tu empresa, suscríbete a SIKE."
+    ],
+    [
+     "z11",
+     "En el próximo video vamos a desglosar el costo de los bienes vendidos, y te enseñaré cómo identificar las pérdidas económicas que se esconden detrás de cada proceso."
+    ],
+    [
+     "z12",
+     "Nos vemos en el siguiente video."
+    ]
+   ]
+  }
+ ]
+}

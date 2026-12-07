@@ -1,0 +1,595 @@
+1
+00:00:00,600 --> 00:00:03,559
+Imagina que llegas a una reunión de resultados.
+
+2
+00:00:03,629 --> 00:00:07,792
+Tu gerente de producción te dice que alcanzó un OEE del noventa por ciento.
+
+3
+00:00:07,862 --> 00:00:12,021
+Tu equipo de mejora continua reporta que superó la meta de productividad.
+
+4
+00:00:12,091 --> 00:00:15,575
+Y mantenimiento te dice que redujo las fallas de los equipos.
+
+5
+00:00:15,645 --> 00:00:18,026
+Todos tus indicadores están en verde.
+
+6
+00:00:18,096 --> 00:00:26,230
+Pero cuando el director financiero presenta los resultados del mes, descubres que la utilidad bruta de la empresa cayó un treinta y tres por ciento.
+
+7
+00:00:26,300 --> 00:00:27,595
+¿Cómo es posible?
+
+8
+00:00:28,015 --> 00:00:33,851
+Porque una cosa es tener procesos eficientes, y otra muy diferente es tener una operación rentable.
+
+9
+00:00:33,921 --> 00:00:44,610
+Hoy te voy a enseñar cinco indicadores que te ayudarán a entender cómo piensa un Director de Operaciones y, sobre todo, cómo conecta sus decisiones con el estado de resultados de una empresa.
+
+10
+00:00:46,680 --> 00:00:51,468
+Cuando eres responsable de un proceso, normalmente buscas mejorar su desempeño.
+
+11
+00:00:51,538 --> 00:00:56,247
+Pero cuando eres responsable de toda una operación, tu perspectiva tiene que cambiar.
+
+12
+00:00:56,317 --> 00:01:02,601
+Ya no puedes tomar decisiones pensando únicamente en una máquina, una línea de producción o un departamento.
+
+13
+00:01:02,671 --> 00:01:06,461
+Tienes que comprender cómo interactúan todas las partes del negocio.
+
+14
+00:01:06,531 --> 00:01:14,665
+Necesitas saber qué demanda debes atender, qué capacidad tienes disponible, cuánto te cuesta utilizarla y qué valor económico estás generando.
+
+15
+00:01:14,735 --> 00:01:17,973
+Y estos son los cinco indicadores con los que comenzaría.
+
+16
+00:01:19,440 --> 00:01:22,997
+Indicador uno: cumplimiento de los compromisos comerciales.
+
+17
+00:01:23,067 --> 00:01:26,157
+El primer indicador no comienza dentro de la planta.
+
+18
+00:01:26,227 --> 00:01:27,864
+Comienza con el cliente.
+
+19
+00:01:27,934 --> 00:01:34,568
+Antes de preguntarme cuánto produjimos, necesito saber si estamos entregando lo que el negocio se comprometió a vender.
+
+20
+00:01:34,638 --> 00:01:39,922
+En la cantidad correcta, en el momento correcto y cumpliendo las especificaciones acordadas.
+
+21
+00:01:39,992 --> 00:01:45,207
+Uno de los indicadores que utilizamos para evaluar este desempeño es el OTIF: On Time In Full.
+
+22
+00:01:45,277 --> 00:01:52,786
+Supongamos que tenías cien pedidos comprometidos durante la semana, pero solamente noventa fueron entregados completos y a tiempo.
+
+23
+00:01:52,856 --> 00:01:55,074
+Tu OTIF es del noventa por ciento.
+
+24
+00:01:55,144 --> 00:02:00,257
+Ahora bien, como Director de Operaciones, no me conformaría con conocer ese porcentaje.
+
+25
+00:02:00,327 --> 00:02:01,596
+Necesito saber:
+
+26
+00:02:02,016 --> 00:02:04,211
+¿Cuáles fueron los clientes afectados?
+
+27
+00:02:04,631 --> 00:02:06,590
+¿Qué volumen dejamos de entregar?
+
+28
+00:02:07,010 --> 00:02:09,066
+¿Qué ingresos están en riesgo?
+
+29
+00:02:09,486 --> 00:02:12,155
+¿Qué restricciones provocaron el incumplimiento?
+
+30
+00:02:12,575 --> 00:02:14,802
+¿Existe riesgo de perder al cliente?
+
+31
+00:02:15,222 --> 00:02:25,338
+Porque puedo tener una planta altamente productiva y, al mismo tiempo, estar fallándole a mis clientes: produciendo lo que no necesitan, o entregándolo cuando ya no lo necesitan.
+
+32
+00:02:31,810 --> 00:02:35,349
+Indicador dos: balance entre demanda y capacidad efectiva.
+
+33
+00:02:35,419 --> 00:02:40,583
+El segundo indicador me permite pasar de una gestión reactiva a una gestión anticipada.
+
+34
+00:02:40,653 --> 00:02:47,011
+Si ya sé lo que el cliente necesita, ahora tengo que determinar si mi operación tiene la capacidad de entregarlo.
+
+35
+00:02:47,081 --> 00:02:52,520
+Y aquí existe una diferencia fundamental entre capacidad instalada y capacidad efectiva.
+
+36
+00:02:52,590 --> 00:02:57,703
+Imagina que tu empresa necesita producir mil toneladas durante la próxima semana.
+
+37
+00:02:57,773 --> 00:03:01,802
+Tus equipos tienen una capacidad instalada de mil doscientas toneladas.
+
+38
+00:03:01,872 --> 00:03:04,661
+En teoría, no deberías tener ningún problema.
+
+39
+00:03:04,731 --> 00:03:16,657
+Pero cuando consideras la disponibilidad de los equipos, la productividad de las personas, el suministro de materiales y las restricciones logísticas, descubres que solamente puedes producir ochocientas toneladas.
+
+40
+00:03:16,727 --> 00:03:19,220
+Tienes una brecha de doscientas toneladas.
+
+41
+00:03:19,290 --> 00:03:24,104
+Y lo más importante es que puedes identificarla antes de que ocurra el incumplimiento.
+
+42
+00:03:24,174 --> 00:03:27,978
+Aquí es donde entran los indicadores que seguramente ya conoces:
+
+43
+00:03:28,398 --> 00:03:36,253
+OEE, productividad de la mano de obra, disponibilidad de equipos, tiempo de ciclo, capacidad de abastecimiento y restricciones logísticas.
+
+44
+00:03:36,323 --> 00:03:41,306
+Pero observa que no estoy intentando maximizar cada uno de ellos de manera independiente.
+
+45
+00:03:41,376 --> 00:03:46,214
+Estoy utilizándolos para recuperar la capacidad que el negocio realmente necesita.
+
+46
+00:03:46,284 --> 00:03:56,993
+Y si mi capacidad ya cubre la demanda, seguir incrementando la producción podría generar inventarios innecesarios, consumir capital de trabajo y aumentar mis costos de almacenamiento.
+
+47
+00:03:57,063 --> 00:04:00,853
+Un Director de Operaciones no necesita producir todo lo que puede.
+
+48
+00:04:00,923 --> 00:04:06,327
+Necesita producir lo que el negocio requiere, bajo las condiciones más competitivas posibles.
+
+49
+00:04:12,800 --> 00:04:16,240
+Indicador tres: recuperación económica de materia prima.
+
+50
+00:04:16,310 --> 00:04:24,770
+El tercer indicador es especialmente importante en industrias donde la materia prima representa una proporción significativa del costo del producto.
+
+51
+00:04:24,840 --> 00:04:27,408
+Me refiero al rendimiento de materia prima.
+
+52
+00:04:27,478 --> 00:04:34,142
+En una planta de procesamiento podemos llamarlo yield. En un empaque agrícola, podemos utilizar el concepto de packout.
+
+53
+00:04:34,212 --> 00:04:41,391
+Tradicionalmente calculamos el rendimiento dividiendo las unidades vendibles entre las unidades de materia prima ingresadas.
+
+54
+00:04:41,461 --> 00:04:45,626
+Pero desde una perspectiva directiva, necesitamos ir un paso más allá.
+
+55
+00:04:45,696 --> 00:04:51,750
+No solamente debemos conocer cuántos kilogramos recuperamos, sino cuánto valor económico recuperamos.
+
+56
+00:04:51,820 --> 00:04:54,735
+Supongamos que procesamos cien toneladas de fruta.
+
+57
+00:04:54,805 --> 00:05:00,743
+En el primer escenario obtenemos setenta toneladas de primera calidad, veinte de segunda y diez de merma.
+
+58
+00:05:00,813 --> 00:05:05,226
+En el segundo escenario, cinco toneladas de primera calidad pasan a segunda.
+
+59
+00:05:05,296 --> 00:05:08,835
+En ambos casos tenemos un rendimiento del noventa por ciento.
+
+60
+00:05:08,905 --> 00:05:13,984
+Si únicamente miramos ese indicador, podríamos pensar que los dos escenarios son iguales.
+
+61
+00:05:14,054 --> 00:05:16,101
+Pero financieramente no lo son.
+
+62
+00:05:16,171 --> 00:05:21,955
+Supongamos que la primera calidad se vende a veinticinco pesos por kilogramo, y la segunda a ocho pesos.
+
+63
+00:05:22,025 --> 00:05:29,884
+Acabamos de perder ochenta y cinco mil pesos de valor comercial sin que nuestro indicador tradicional de rendimiento detecte una desviación.
+
+64
+00:05:29,954 --> 00:05:34,088
+El impacto final en el margen dependerá también de los costos asociados.
+
+65
+00:05:34,158 --> 00:05:40,369
+Por eso, cuando analizo una operación, necesito conectar el rendimiento físico con el rendimiento económico.
+
+66
+00:05:40,439 --> 00:05:44,202
+Y necesito identificar dónde se está destruyendo ese valor.
+
+67
+00:05:44,272 --> 00:05:46,131
+¿En la compra de materia prima?
+
+68
+00:05:46,551 --> 00:05:48,321
+¿Durante el almacenamiento?
+
+69
+00:05:48,741 --> 00:05:49,905
+¿En la selección?
+
+70
+00:05:50,325 --> 00:05:52,255
+¿En las condiciones del proceso?
+
+71
+00:05:52,675 --> 00:05:54,411
+¿En el manejo del producto?
+
+72
+00:06:01,230 --> 00:06:04,219
+Indicador cuatro: el costo de los bienes vendidos.
+
+73
+00:06:04,289 --> 00:06:10,092
+Ahora llegamos a uno de los indicadores financieros que todo Director de Operaciones debería dominar.
+
+74
+00:06:10,162 --> 00:06:15,371
+El costo de los bienes vendidos, conocido como COGS por sus siglas en inglés: Cost of Goods Sold.
+
+75
+00:06:15,441 --> 00:06:22,029
+Este indicador representa el costo asociado a los productos que la empresa efectivamente vendió durante un periodo.
+
+76
+00:06:22,099 --> 00:06:34,077
+En una empresa manufacturera o agroindustrial, normalmente incorpora el costo de la materia prima, los materiales directos, la mano de obra y los costos indirectos de fabricación que corresponden a esos productos.
+
+77
+00:06:34,147 --> 00:06:39,809
+Pero atención: el costo de producción y el costo de los bienes vendidos no son necesariamente lo mismo.
+
+78
+00:06:39,879 --> 00:06:47,088
+Si produces cien mil unidades y solamente vendes ochenta mil, parte del costo de las unidades restantes permanece en inventario.
+
+79
+00:06:47,158 --> 00:06:52,896
+Producir más no significa automáticamente generar más ingresos, ni recuperar el dinero invertido.
+
+80
+00:06:52,966 --> 00:06:54,551
+Ahora veamos un ejemplo.
+
+81
+00:06:54,621 --> 00:06:58,201
+Tu empresa tiene ventas mensuales de veinte millones de pesos.
+
+82
+00:06:58,271 --> 00:07:01,801
+Presupuestaste un costo de bienes vendidos de catorce millones.
+
+83
+00:07:01,871 --> 00:07:06,025
+Sin embargo, al cerrar el mes, el costo real fue de dieciséis millones.
+
+84
+00:07:06,095 --> 00:07:09,424
+¿Qué sucedió con esos dos millones de pesos adicionales?
+
+85
+00:07:09,844 --> 00:07:15,253
+Un gerente podría llegar a esta reunión diciendo que la materia prima aumentó un millón de pesos.
+
+86
+00:07:15,323 --> 00:07:18,711
+Pero un Director de Operaciones necesita explicar por qué.
+
+87
+00:07:18,781 --> 00:07:20,941
+¿Compramos materia prima más cara?
+
+88
+00:07:21,361 --> 00:07:23,063
+¿Disminuyó el rendimiento?
+
+89
+00:07:23,483 --> 00:07:25,923
+¿Incrementamos los consumos por unidad?
+
+90
+00:07:26,343 --> 00:07:28,241
+¿Cambió la mezcla de productos?
+
+91
+00:07:28,661 --> 00:07:31,775
+¿Produjimos un volumen diferente al presupuestado?
+
+92
+00:07:32,195 --> 00:07:35,006
+¿Tuvimos una menor absorción de costos fijos?
+
+93
+00:07:35,426 --> 00:07:37,645
+Lo mismo sucede con la mano de obra.
+
+94
+00:07:37,715 --> 00:07:41,773
+No basta con saber que gastamos cuatrocientos mil pesos adicionales.
+
+95
+00:07:41,843 --> 00:07:50,054
+Necesito distinguir si fue consecuencia de un incremento salarial, horas extras, tiempos de espera, baja productividad o una planeación inadecuada.
+
+96
+00:07:50,124 --> 00:07:56,102
+Este análisis es lo que nos permite conectar los indicadores operativos con las desviaciones financieras.
+
+97
+00:07:56,172 --> 00:08:02,127
+El OEE, la productividad, el rendimiento y los consumos específicos dejan de ser números aislados.
+
+98
+00:08:02,197 --> 00:08:07,360
+Se convierten en variables que podemos utilizar para explicar el comportamiento de nuestro costo.
+
+99
+00:08:07,430 --> 00:08:20,488
+Y algo fundamental: para evaluar correctamente el desempeño, debemos separar el efecto del volumen, del precio, de la mezcla y de la eficiencia, utilizando un presupuesto flexible, es decir, ajustado al volumen real, cuando corresponda.
+
+100
+00:08:20,558 --> 00:08:27,392
+De lo contrario, podríamos atribuir a la operación una desviación que realmente surgió de un cambio comercial o externo.
+
+101
+00:08:33,860 --> 00:08:37,099
+Indicador cinco: rentabilidad y generación de valor.
+
+102
+00:08:37,169 --> 00:08:44,226
+Finalmente, llegamos al indicador que conecta todas las decisiones anteriores con el resultado del negocio: la rentabilidad.
+
+103
+00:08:44,296 --> 00:08:48,909
+¿Recuerdas la reunión con la que empezamos este video? Es exactamente este caso.
+
+104
+00:08:48,980 --> 00:08:51,690
+La empresa vendió veinte millones de pesos.
+
+105
+00:08:51,760 --> 00:08:57,314
+Esperaba tener un costo de bienes vendidos de catorce millones, pero terminó gastando dieciséis.
+
+106
+00:08:57,384 --> 00:09:00,447
+Veamos cómo impacta esto en el estado de resultados.
+
+107
+00:09:00,517 --> 00:09:05,971
+Con exactamente las mismas ventas, nuestra utilidad bruta pasó de seis millones a cuatro millones.
+
+108
+00:09:06,041 --> 00:09:08,613
+Una reducción del treinta y tres por ciento.
+
+109
+00:09:08,683 --> 00:09:15,371
+Y todavía necesitamos cubrir los gastos administrativos, comerciales y los demás gastos operativos de la empresa.
+
+110
+00:09:15,441 --> 00:09:21,050
+Por eso, un Director de Operaciones debe comprender, como mínimo, cuatro conceptos financieros.
+
+111
+00:09:21,120 --> 00:09:25,580
+La utilidad bruta me dice cuánto queda después de cubrir el costo de lo que vendimos.
+
+112
+00:09:25,650 --> 00:09:30,087
+El margen bruto me ayuda a entender la rentabilidad de los productos vendidos.
+
+113
+00:09:30,157 --> 00:09:38,936
+El margen de contribución me permite evaluar decisiones económicas relacionadas con los productos, el volumen y la utilización de recursos limitados.
+
+114
+00:09:39,006 --> 00:09:46,610
+Y la utilidad operativa me permite comprender el resultado de la operación del negocio después de considerar sus gastos operativos.
+
+115
+00:09:46,680 --> 00:09:52,321
+Imagina ahora que tienes dos productos compitiendo por la capacidad de una misma línea de producción.
+
+116
+00:09:52,391 --> 00:09:55,999
+El producto A tiene un mayor margen de contribución por unidad.
+
+117
+00:09:56,069 --> 00:10:01,071
+Pero el producto B genera una mayor contribución por cada hora de utilización de la línea.
+
+118
+00:10:01,141 --> 00:10:09,602
+Si esa línea es mi cuello de botella y existe demanda suficiente para ambos productos, el producto B podría ser económicamente más atractivo.
+
+119
+00:10:09,672 --> 00:10:17,731
+Por supuesto, también necesito considerar los compromisos comerciales, las restricciones de materiales y las demás condiciones del negocio.
+
+120
+00:10:17,801 --> 00:10:21,810
+Este es el tipo de decisiones que debe tomar un Director de Operaciones.
+
+121
+00:10:21,880 --> 00:10:29,589
+No solamente cómo producir más rápido, sino cómo utilizar los recursos limitados de la empresa para generar el mayor valor posible.
+
+122
+00:10:36,060 --> 00:10:40,064
+Ahora observa lo que sucede cuando conectamos estos cinco indicadores.
+
+123
+00:10:40,134 --> 00:10:42,774
+La demanda nos dice qué necesita el negocio.
+
+124
+00:10:42,844 --> 00:10:45,683
+La capacidad nos dice si podemos cumplirlo.
+
+125
+00:10:45,753 --> 00:10:50,142
+La recuperación de materia prima nos dice cuánto valor estamos aprovechando.
+
+126
+00:10:50,212 --> 00:10:56,346
+El costo de los bienes vendidos nos muestra cómo se reflejan nuestras decisiones en el resultado financiero.
+
+127
+00:10:56,416 --> 00:10:59,874
+Y la rentabilidad nos confirma si estamos generando valor.
+
+128
+00:10:59,944 --> 00:11:06,588
+Todo esto, por supuesto, sin comprometer la seguridad de las personas, la calidad, la inocuidad ni el cumplimiento legal.
+
+129
+00:11:06,658 --> 00:11:13,612
+Debajo de estos cinco indicadores existen decenas de indicadores operativos que nos ayudan a explicar los resultados.
+
+130
+00:11:13,682 --> 00:11:19,515
+Pero el error que muchas organizaciones cometen es gestionar cada indicador de manera independiente.
+
+131
+00:11:19,585 --> 00:11:22,274
+Producción intenta maximizar el volumen.
+
+132
+00:11:22,344 --> 00:11:25,477
+Mantenimiento intenta maximizar la disponibilidad.
+
+133
+00:11:25,547 --> 00:11:27,974
+Compras intenta minimizar el precio.
+
+134
+00:11:28,044 --> 00:11:31,110
+Logística intenta reducir el costo de transporte.
+
+135
+00:11:31,180 --> 00:11:36,713
+Y cada departamento puede estar cumpliendo sus objetivos mientras la empresa pierde rentabilidad.
+
+136
+00:11:36,783 --> 00:11:42,721
+Porque optimizar individualmente las partes de un sistema no garantiza optimizar el sistema completo.
+
+137
+00:11:42,791 --> 00:11:49,301
+La función de un Director de Operaciones es sincronizar esas decisiones para alcanzar los resultados del negocio.
+
+138
+00:11:51,370 --> 00:11:55,834
+En tu próxima reunión de resultados, te invito a hacer un ejercicio diferente.
+
+139
+00:11:55,904 --> 00:12:01,512
+No preguntes únicamente por qué disminuyó el OEE, o por qué incumplimos la meta de productividad.
+
+140
+00:12:01,582 --> 00:12:03,121
+Comienza preguntando:
+
+141
+00:12:03,541 --> 00:12:05,719
+¿Qué resultado esperaba el negocio?
+
+142
+00:12:06,139 --> 00:12:07,839
+¿Qué resultado obtuvimos?
+
+143
+00:12:08,259 --> 00:12:11,350
+¿Qué desviaciones operativas explican la diferencia?
+
+144
+00:12:11,770 --> 00:12:14,860
+¿Y qué decisiones necesitamos tomar para corregirla?
+
+145
+00:12:15,280 --> 00:12:19,964
+Porque la excelencia operacional no consiste en tener todos los indicadores en verde.
+
+146
+00:12:20,034 --> 00:12:27,893
+Consiste en construir un sistema capaz de cumplir sus compromisos, controlar sus riesgos y generar valor económico de manera sostenible.
+
+147
+00:12:27,963 --> 00:12:34,976
+Si quieres aprender a conectar los indicadores operativos con los resultados financieros de tu empresa, suscríbete a SIKE.
+
+148
+00:12:35,046 --> 00:12:44,431
+En el próximo video vamos a desglosar el costo de los bienes vendidos, y te enseñaré cómo identificar las pérdidas económicas que se esconden detrás de cada proceso.
+
+149
+00:12:44,501 --> 00:12:46,516
+Nos vemos en el siguiente video.

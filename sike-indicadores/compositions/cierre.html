@@ -1,0 +1,71 @@
+<template>
+  <style>
+@font-face{font-family:'Noto Sans';font-style:italic;font-weight:400;font-display:block;src:url('assets/fonts/noto-400i-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Noto Sans';font-style:italic;font-weight:400;font-display:block;src:url('assets/fonts/noto-400i-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/noto-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/noto-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:500;font-display:block;src:url('assets/fonts/noto-500-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:500;font-display:block;src:url('assets/fonts/noto-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/noto-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/noto-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:900;font-display:block;src:url('assets/fonts/noto-900-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:900;font-display:block;src:url('assets/fonts/noto-900-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+#root{position:absolute;inset:0;overflow:hidden;background:#0B132B;font-family:'Noto Sans',sans-serif;color:#FFFFFF}
+#root .bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:96px 96px}
+#root .layer{position:absolute;inset:0;overflow:hidden}
+#root .a{position:absolute;margin:0}
+#root .card{position:absolute;background:#121C3B;border:2px solid #22305A;border-radius:18px}
+#root .k{position:absolute;margin:0;font-weight:700;font-size:28px;letter-spacing:.13em;text-transform:uppercase;color:#00A69C;white-space:nowrap}
+#root .h1{position:absolute;margin:0;font-weight:900;font-size:84px;line-height:1.05;letter-spacing:-.01em}
+#root .h2{position:absolute;margin:0;font-weight:800;font-size:54px;line-height:1.12}
+#root .h3{position:absolute;margin:0;font-weight:700;font-size:38px;line-height:1.2}
+#root .b{position:absolute;margin:0;font-weight:500;font-size:32px;line-height:1.35;color:#C7D0E0}
+#root .s{position:absolute;margin:0;font-weight:500;font-size:28px;line-height:1.3;color:#7D89A6}
+#root .num{position:absolute;margin:0;font-weight:900;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+#root .pill{position:absolute;margin:0;padding:14px 26px;border-radius:999px;font-weight:700;font-size:28px;white-space:nowrap;border:2px solid #22305A;background:#121C3B}
+#root .bar{position:absolute;transform-origin:0 50%}
+#root .barv{position:absolute;transform-origin:50% 100%}
+#root .ok{color:#00A651} #root .bad{color:#E30613} #root .yel{color:#FFA400} #root .teal{color:#00A69C} #root .mut{color:#7D89A6} #root .soft{color:#C7D0E0}
+#root .c{text-align:center}
+#root .row{position:absolute;display:flex;align-items:center;font-size:30px;font-weight:500;color:#C7D0E0}
+#root .row>span{display:block}
+#root .hl{position:absolute;border-radius:10px;background:rgba(255,164,0,.14);border:2px solid #FFA400;opacity:0}
+#root .line{position:absolute;height:3px;background:#22305A;transform-origin:0 50%}
+#root .strike{position:absolute;height:6px;background:#E30613;border-radius:3px;transform-origin:0 50%}
+#root .tag{position:absolute;left:96px;top:58px;font-weight:700;font-size:28px;letter-spacing:.1em;text-transform:uppercase;color:#7D89A6;white-space:nowrap}
+#root .prog{position:absolute;right:96px;top:62px;display:flex;gap:10px}
+#root .prog i{display:block;width:46px;height:8px;border-radius:4px;background:#22305A}
+#root .prog i.on{background:#00A69C}
+#root .wm{position:absolute;right:90px;bottom:48px;width:210px;opacity:.9}
+#root .dot{position:absolute;border-radius:50%}
+#root .sq{position:absolute;width:50px;height:50px;border-radius:8px;background:#22305A}
+</style>
+  <div id="root" data-composition-id="cierre" data-width="1920" data-height="1080">
+    <div class="bg" id="cierre-bg"></div><div id="cierre-L1" class="clip layer" data-start="0.00" data-duration="24.51" data-track-index="1" style="z-index:1"><p id="z-k" class="k" style="left:150px;top:160px;">En tu próxima reunión de resultados</p><p id="z-o0" class="h3 mut" style="left:150px;top:230px;font-size:34px">¿Por qué disminuyó el OEE?</p><p id="z-o1" class="h3 mut" style="left:150px;top:300px;font-size:34px">¿Por qué incumplimos la meta de productividad?</p><div id="z-os0" class="strike" style="left:150px;top:256px;width:470px;height:4px"></div><div id="z-os1" class="strike" style="left:150px;top:326px;width:770px;height:4px"></div><p id="z-cp" class="h2" style="left:150px;top:430px;font-size:46px">Comienza preguntando:</p><div id="z-nb0" class="card" style="left:150px;top:530px;width:1620px;height:88px;"></div><p id="z-nn0" class="h3 teal" style="left:190px;top:550px;font-size:36px">1</p><p id="z-nt0" class="h3" style="left:260px;top:550px;font-size:36px">¿Qué resultado esperaba el negocio?</p><div id="z-nb1" class="card" style="left:150px;top:635px;width:1620px;height:88px;"></div><p id="z-nn1" class="h3 teal" style="left:190px;top:655px;font-size:36px">2</p><p id="z-nt1" class="h3" style="left:260px;top:655px;font-size:36px">¿Qué resultado obtuvimos?</p><div id="z-nb2" class="card" style="left:150px;top:740px;width:1620px;height:88px;"></div><p id="z-nn2" class="h3 teal" style="left:190px;top:760px;font-size:36px">3</p><p id="z-nt2" class="h3" style="left:260px;top:760px;font-size:36px">¿Qué desviaciones operativas explican la diferencia?</p><div id="z-nb3" class="card" style="left:150px;top:845px;width:1620px;height:88px;"></div><p id="z-nn3" class="h3 teal" style="left:190px;top:865px;font-size:36px">4</p><p id="z-nt3" class="h3" style="left:260px;top:865px;font-size:36px">¿Qué decisiones necesitamos tomar para corregirla?</p></div><div id="cierre-L2" class="clip layer" data-start="24.51" data-duration="12.68" data-track-index="1" style="z-index:1"><p id="z-q1" class="h2 c" style="left:200px;top:260px;width:1520px;">La excelencia operacional <span class="mut">no consiste en tener todos los indicadores en verde.</span></p><p id="z-q2" class="h2 c" style="left:200px;top:460px;width:1520px;">Consiste en construir un sistema capaz de <span class="teal">cumplir sus compromisos</span>, <span class="yel">controlar sus riesgos</span> y <span class="ok">generar valor económico</span> de manera sostenible.</p></div><div id="cierre-L3" class="clip layer" data-start="37.19" data-duration="16.54" data-track-index="1" style="z-index:1"><img id="z-lg" src="assets/brand/logo-horizontal-neg.png" alt="SIKE" class="a" style="left:660px;top:190px;width:600px" /><p id="z-ct" class="h3 c soft" style="left:260px;top:400px;width:1400px;font-size:36px;font-weight:500">Aprende a conectar los indicadores operativos con los resultados financieros de tu empresa.</p><p id="z-sb" class="pill c" style="left:760px;top:520px;width:400px;font-size:36px;background:#E30613;border-color:#E30613;padding:20px 10px">Suscríbete</p><div id="z-nx" class="card" style="left:360px;top:690px;width:1200px;height:200px;border-color:#00A69C"></div><p id="z-nxk" class="k" style="left:410px;top:730px;">Próximo video</p><p id="z-nxt" class="h3" style="left:410px;top:780px;width:1100px;font-size:34px">Desglose del costo de los bienes vendidos: las pérdidas económicas detrás de cada proceso</p></div><div id="cierre-L4" class="clip layer" data-start="53.73" data-duration="5.89" data-track-index="1" style="z-index:1"><img id="z-lv" src="assets/brand/logo-vertical-neg.png" alt="SIKE" class="a" style="left:760px;top:220px;width:400px" /><p id="z-tg" class="h3 c soft" style="left:0px;top:690px;width:1920px;font-size:34px;font-weight:500;letter-spacing:.04em">Soluciones Innovación Kaizen e Ingeniería</p></div>
+  </div>
+  <script>
+
+const tl = gsap.timeline({ paused: true });
+const IN = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, y: o.y ?? 30, x: o.x ?? 0 }, { opacity: 1, y: 0, x: 0, duration: o.d ?? .6, ease: 'power3.out', stagger: o.st ?? 0 }, t);
+const POP = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, scale: o.from ?? .8 }, { opacity: 1, scale: 1, duration: o.d ?? .5, ease: 'back.out(1.7)', stagger: o.st ?? 0 }, t);
+const OUT = (s, t, d = .4) => tl.to(s, { opacity: 0, duration: d, ease: 'power2.in' }, t);
+const DIM = (s, t, o = .3) => tl.to(s, { opacity: o, duration: .5, ease: 'power2.out' }, t);
+const GROW = (s, t, d = .9, st = 0) => tl.fromTo(s, { scaleX: 0 }, { scaleX: 1, duration: d, ease: 'power3.inOut', stagger: st }, t);
+const GROWY = (s, t, d = .9, st = 0) => tl.fromTo(s, { scaleY: 0 }, { scaleY: 1, duration: d, ease: 'power3.out', stagger: st }, t);
+const TO = (s, t, v, d = .6) => tl.to(s, { ...v, duration: d, ease: 'power2.inOut' }, t);
+const SET = (s, t, v) => tl.set(s, v, t);
+const COUNT = (s, t, a, b, d, fmt) => { const el = document.querySelector(s), o = { v: a }; el.textContent = fmt(a);
+  tl.fromTo(o, { v: a }, { v: b, duration: d, ease: 'power2.out', onUpdate: () => { el.textContent = fmt(o.v); } }, t); };
+const nf = (v, dec = 0) => v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+
+IN('#z-k', 1.44);IN('#z-o0', 6.21);IN('#z-o1', 8.08);GROW('#z-os0,#z-os1', 10.49, .4, .2);IN('#z-cp', 10.81);
+IN('#z-nb0,#z-nn0,#z-nt0', 12.77, {x:-30,y:0});IN('#z-nb1,#z-nn1,#z-nt1', 15.37, {x:-30,y:0});IN('#z-nb2,#z-nn2,#z-nt2', 17.49, {x:-30,y:0});IN('#z-nb3,#z-nn3,#z-nt3', 21.0, {x:-30,y:0});
+IN('#z-q1', 24.51, {d:.8});IN('#z-q2', 29.26, {d:.8});
+POP('#z-lg', 37.19);IN('#z-ct', 38.55);POP('#z-sb', 42.27, {from:.7});IN('#z-nx,#z-nxk', 44.28);IN('#z-nxt', 46.1);
+POP('#z-lv', 53.73, {from:.9, d:.8});IN('#z-tg', 54.61);
+tl.fromTo('#cierre-bg', {backgroundPosition:'0px 0px'}, {backgroundPosition:'357px 178px', duration:59.62, ease:'none'}, 0);
+tl.set({}, {}, 59.62);
+window.__timelines = window.__timelines || {};
+window.__timelines["cierre"] = tl;
+  </script>
+</template>

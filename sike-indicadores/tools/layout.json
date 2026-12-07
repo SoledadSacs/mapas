@@ -1,0 +1,25 @@
+{
+ "total": 770.39,
+ "starts": {
+  "gancho": 0.0,
+  "mentalidad": 46.08,
+  "ind1": 78.84,
+  "ind2": 151.21,
+  "ind3": 252.2,
+  "ind4": 360.63,
+  "ind5": 513.26,
+  "revelacion": 635.46,
+  "cierre": 710.77
+ },
+ "durs": {
+  "gancho": 46.08,
+  "mentalidad": 32.76,
+  "ind1": 72.37,
+  "ind2": 100.99,
+  "ind3": 108.43,
+  "ind4": 152.63,
+  "ind5": 122.2,
+  "revelacion": 75.31,
+  "cierre": 59.62
+ }
+}

@@ -1,0 +1,79 @@
+<template>
+  <style>
+@font-face{font-family:'Noto Sans';font-style:italic;font-weight:400;font-display:block;src:url('assets/fonts/noto-400i-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Noto Sans';font-style:italic;font-weight:400;font-display:block;src:url('assets/fonts/noto-400i-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/noto-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/noto-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:500;font-display:block;src:url('assets/fonts/noto-500-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:500;font-display:block;src:url('assets/fonts/noto-500-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/noto-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/noto-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:900;font-display:block;src:url('assets/fonts/noto-900-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Noto Sans';font-style:normal;font-weight:900;font-display:block;src:url('assets/fonts/noto-900-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+#root{position:absolute;inset:0;overflow:hidden;background:#0B132B;font-family:'Noto Sans',sans-serif;color:#FFFFFF}
+#root .bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:96px 96px}
+#root .layer{position:absolute;inset:0;overflow:hidden}
+#root .a{position:absolute;margin:0}
+#root .card{position:absolute;background:#121C3B;border:2px solid #22305A;border-radius:18px}
+#root .k{position:absolute;margin:0;font-weight:700;font-size:28px;letter-spacing:.13em;text-transform:uppercase;color:#00A69C;white-space:nowrap}
+#root .h1{position:absolute;margin:0;font-weight:900;font-size:84px;line-height:1.05;letter-spacing:-.01em}
+#root .h2{position:absolute;margin:0;font-weight:800;font-size:54px;line-height:1.12}
+#root .h3{position:absolute;margin:0;font-weight:700;font-size:38px;line-height:1.2}
+#root .b{position:absolute;margin:0;font-weight:500;font-size:32px;line-height:1.35;color:#C7D0E0}
+#root .s{position:absolute;margin:0;font-weight:500;font-size:28px;line-height:1.3;color:#7D89A6}
+#root .num{position:absolute;margin:0;font-weight:900;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+#root .pill{position:absolute;margin:0;padding:14px 26px;border-radius:999px;font-weight:700;font-size:28px;white-space:nowrap;border:2px solid #22305A;background:#121C3B}
+#root .bar{position:absolute;transform-origin:0 50%}
+#root .barv{position:absolute;transform-origin:50% 100%}
+#root .ok{color:#00A651} #root .bad{color:#E30613} #root .yel{color:#FFA400} #root .teal{color:#00A69C} #root .mut{color:#7D89A6} #root .soft{color:#C7D0E0}
+#root .c{text-align:center}
+#root .row{position:absolute;display:flex;align-items:center;font-size:30px;font-weight:500;color:#C7D0E0}
+#root .row>span{display:block}
+#root .hl{position:absolute;border-radius:10px;background:rgba(255,164,0,.14);border:2px solid #FFA400;opacity:0}
+#root .line{position:absolute;height:3px;background:#22305A;transform-origin:0 50%}
+#root .strike{position:absolute;height:6px;background:#E30613;border-radius:3px;transform-origin:0 50%}
+#root .tag{position:absolute;left:96px;top:58px;font-weight:700;font-size:28px;letter-spacing:.1em;text-transform:uppercase;color:#7D89A6;white-space:nowrap}
+#root .prog{position:absolute;right:96px;top:62px;display:flex;gap:10px}
+#root .prog i{display:block;width:46px;height:8px;border-radius:4px;background:#22305A}
+#root .prog i.on{background:#00A69C}
+#root .wm{position:absolute;right:90px;bottom:48px;width:210px;opacity:.9}
+#root .dot{position:absolute;border-radius:50%}
+#root .sq{position:absolute;width:50px;height:50px;border-radius:8px;background:#22305A}
+</style>
+  <div id="root" data-composition-id="ind2" data-width="1920" data-height="1080">
+    <div class="bg" id="ind2-bg"></div><p class="tag" id="ind2-tag">Indicador 2 · Demanda y capacidad</p><div class="prog"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div><img class="wm" src="assets/brand/logo-horizontal-neg.png" alt="SIKE" /><div id="ind2-L1" class="clip layer" data-start="0.00" data-duration="4.21" data-track-index="1" style="z-index:1"><p id="ind2-tn" class="num teal" style="left:180px;top:300px;font-size:300px">02</p><p id="ind2-tk" class="k" style="left:640px;top:390px">Indicador 2 de 5</p><p id="ind2-tt" class="h1" style="left:640px;top:440px;width:1150px">Balance entre demanda y capacidad efectiva</p><div id="ind2-tl" class="bar" style="left:640px;top:670px;width:520px;height:8px;background:#00A69C;border-radius:4px"></div></div><div id="ind2-L2" class="clip layer" data-start="4.21" data-duration="17.17" data-track-index="1" style="z-index:1"><p id="b-r1" class="pill" style="left:330px;top:300px;font-size:40px;padding:24px 40px;color:#7D89A6">Gestión reactiva</p><p id="b-ra" class="h1 teal c" style="left:860px;top:290px;width:200px;">→</p><p id="b-r2" class="pill" style="left:1100px;top:300px;font-size:40px;padding:24px 40px;border-color:#00A69C">Gestión anticipada</p><p id="b-r3" class="h2 c" style="left:160px;top:520px;width:1600px;">¿Mi operación tiene la capacidad de entregarlo?</p><p id="b-r4" class="pill" style="left:470px;top:700px;font-size:36px;padding:20px 36px">Capacidad instalada</p><p id="b-r5" class="h1 yel c" style="left:860px;top:680px;width:200px;">≠</p><p id="b-r6" class="pill" style="left:1100px;top:700px;font-size:36px;padding:20px 36px;border-color:#00A69C">Capacidad efectiva</p></div><div id="ind2-L3" class="clip layer" data-start="21.38" data-duration="31.58" data-track-index="1" style="z-index:1"><p id="b-bk" class="k" style="left:150px;top:170px;">Balance semanal de capacidad</p><p id="b-bl0" class="b" style="left:150px;top:282px;width:360px;font-size:30px;font-weight:600">Demanda comprometida</p><div id="b-bb0" class="bar" style="left:480px;top:260px;width:1000.0px;height:96px;background:#C7D0E0;border-radius:0 10px 10px 0;opacity:0.35"></div><p id="b-bv0" class="h2" style="left:1504.0px;top:274px;white-space:nowrap">1,000 t</p><p id="b-bl1" class="b" style="left:150px;top:452px;width:360px;font-size:30px;font-weight:600">Capacidad instalada</p><div id="b-bb1" class="bar" style="left:480px;top:430px;width:1200.0px;height:96px;background:#0D47A1;border-radius:0 10px 10px 0;opacity:0.9"></div><p id="b-bv1" class="h2" style="left:1704.0px;top:444px;white-space:nowrap">1,200 t</p><p id="b-bl2" class="b" style="left:150px;top:622px;width:360px;font-size:30px;font-weight:600">Capacidad efectiva</p><div id="b-bb2" class="bar" style="left:480px;top:600px;width:800.0px;height:96px;background:#00A69C;border-radius:0 10px 10px 0;opacity:0.9"></div><p id="b-bv2" class="h2" style="left:1080.0px;top:614px;white-space:nowrap;color:#0B132B">800 t</p><div id="b-dl" class="a" style="left:1478.0px;top:240px;width:4px;height:460px;background:#C7D0E0;opacity:.0"></div><div id="b-gap" class="a" style="left:1280.0px;top:600px;width:200.0px;height:96px;border:4px dashed #E30613;border-radius:10px;box-sizing:border-box"></div><p id="b-gv" class="h3 bad" style="left:1280.0px;top:712px;white-space:nowrap">Brecha −200 t</p><p id="b-cov" class="h3" style="left:520px;top:830px;">Cobertura de demanda: <span class="teal">80%</span></p><p id="b-ant" class="pill" style="left:1150px;top:830px;color:#FFA400;border-color:#FFA400;font-size:28px">Se ve antes del incumplimiento</p></div><div id="ind2-L4" class="clip layer" data-start="52.96" data-duration="32.89" data-track-index="1" style="z-index:1"><p id="b-ck" class="k" style="left:150px;top:160px;">Indicadores que seguramente ya conoces</p><p id="b-c0" class="pill" style="left:150px;top:230px;font-size:28px">OEE</p><p id="b-c1" class="pill" style="left:420px;top:230px;font-size:28px">Productividad de la mano de obra</p><p id="b-c2" class="pill" style="left:1020px;top:230px;font-size:28px">Disponibilidad de equipos</p><p id="b-c3" class="pill" style="left:150px;top:340px;font-size:28px">Tiempo de ciclo</p><p id="b-c4" class="pill" style="left:520px;top:340px;font-size:28px">Capacidad de abastecimiento</p><p id="b-c5" class="pill" style="left:1060px;top:340px;font-size:28px">Restricciones logísticas</p><p id="b-nm" class="h3" style="left:150px;top:480px;">No maximizar cada uno <span class="bad">por separado</span></p><p id="b-ar" class="h2 teal" style="left:150px;top:545px;">↓</p><div id="b-cap" class="card" style="left:150px;top:620px;width:1000px;height:120px;border-color:#00A69C"></div><p id="b-capt" class="h3" style="left:200px;top:655px;">Recuperar la capacidad que el negocio necesita</p><p id="b-wk" class="k" style="left:150px;top:800px;color:#E30613">Si ya cubres la demanda, producir de más genera:</p><p id="b-w0" class="pill" style="left:150px;top:850px;color:#E30613;border-color:#E30613;font-size:28px">Inventarios innecesarios</p><p id="b-w1" class="pill" style="left:620px;top:850px;color:#E30613;border-color:#E30613;font-size:28px">Capital de trabajo</p><p id="b-w2" class="pill" style="left:1090px;top:850px;color:#E30613;border-color:#E30613;font-size:28px">Costos de almacenamiento</p></div><div id="ind2-L5" class="clip layer" data-start="85.85" data-duration="9.32" data-track-index="1" style="z-index:1"><p id="b-qa" class="h2 c" style="left:200px;top:330px;width:1520px;">Un Director de Operaciones no necesita producir todo lo que puede.</p><p id="b-qb" class="h2 teal c" style="left:200px;top:560px;width:1520px;">Necesita producir lo que el negocio requiere, bajo las condiciones más competitivas posibles.</p></div><div id="ind2-L6" class="clip layer" data-start="95.17" data-duration="5.82" data-track-index="1" style="z-index:5"><div id="ind2-dc" class="card" style="left:260px;top:330px;width:1400px;height:420px;border-color:#FFA400"></div><div id="ind2-db" class="a" style="left:260px;top:330px;width:14px;height:420px;background:#FFA400;border-radius:18px 0 0 18px"></div><p id="ind2-dk" class="k" style="left:340px;top:400px;color:#FFA400">La decisión directiva</p><p id="ind2-dq" class="h2" style="left:340px;top:470px;width:1240px">¿Dónde debo asignar personas, equipos, materiales y capital para cerrar la brecha de capacidad?</p></div>
+  </div>
+  <script>
+
+const tl = gsap.timeline({ paused: true });
+const IN = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, y: o.y ?? 30, x: o.x ?? 0 }, { opacity: 1, y: 0, x: 0, duration: o.d ?? .6, ease: 'power3.out', stagger: o.st ?? 0 }, t);
+const POP = (s, t, o = {}) => tl.fromTo(s, { opacity: 0, scale: o.from ?? .8 }, { opacity: 1, scale: 1, duration: o.d ?? .5, ease: 'back.out(1.7)', stagger: o.st ?? 0 }, t);
+const OUT = (s, t, d = .4) => tl.to(s, { opacity: 0, duration: d, ease: 'power2.in' }, t);
+const DIM = (s, t, o = .3) => tl.to(s, { opacity: o, duration: .5, ease: 'power2.out' }, t);
+const GROW = (s, t, d = .9, st = 0) => tl.fromTo(s, { scaleX: 0 }, { scaleX: 1, duration: d, ease: 'power3.inOut', stagger: st }, t);
+const GROWY = (s, t, d = .9, st = 0) => tl.fromTo(s, { scaleY: 0 }, { scaleY: 1, duration: d, ease: 'power3.out', stagger: st }, t);
+const TO = (s, t, v, d = .6) => tl.to(s, { ...v, duration: d, ease: 'power2.inOut' }, t);
+const SET = (s, t, v) => tl.set(s, v, t);
+const COUNT = (s, t, a, b, d, fmt) => { const el = document.querySelector(s), o = { v: a }; el.textContent = fmt(a);
+  tl.fromTo(o, { v: a }, { v: b, duration: d, ease: 'power2.out', onUpdate: () => { el.textContent = fmt(o.v); } }, t); };
+const nf = (v, dec = 0) => v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+
+IN('#ind2-tn', .15, {x:-60, y:0, d:.8});IN('#ind2-tk', .4);IN('#ind2-tt', .55);GROW('#ind2-tl', .9, .8);OUT('#ind2-tn,#ind2-tk,#ind2-tt,#ind2-tl', 3.76);
+IN('#b-r1', 5.93);IN('#b-ra', 6.91, {x:-30,y:0});IN('#b-r2', 7.65);IN('#b-r3', 11.28);
+IN('#b-r4', 18.72);POP('#b-r5', 19.5);IN('#b-r6', 20.02);
+IN('#b-bk', 21.38);
+IN('#b-bl0', 21.38);GROW('#b-bb0', 21.48);IN('#b-bv0', 22.08);
+IN('#b-bl1', 26.56);GROW('#b-bb1', 26.66);IN('#b-bv1', 27.259999999999998);
+IN('#b-bl2', 42.63);GROW('#b-bb2', 42.730000000000004);IN('#b-bv2', 43.330000000000005);
+TO('#b-dl', 26.56, {opacity:.6}, .5);IN('#b-gap', 45.52);IN('#b-gv', 46.41);IN('#b-cov', 47.86);POP('#b-ant', 50.36);
+IN('#b-ck', 52.96);POP('#b-c0', 57.34);POP('#b-c1', 58.48);POP('#b-c2', 59.62);POP('#b-c3', 60.76);POP('#b-c4', 61.9);POP('#b-c5', 63.04);
+IN('#b-nm', 66.53);IN('#b-ar', 70.17);IN('#b-cap,#b-capt', 71.08);
+IN('#b-wk', 77.17);IN('#b-w0', 79.78);IN('#b-w1', 81.56);IN('#b-w2', 83.34);
+IN('#b-qa', 85.85, {d:.8});IN('#b-qb', 89.71, {d:.8});
+IN('#ind2-dc,#ind2-db', 95.22);IN('#ind2-dk', 95.52);IN('#ind2-dq', 95.77, {d:.8});
+tl.fromTo('#ind2-bg', {backgroundPosition:'0px 0px'}, {backgroundPosition:'605px 302px', duration:100.99, ease:'none'}, 0);
+tl.set({}, {}, 100.99);
+window.__timelines = window.__timelines || {};
+window.__timelines["ind2"] = tl;
+  </script>
+</template>

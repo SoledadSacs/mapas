@@ -1,0 +1,7 @@
+review/
+.hyperframes/
+brand/
+renders/
+assets/music/*.wav
+vo.log
+node_modules/

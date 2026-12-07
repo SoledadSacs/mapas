@@ -1,0 +1,792 @@
+{
+ "gancho": {
+  "duration": 45.48,
+  "lines": {
+   "g01": {
+    "start": 0.6,
+    "end": 3.309,
+    "text": "Imagina que llegas a una reunión de resultados."
+   },
+   "g02": {
+    "start": 3.629,
+    "end": 7.542,
+    "text": "Tu gerente de producción te dice que alcanzó un OEE del noventa por ciento."
+   },
+   "g03": {
+    "start": 7.862,
+    "end": 11.771,
+    "text": "Tu equipo de mejora continua reporta que superó la meta de productividad."
+   },
+   "g04": {
+    "start": 12.091,
+    "end": 15.325,
+    "text": "Y mantenimiento te dice que redujo las fallas de los equipos."
+   },
+   "g05": {
+    "start": 15.645,
+    "end": 17.776,
+    "text": "Todos tus indicadores están en verde."
+   },
+   "g06": {
+    "start": 18.096,
+    "end": 25.98,
+    "text": "Pero cuando el director financiero presenta los resultados del mes, descubres que la utilidad bruta de la empresa cayó un treinta y tres por ciento."
+   },
+   "g07": {
+    "start": 26.3,
+    "end": 27.345,
+    "text": "¿Cómo es posible?"
+   },
+   "g08": {
+    "start": 28.015,
+    "end": 33.601,
+    "text": "Porque una cosa es tener procesos eficientes, y otra muy diferente es tener una operación rentable."
+   },
+   "g09": {
+    "start": 33.921,
+    "end": 44.36,
+    "text": "Hoy te voy a enseñar cinco indicadores que te ayudarán a entender cómo piensa un Director de Operaciones y, sobre todo, cómo conecta sus decisiones con el estado de resultados de una empresa."
+   }
+  }
+ },
+ "mentalidad": {
+  "duration": 32.763,
+  "lines": {
+   "m01": {
+    "start": 0.6,
+    "end": 5.138,
+    "text": "Cuando eres responsable de un proceso, normalmente buscas mejorar su desempeño."
+   },
+   "m02": {
+    "start": 5.458,
+    "end": 9.917,
+    "text": "Pero cuando eres responsable de toda una operación, tu perspectiva tiene que cambiar."
+   },
+   "m03": {
+    "start": 10.237,
+    "end": 16.271,
+    "text": "Ya no puedes tomar decisiones pensando únicamente en una máquina, una línea de producción o un departamento."
+   },
+   "m04": {
+    "start": 16.591,
+    "end": 20.131,
+    "text": "Tienes que comprender cómo interactúan todas las partes del negocio."
+   },
+   "m05": {
+    "start": 20.451,
+    "end": 28.335,
+    "text": "Necesitas saber qué demanda debes atender, qué capacidad tienes disponible, cuánto te cuesta utilizarla y qué valor económico estás generando."
+   },
+   "m06": {
+    "start": 28.655,
+    "end": 31.643,
+    "text": "Y estos son los cinco indicadores con los que comenzaría."
+   }
+  }
+ },
+ "ind1": {
+  "duration": 67.368,
+  "lines": {
+   "a01": {
+    "start": 0.6,
+    "end": 3.907,
+    "text": "Indicador uno: cumplimiento de los compromisos comerciales."
+   },
+   "a02": {
+    "start": 4.227,
+    "end": 7.067,
+    "text": "El primer indicador no comienza dentro de la planta."
+   },
+   "a03": {
+    "start": 7.387,
+    "end": 8.774,
+    "text": "Comienza con el cliente."
+   },
+   "a04": {
+    "start": 9.094,
+    "end": 15.478,
+    "text": "Antes de preguntarme cuánto produjimos, necesito saber si estamos entregando lo que el negocio se comprometió a vender."
+   },
+   "a05": {
+    "start": 15.798,
+    "end": 20.832,
+    "text": "En la cantidad correcta, en el momento correcto y cumpliendo las especificaciones acordadas."
+   },
+   "a06": {
+    "start": 21.152,
+    "end": 26.117,
+    "text": "Uno de los indicadores que utilizamos para evaluar este desempeño es el OTIF: On Time In Full."
+   },
+   "a07": {
+    "start": 26.437,
+    "end": 33.696,
+    "text": "Supongamos que tenías cien pedidos comprometidos durante la semana, pero solamente noventa fueron entregados completos y a tiempo."
+   },
+   "a08": {
+    "start": 34.016,
+    "end": 35.984,
+    "text": "Tu OTIF es del noventa por ciento."
+   },
+   "a09": {
+    "start": 36.304,
+    "end": 41.167,
+    "text": "Ahora bien, como Director de Operaciones, no me conformaría con conocer ese porcentaje."
+   },
+   "a10": {
+    "start": 41.487,
+    "end": 42.506,
+    "text": "Necesito saber:"
+   },
+   "a11": {
+    "start": 43.176,
+    "end": 45.121,
+    "text": "¿Cuáles fueron los clientes afectados?"
+   },
+   "a12": {
+    "start": 45.791,
+    "end": 47.5,
+    "text": "¿Qué volumen dejamos de entregar?"
+   },
+   "a13": {
+    "start": 48.17,
+    "end": 49.976,
+    "text": "¿Qué ingresos están en riesgo?"
+   },
+   "a14": {
+    "start": 50.646,
+    "end": 53.065,
+    "text": "¿Qué restricciones provocaron el incumplimiento?"
+   },
+   "a15": {
+    "start": 53.735,
+    "end": 55.712,
+    "text": "¿Existe riesgo de perder al cliente?"
+   },
+   "a16": {
+    "start": 56.382,
+    "end": 66.248,
+    "text": "Porque puedo tener una planta altamente productiva y, al mismo tiempo, estar fallándole a mis clientes: produciendo lo que no necesitan, o entregándolo cuando ya no lo necesitan."
+   }
+  }
+ },
+ "ind2": {
+  "duration": 95.987,
+  "lines": {
+   "b01": {
+    "start": 0.6,
+    "end": 3.889,
+    "text": "Indicador dos: balance entre demanda y capacidad efectiva."
+   },
+   "b02": {
+    "start": 4.209,
+    "end": 9.123,
+    "text": "El segundo indicador me permite pasar de una gestión reactiva a una gestión anticipada."
+   },
+   "b03": {
+    "start": 9.443,
+    "end": 15.551,
+    "text": "Si ya sé lo que el cliente necesita, ahora tengo que determinar si mi operación tiene la capacidad de entregarlo."
+   },
+   "b04": {
+    "start": 15.871,
+    "end": 21.06,
+    "text": "Y aquí existe una diferencia fundamental entre capacidad instalada y capacidad efectiva."
+   },
+   "b05": {
+    "start": 21.38,
+    "end": 26.243,
+    "text": "Imagina que tu empresa necesita producir mil toneladas durante la próxima semana."
+   },
+   "b06": {
+    "start": 26.563,
+    "end": 30.342,
+    "text": "Tus equipos tienen una capacidad instalada de mil doscientas toneladas."
+   },
+   "b07": {
+    "start": 30.662,
+    "end": 33.201,
+    "text": "En teoría, no deberías tener ningún problema."
+   },
+   "b08": {
+    "start": 33.521,
+    "end": 45.197,
+    "text": "Pero cuando consideras la disponibilidad de los equipos, la productividad de las personas, el suministro de materiales y las restricciones logísticas, descubres que solamente puedes producir ochocientas toneladas."
+   },
+   "b09": {
+    "start": 45.517,
+    "end": 47.76,
+    "text": "Tienes una brecha de doscientas toneladas."
+   },
+   "b10": {
+    "start": 48.08,
+    "end": 52.644,
+    "text": "Y lo más importante es que puedes identificarla antes de que ocurra el incumplimiento."
+   },
+   "b11": {
+    "start": 52.964,
+    "end": 56.518,
+    "text": "Aquí es donde entran los indicadores que seguramente ya conoces:"
+   },
+   "b12": {
+    "start": 57.188,
+    "end": 64.793,
+    "text": "OEE, productividad de la mano de obra, disponibilidad de equipos, tiempo de ciclo, capacidad de abastecimiento y restricciones logísticas."
+   },
+   "b13": {
+    "start": 65.113,
+    "end": 69.846,
+    "text": "Pero observa que no estoy intentando maximizar cada uno de ellos de manera independiente."
+   },
+   "b14": {
+    "start": 70.166,
+    "end": 74.754,
+    "text": "Estoy utilizándolos para recuperar la capacidad que el negocio realmente necesita."
+   },
+   "b15": {
+    "start": 75.074,
+    "end": 85.533,
+    "text": "Y si mi capacidad ya cubre la demanda, seguir incrementando la producción podría generar inventarios innecesarios, consumir capital de trabajo y aumentar mis costos de almacenamiento."
+   },
+   "b16": {
+    "start": 85.853,
+    "end": 89.393,
+    "text": "Un Director de Operaciones no necesita producir todo lo que puede."
+   },
+   "b17": {
+    "start": 89.713,
+    "end": 94.867,
+    "text": "Necesita producir lo que el negocio requiere, bajo las condiciones más competitivas posibles."
+   }
+  }
+ },
+ "ind3": {
+  "duration": 103.431,
+  "lines": {
+   "c01": {
+    "start": 0.6,
+    "end": 3.79,
+    "text": "Indicador tres: recuperación económica de materia prima."
+   },
+   "c02": {
+    "start": 4.11,
+    "end": 12.32,
+    "text": "El tercer indicador es especialmente importante en industrias donde la materia prima representa una proporción significativa del costo del producto."
+   },
+   "c03": {
+    "start": 12.64,
+    "end": 14.958,
+    "text": "Me refiero al rendimiento de materia prima."
+   },
+   "c04": {
+    "start": 15.278,
+    "end": 21.692,
+    "text": "En una planta de procesamiento podemos llamarlo yield. En un empaque agrícola, podemos utilizar el concepto de packout."
+   },
+   "c05": {
+    "start": 22.012,
+    "end": 28.941,
+    "text": "Tradicionalmente calculamos el rendimiento dividiendo las unidades vendibles entre las unidades de materia prima ingresadas."
+   },
+   "c06": {
+    "start": 29.261,
+    "end": 33.176,
+    "text": "Pero desde una perspectiva directiva, necesitamos ir un paso más allá."
+   },
+   "c07": {
+    "start": 33.496,
+    "end": 39.3,
+    "text": "No solamente debemos conocer cuántos kilogramos recuperamos, sino cuánto valor económico recuperamos."
+   },
+   "c08": {
+    "start": 39.62,
+    "end": 42.285,
+    "text": "Supongamos que procesamos cien toneladas de fruta."
+   },
+   "c09": {
+    "start": 42.605,
+    "end": 48.293,
+    "text": "En el primer escenario obtenemos setenta toneladas de primera calidad, veinte de segunda y diez de merma."
+   },
+   "c10": {
+    "start": 48.613,
+    "end": 52.776,
+    "text": "En el segundo escenario, cinco toneladas de primera calidad pasan a segunda."
+   },
+   "c11": {
+    "start": 53.096,
+    "end": 56.385,
+    "text": "En ambos casos tenemos un rendimiento del noventa por ciento."
+   },
+   "c12": {
+    "start": 56.705,
+    "end": 61.534,
+    "text": "Si únicamente miramos ese indicador, podríamos pensar que los dos escenarios son iguales."
+   },
+   "c13": {
+    "start": 61.854,
+    "end": 63.651,
+    "text": "Pero financieramente no lo son."
+   },
+   "c14": {
+    "start": 63.971,
+    "end": 69.505,
+    "text": "Supongamos que la primera calidad se vende a veinticinco pesos por kilogramo, y la segunda a ocho pesos."
+   },
+   "c15": {
+    "start": 69.825,
+    "end": 77.434,
+    "text": "Acabamos de perder ochenta y cinco mil pesos de valor comercial sin que nuestro indicador tradicional de rendimiento detecte una desviación."
+   },
+   "c16": {
+    "start": 77.754,
+    "end": 81.638,
+    "text": "El impacto final en el margen dependerá también de los costos asociados."
+   },
+   "c17": {
+    "start": 81.958,
+    "end": 87.919,
+    "text": "Por eso, cuando analizo una operación, necesito conectar el rendimiento físico con el rendimiento económico."
+   },
+   "c18": {
+    "start": 88.239,
+    "end": 91.752,
+    "text": "Y necesito identificar dónde se está destruyendo ese valor."
+   },
+   "c19": {
+    "start": 92.072,
+    "end": 93.681,
+    "text": "¿En la compra de materia prima?"
+   },
+   "c20": {
+    "start": 94.351,
+    "end": 95.871,
+    "text": "¿Durante el almacenamiento?"
+   },
+   "c21": {
+    "start": 96.541,
+    "end": 97.455,
+    "text": "¿En la selección?"
+   },
+   "c22": {
+    "start": 98.125,
+    "end": 99.805,
+    "text": "¿En las condiciones del proceso?"
+   },
+   "c23": {
+    "start": 100.475,
+    "end": 101.961,
+    "text": "¿En el manejo del producto?"
+   }
+  }
+ },
+ "ind4": {
+  "duration": 147.631,
+  "lines": {
+   "d01": {
+    "start": 0.6,
+    "end": 3.339,
+    "text": "Indicador cuatro: el costo de los bienes vendidos."
+   },
+   "d02": {
+    "start": 3.659,
+    "end": 9.212,
+    "text": "Ahora llegamos a uno de los indicadores financieros que todo Director de Operaciones debería dominar."
+   },
+   "d03": {
+    "start": 9.532,
+    "end": 14.491,
+    "text": "El costo de los bienes vendidos, conocido como COGS por sus siglas en inglés: Cost of Goods Sold."
+   },
+   "d04": {
+    "start": 14.811,
+    "end": 21.149,
+    "text": "Este indicador representa el costo asociado a los productos que la empresa efectivamente vendió durante un periodo."
+   },
+   "d05": {
+    "start": 21.469,
+    "end": 33.197,
+    "text": "En una empresa manufacturera o agroindustrial, normalmente incorpora el costo de la materia prima, los materiales directos, la mano de obra y los costos indirectos de fabricación que corresponden a esos productos."
+   },
+   "d06": {
+    "start": 33.517,
+    "end": 38.929,
+    "text": "Pero atención: el costo de producción y el costo de los bienes vendidos no son necesariamente lo mismo."
+   },
+   "d07": {
+    "start": 39.249,
+    "end": 46.208,
+    "text": "Si produces cien mil unidades y solamente vendes ochenta mil, parte del costo de las unidades restantes permanece en inventario."
+   },
+   "d08": {
+    "start": 46.528,
+    "end": 52.016,
+    "text": "Producir más no significa automáticamente generar más ingresos, ni recuperar el dinero invertido."
+   },
+   "d09": {
+    "start": 52.336,
+    "end": 53.671,
+    "text": "Ahora veamos un ejemplo."
+   },
+   "d10": {
+    "start": 53.991,
+    "end": 57.321,
+    "text": "Tu empresa tiene ventas mensuales de veinte millones de pesos."
+   },
+   "d11": {
+    "start": 57.641,
+    "end": 60.921,
+    "text": "Presupuestaste un costo de bienes vendidos de catorce millones."
+   },
+   "d12": {
+    "start": 61.241,
+    "end": 65.145,
+    "text": "Sin embargo, al cerrar el mes, el costo real fue de dieciséis millones."
+   },
+   "d13": {
+    "start": 65.465,
+    "end": 68.544,
+    "text": "¿Qué sucedió con esos dos millones de pesos adicionales?"
+   },
+   "d14": {
+    "start": 69.214,
+    "end": 74.373,
+    "text": "Un gerente podría llegar a esta reunión diciendo que la materia prima aumentó un millón de pesos."
+   },
+   "d15": {
+    "start": 74.693,
+    "end": 77.831,
+    "text": "Pero un Director de Operaciones necesita explicar por qué."
+   },
+   "d16": {
+    "start": 78.151,
+    "end": 80.061,
+    "text": "¿Compramos materia prima más cara?"
+   },
+   "d17": {
+    "start": 80.731,
+    "end": 82.183,
+    "text": "¿Disminuyó el rendimiento?"
+   },
+   "d18": {
+    "start": 82.853,
+    "end": 85.043,
+    "text": "¿Incrementamos los consumos por unidad?"
+   },
+   "d19": {
+    "start": 85.713,
+    "end": 87.361,
+    "text": "¿Cambió la mezcla de productos?"
+   },
+   "d20": {
+    "start": 88.031,
+    "end": 90.895,
+    "text": "¿Produjimos un volumen diferente al presupuestado?"
+   },
+   "d21": {
+    "start": 91.565,
+    "end": 94.126,
+    "text": "¿Tuvimos una menor absorción de costos fijos?"
+   },
+   "d22": {
+    "start": 94.796,
+    "end": 96.765,
+    "text": "Lo mismo sucede con la mano de obra."
+   },
+   "d23": {
+    "start": 97.085,
+    "end": 100.893,
+    "text": "No basta con saber que gastamos cuatrocientos mil pesos adicionales."
+   },
+   "d24": {
+    "start": 101.213,
+    "end": 109.174,
+    "text": "Necesito distinguir si fue consecuencia de un incremento salarial, horas extras, tiempos de espera, baja productividad o una planeación inadecuada."
+   },
+   "d25": {
+    "start": 109.494,
+    "end": 115.222,
+    "text": "Este análisis es lo que nos permite conectar los indicadores operativos con las desviaciones financieras."
+   },
+   "d26": {
+    "start": 115.542,
+    "end": 121.247,
+    "text": "El OEE, la productividad, el rendimiento y los consumos específicos dejan de ser números aislados."
+   },
+   "d27": {
+    "start": 121.567,
+    "end": 126.48,
+    "text": "Se convierten en variables que podemos utilizar para explicar el comportamiento de nuestro costo."
+   },
+   "d28": {
+    "start": 126.8,
+    "end": 139.608,
+    "text": "Y algo fundamental: para evaluar correctamente el desempeño, debemos separar el efecto del volumen, del precio, de la mezcla y de la eficiencia, utilizando un presupuesto flexible, es decir, ajustado al volumen real, cuando corresponda."
+   },
+   "d29": {
+    "start": 139.928,
+    "end": 146.512,
+    "text": "De lo contrario, podríamos atribuir a la operación una desviación que realmente surgió de un cambio comercial o externo."
+   }
+  }
+ },
+ "ind5": {
+  "duration": 117.199,
+  "lines": {
+   "e01": {
+    "start": 0.6,
+    "end": 3.589,
+    "text": "Indicador cinco: rentabilidad y generación de valor."
+   },
+   "e02": {
+    "start": 3.909,
+    "end": 10.716,
+    "text": "Finalmente, llegamos al indicador que conecta todas las decisiones anteriores con el resultado del negocio: la rentabilidad."
+   },
+   "e03": {
+    "start": 11.036,
+    "end": 15.399,
+    "text": "¿Recuerdas la reunión con la que empezamos este video? Es exactamente este caso."
+   },
+   "e04": {
+    "start": 15.72,
+    "end": 18.18,
+    "text": "La empresa vendió veinte millones de pesos."
+   },
+   "e05": {
+    "start": 18.5,
+    "end": 23.804,
+    "text": "Esperaba tener un costo de bienes vendidos de catorce millones, pero terminó gastando dieciséis."
+   },
+   "e06": {
+    "start": 24.124,
+    "end": 26.937,
+    "text": "Veamos cómo impacta esto en el estado de resultados."
+   },
+   "e07": {
+    "start": 27.257,
+    "end": 32.461,
+    "text": "Con exactamente las mismas ventas, nuestra utilidad bruta pasó de seis millones a cuatro millones."
+   },
+   "e08": {
+    "start": 32.781,
+    "end": 35.103,
+    "text": "Una reducción del treinta y tres por ciento."
+   },
+   "e09": {
+    "start": 35.423,
+    "end": 41.861,
+    "text": "Y todavía necesitamos cubrir los gastos administrativos, comerciales y los demás gastos operativos de la empresa."
+   },
+   "e10": {
+    "start": 42.181,
+    "end": 47.54,
+    "text": "Por eso, un Director de Operaciones debe comprender, como mínimo, cuatro conceptos financieros."
+   },
+   "e11": {
+    "start": 47.86,
+    "end": 52.07,
+    "text": "La utilidad bruta me dice cuánto queda después de cubrir el costo de lo que vendimos."
+   },
+   "e12": {
+    "start": 52.39,
+    "end": 56.577,
+    "text": "El margen bruto me ayuda a entender la rentabilidad de los productos vendidos."
+   },
+   "e13": {
+    "start": 56.897,
+    "end": 65.426,
+    "text": "El margen de contribución me permite evaluar decisiones económicas relacionadas con los productos, el volumen y la utilización de recursos limitados."
+   },
+   "e14": {
+    "start": 65.746,
+    "end": 73.1,
+    "text": "Y la utilidad operativa me permite comprender el resultado de la operación del negocio después de considerar sus gastos operativos."
+   },
+   "e15": {
+    "start": 73.42,
+    "end": 78.811,
+    "text": "Imagina ahora que tienes dos productos compitiendo por la capacidad de una misma línea de producción."
+   },
+   "e16": {
+    "start": 79.131,
+    "end": 82.489,
+    "text": "El producto A tiene un mayor margen de contribución por unidad."
+   },
+   "e17": {
+    "start": 82.809,
+    "end": 87.561,
+    "text": "Pero el producto B genera una mayor contribución por cada hora de utilización de la línea."
+   },
+   "e18": {
+    "start": 87.881,
+    "end": 96.092,
+    "text": "Si esa línea es mi cuello de botella y existe demanda suficiente para ambos productos, el producto B podría ser económicamente más atractivo."
+   },
+   "e19": {
+    "start": 96.412,
+    "end": 104.221,
+    "text": "Por supuesto, también necesito considerar los compromisos comerciales, las restricciones de materiales y las demás condiciones del negocio."
+   },
+   "e20": {
+    "start": 104.541,
+    "end": 108.3,
+    "text": "Este es el tipo de decisiones que debe tomar un Director de Operaciones."
+   },
+   "e21": {
+    "start": 108.62,
+    "end": 116.079,
+    "text": "No solamente cómo producir más rápido, sino cómo utilizar los recursos limitados de la empresa para generar el mayor valor posible."
+   }
+  }
+ },
+ "revelacion": {
+  "duration": 74.711,
+  "lines": {
+   "r01": {
+    "start": 0.6,
+    "end": 4.354,
+    "text": "Ahora observa lo que sucede cuando conectamos estos cinco indicadores."
+   },
+   "r02": {
+    "start": 4.674,
+    "end": 7.064,
+    "text": "La demanda nos dice qué necesita el negocio."
+   },
+   "r03": {
+    "start": 7.384,
+    "end": 9.973,
+    "text": "La capacidad nos dice si podemos cumplirlo."
+   },
+   "r04": {
+    "start": 10.293,
+    "end": 14.432,
+    "text": "La recuperación de materia prima nos dice cuánto valor estamos aprovechando."
+   },
+   "r05": {
+    "start": 14.752,
+    "end": 20.636,
+    "text": "El costo de los bienes vendidos nos muestra cómo se reflejan nuestras decisiones en el resultado financiero."
+   },
+   "r06": {
+    "start": 20.956,
+    "end": 24.164,
+    "text": "Y la rentabilidad nos confirma si estamos generando valor."
+   },
+   "r07": {
+    "start": 24.484,
+    "end": 30.878,
+    "text": "Todo esto, por supuesto, sin comprometer la seguridad de las personas, la calidad, la inocuidad ni el cumplimiento legal."
+   },
+   "r08": {
+    "start": 31.198,
+    "end": 37.902,
+    "text": "Debajo de estos cinco indicadores existen decenas de indicadores operativos que nos ayudan a explicar los resultados."
+   },
+   "r09": {
+    "start": 38.222,
+    "end": 43.805,
+    "text": "Pero el error que muchas organizaciones cometen es gestionar cada indicador de manera independiente."
+   },
+   "r10": {
+    "start": 44.125,
+    "end": 46.564,
+    "text": "Producción intenta maximizar el volumen."
+   },
+   "r11": {
+    "start": 46.884,
+    "end": 49.767,
+    "text": "Mantenimiento intenta maximizar la disponibilidad."
+   },
+   "r12": {
+    "start": 50.087,
+    "end": 52.264,
+    "text": "Compras intenta minimizar el precio."
+   },
+   "r13": {
+    "start": 52.584,
+    "end": 55.4,
+    "text": "Logística intenta reducir el costo de transporte."
+   },
+   "r14": {
+    "start": 55.72,
+    "end": 61.003,
+    "text": "Y cada departamento puede estar cumpliendo sus objetivos mientras la empresa pierde rentabilidad."
+   },
+   "r15": {
+    "start": 61.323,
+    "end": 67.011,
+    "text": "Porque optimizar individualmente las partes de un sistema no garantiza optimizar el sistema completo."
+   },
+   "r16": {
+    "start": 67.331,
+    "end": 73.591,
+    "text": "La función de un Director de Operaciones es sincronizar esas decisiones para alcanzar los resultados del negocio."
+   }
+  }
+ },
+ "cierre": {
+  "duration": 56.616,
+  "lines": {
+   "z01": {
+    "start": 0.6,
+    "end": 4.814,
+    "text": "En tu próxima reunión de resultados, te invito a hacer un ejercicio diferente."
+   },
+   "z02": {
+    "start": 5.134,
+    "end": 10.492,
+    "text": "No preguntes únicamente por qué disminuyó el OEE, o por qué incumplimos la meta de productividad."
+   },
+   "z03": {
+    "start": 10.812,
+    "end": 12.101,
+    "text": "Comienza preguntando:"
+   },
+   "z04": {
+    "start": 12.771,
+    "end": 14.699,
+    "text": "¿Qué resultado esperaba el negocio?"
+   },
+   "z05": {
+    "start": 15.369,
+    "end": 16.819,
+    "text": "¿Qué resultado obtuvimos?"
+   },
+   "z06": {
+    "start": 17.489,
+    "end": 20.33,
+    "text": "¿Qué desviaciones operativas explican la diferencia?"
+   },
+   "z07": {
+    "start": 21.0,
+    "end": 23.84,
+    "text": "¿Y qué decisiones necesitamos tomar para corregirla?"
+   },
+   "z08": {
+    "start": 24.51,
+    "end": 28.944,
+    "text": "Porque la excelencia operacional no consiste en tener todos los indicadores en verde."
+   },
+   "z09": {
+    "start": 29.264,
+    "end": 36.873,
+    "text": "Consiste en construir un sistema capaz de cumplir sus compromisos, controlar sus riesgos y generar valor económico de manera sostenible."
+   },
+   "z10": {
+    "start": 37.193,
+    "end": 43.956,
+    "text": "Si quieres aprender a conectar los indicadores operativos con los resultados financieros de tu empresa, suscríbete a SIKE."
+   },
+   "z11": {
+    "start": 44.276,
+    "end": 53.411,
+    "text": "En el próximo video vamos a desglosar el costo de los bienes vendidos, y te enseñaré cómo identificar las pérdidas económicas que se esconden detrás de cada proceso."
+   },
+   "z12": {
+    "start": 53.731,
+    "end": 55.496,
+    "text": "Nos vemos en el siguiente video."
+   }
+  }
+ }
+}

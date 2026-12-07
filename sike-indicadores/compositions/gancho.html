@@ -59,11 +59,11 @@ const COUNT = (s, t, a, b, d, fmt) => { const el = document.querySelector(s), o 
 const nf = (v, dec = 0) => v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
 
 IN('#g-k', .3);
-IN('#g-c0,#g-cl0', 3.63);IN('#g-cv0', 3.88);POP('#g-cb0', 6.56);
+IN('#g-c0,#g-cl0', 0.6);IN('#g-cv0', 3.88);POP('#g-cb0', 6.56);
 COUNT('#g-cv0', 3.88, 0, 90, 1.2, v => Math.round(v) + '%');
-IN('#g-c1,#g-cl1', 7.86);IN('#g-cv1', 8.11);POP('#g-cb1', 10.79);
+IN('#g-c1,#g-cl1', 0.85);IN('#g-cv1', 8.11);POP('#g-cb1', 10.79);
 COUNT('#g-cv1', 8.11, 0, 105, 1.2, v => Math.round(v) + '%');
-IN('#g-c2,#g-cl2', 12.09);IN('#g-cv2', 12.34);POP('#g-cb2', 14.52);
+IN('#g-c2,#g-cl2', 1.1);IN('#g-cv2', 12.34);POP('#g-cb2', 14.52);
 IN('#g-all', 15.64);TO('#g-c0,#g-c1,#g-c2', 15.84, {borderColor:'#00A651'}, .5);
 OUT('#g-all', 18.1);TO('#g-c0,#g-c1,#g-c2', 18.1, {borderColor:'#22305A'}, .4);
 IN('#g-pl,#g-plk', 20.07);IN('#g-mbl,#g-mbv', 20.86);IN('#g-mbd', 21.64);

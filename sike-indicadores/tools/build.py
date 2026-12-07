@@ -9,7 +9,8 @@ TIMING = json.load(open(f"{ROOT}/vo_timing.json"))
 ORDER = ["gancho", "mentalidad", "ind1", "ind2", "ind3", "ind4", "ind5", "revelacion", "cierre"]
 HOLD = {"ind1": 5.0, "ind2": 5.0, "ind3": 5.0, "ind4": 5.0, "ind5": 5.0, "cierre": 3.0, "gancho": .6, "revelacion": .6}
 # capas que se alternan en el mismo lugar (nunca visibles a la vez)
-ALLOW = {"ind4": ["d-qk", "d-lk"] + [f"d-q{i}" for i in range(6)] + [f"d-l{i}" for i in range(5)]}
+ALLOW = {"ind4": ["d-qk", "d-lk", "d-big"] + [f"d-q{i}" for i in range(6)] + [f"d-l{i}" for i in range(5)],
+         "ind3": ["c-cpk", "c-cp1t", "c-cp2t"], "cierre": ["z-big"], "ind5": [f"e-fl{i}" for i in range(4)] + ["e-frs", "e-frt", "e-frn"]}
 FONTS = open(f"{ROOT}/tools/fonts.css").read()
 
 NAVY, CARD, EDGE = "#0B132B", "#121C3B", "#22305A"
@@ -179,7 +180,7 @@ def gancho():
     c.a(f"IN('#{p}-k', .3);")
     for i, (lab, val, badge, lid, a, b, suf) in enumerate(cards):
         t = c.s(lid)
-        c.a(f"IN('#{p}-c{i},#{p}-cl{i}', {t});IN('#{p}-cv{i}', {t + .25});POP('#{p}-cb{i}', {c.p(lid, .75)});")
+        c.a(f"IN('#{p}-c{i},#{p}-cl{i}', {.6 + i * .25});IN('#{p}-cv{i}', {t + .25});POP('#{p}-cb{i}', {c.p(lid, .75)});")
         if a is not None:
             c.a(f"COUNT('#{p}-cv{i}', {t + .25}, {a}, {b}, 1.2, v => Math.round(v) + '{suf}');")
     t5 = c.s("g05")
@@ -234,7 +235,7 @@ def mentalidad():
         inner += pill(f"{p}-pt{i}", 300 + i * 470, 470, esc(s), "font-size:32px;padding:22px 34px")
     inner += txt(f"{p}-int", "h2 c", 220, 640, "¿Cómo interactúan entre sí?", "", 1480)
     c.layer(c.s("m03"), c.s("m05"), inner)
-    c.a("".join(f"IN('#{p}-pt{i}', {c.p('m03', .35 + i * .2)});" for i in range(3)))
+    c.a("".join(f"IN('#{p}-pt{i}', {c.p('m03', .2 + i * .22)});" for i in range(3)))
     c.a(f"IN('#{p}-biz,#{p}-bk', {c.s('m04')});IN('#{p}-int', {c.p('m04', .4)});")
     # C · cuatro preguntas
     qs = [("Demanda", "¿Qué debo atender?"), ("Capacidad", "¿Qué tengo disponible?"), ("Costo", "¿Cuánto me cuesta utilizarla?"), ("Valor", "¿Qué valor económico genero?")]
@@ -394,7 +395,13 @@ def ind3():
              box(f"{p}-y2", 1000, 420, 720, 150) + txt(f"{p}-y2a", "b", 1040, 445, "Empaque agrícola") + txt(f"{p}-y2b", "h2 teal", 1040, 495, "Packout") +
              box(f"{p}-fb", 200, 650, 1520, 160) +
              txt(f"{p}-f", "h3 c", 200, 700, f'Yield = <span class="teal">(Kilogramos vendibles ÷ Kilogramos ingresados)</span> × 100', "font-size:38px", 1520))
+    inner += (txt(f"{p}-cpk", "b", 200, 400, "Costo del producto", "font-weight:600") +
+              f'<div id="{p}-cp1" class="bar" style="left:200px;top:460px;width:1000px;height:110px;background:{TEAL};border-radius:10px 0 0 10px"></div>' +
+              f'<div id="{p}-cp2" class="bar" style="left:1204px;top:460px;width:516px;height:110px;background:#3A4A66;border-radius:0 10px 10px 0"></div>' +
+              txt(f"{p}-cp1t", "h2", 240, 482, "Materia prima", f"color:{NAVY}") + txt(f"{p}-cp2t", "h3", 1240, 492, "Otros costos", "font-size:32px"))
     c.layer(c.s("c02"), c.s("c06"), inner)
+    c.a(f"IN('#{p}-cpk', {c.p('c02', .15)});GROW('#{p}-cp1', {c.p('c02', .25)}, 1.1);GROW('#{p}-cp2', {c.p('c02', .4)}, .7);IN('#{p}-cp1t', {c.p('c02', .5)});IN('#{p}-cp2t', {c.p('c02', .55)});")
+    c.a(f"OUT('#{p}-cpk,#{p}-cp1,#{p}-cp2,#{p}-cp1t,#{p}-cp2t', {c.s('c04', -.3)});")
     c.a(f"IN('#{p}-ik', {c.p('c02', .2)});IN('#{p}-it', {c.s('c03')});IN('#{p}-y1,#{p}-y1a,#{p}-y1b', {c.p('c04', .15)});IN('#{p}-y2,#{p}-y2a,#{p}-y2b', {c.p('c04', .6)});IN('#{p}-fb,#{p}-f', {c.p('c05', .3)});")
     # B · kilos → valor
     inner = (txt(f"{p}-kk", "k", 0, 280, "Desde una perspectiva directiva", "text-align:center;width:1920px") +
@@ -481,9 +488,10 @@ def ind4():
     inner = (txt(f"{p}-ck", "k", 0, 210, "Un indicador financiero que todo Director de Operaciones debería dominar", "text-align:center;width:1920px") +
              txt(f"{p}-cg", "num teal c", 0, 270, "COGS", "font-size:220px", 1920) +
              txt(f"{p}-ce", "h2 c", 0, 500, "Cost of Goods Sold", "", 1920) + txt(f"{p}-cs", "h3 c soft", 0, 580, "Costo de los bienes vendidos", "font-weight:500", 1920) +
+             txt(f"{p}-big", "h1 c", 160, 400, "Un indicador financiero que todo Director de Operaciones debería dominar", "font-size:72px", 1600) +
              txt(f"{p}-cd", "b c", 360, 720, "El costo asociado a los productos que la empresa efectivamente vendió durante un periodo.", "font-size:34px", 1200))
     c.layer(c.s("d02"), c.s("d05"), inner)
-    c.a(f"IN('#{p}-ck', {c.s('d02')});POP('#{p}-cg', {c.p('d03', .3)});IN('#{p}-cs', {c.p('d03', .3)});IN('#{p}-ce', {c.p('d03', .7)});IN('#{p}-cd', {c.p('d04', .2)});")
+    c.a(f"IN('#{p}-big', {c.p('d02', .1)}, {{d:.8}});OUT('#{p}-big', {c.s('d03', -.1)});IN('#{p}-ck', {c.s('d03')});POP('#{p}-cg', {c.p('d03', .3)});IN('#{p}-cs', {c.p('d03', .3)});IN('#{p}-ce', {c.p('d03', .7)});IN('#{p}-cd', {c.p('d04', .2)});")
     comp = ["Materia prima", "Mano de obra", "Materiales de empaque", "Energía", "Mantenimiento", "Indirectos de fabricación"]
     inner = txt(f"{p}-mk", "k", 150, 170, "Composición del costo de fabricación")
     for i, s in enumerate(comp):
@@ -627,7 +635,16 @@ def ind5():
               txt(f"{p}-ds", "b", 1360, 540, "Con exactamente las mismas ventas.", "font-size:30px", 380) +
               txt(f"{p}-gx", "s", 150, 800, "Y todavía faltan los gastos administrativos, comerciales y demás gastos operativos.", "font-size:28px", 1600))
     c.layer(c.s("e02"), c.s("e10"), inner)
-    c.a(f"IN('#{p}-ak', {c.p('e02', .6)});IN('#{p}-ar', {c.s('e03')});IN('#{p}-tb,#{p}-h1,#{p}-h2', {c.s('e04')});")
+    fl = ""
+    for i in range(4):
+        fl += pill(f"{p}-fl{i}", [420, 1000][i % 2], 240 + (i // 2) * 100, f'<span class="teal">0{i + 1}</span>&nbsp; {esc(NAMES[i])}', "font-size:30px")
+        fl += txt(f"{p}-fa{i}", "h2 teal c", 0, 440, "↓", "", 1920) if i == 0 else ""
+    fl += (box(f"{p}-fr", 560, 540, 800, 170, f"border-color:{TEAL};background:rgba(0,166,156,.15)") + txt(f"{p}-frn", "num teal", 610, 570, "05", "font-size:100px") +
+           txt(f"{p}-frt", "h1", 780, 585, "Rentabilidad", "font-size:76px") + txt(f"{p}-frs", "b c", 0, 760, "El resultado del negocio", "font-size:34px", 1920))
+    c.layer(c.s("e02"), c.s("e04"), fl, z=2)
+    c.a("".join(f"IN('#{p}-fl{i}', {c.p('e02', .12 + i * .1)});IN('#{p}-fa{i}', {c.p('e02', .5)}, {{y:-20}});" for i in range(4)))
+    c.a(f"POP('#{p}-fr,#{p}-frn,#{p}-frt', {c.p('e02', .8)});IN('#{p}-frs', {c.p('e02', .62)});OUT('{','.join(f'#{p}-fl{i},#{p}-fa{i}' for i in range(4))},#{p}-fr,#{p}-frn,#{p}-frt,#{p}-frs', {c.s('e04', -.45)});")
+    c.a(f"IN('#{p}-ak', {c.s('e04', -.2)});IN('#{p}-ar', {c.s('e04', -.1)});IN('#{p}-tb,#{p}-h1,#{p}-h2', {c.s('e04')});")
     for i, (k, a, b, lid) in enumerate(rows):
         c.a(f"IN('#{p}-r{i},#{p}-rk{i}', {c.s(lid)});IN('#{p}-ra{i}', {c.p(lid, .3)});IN('#{p}-rb{i}', {c.p(lid, .65)});")
     c.a(f"IN('#{p}-db,#{p}-dk', {c.s('e07')});POP('#{p}-dv', {c.s('e08')}, {{from:1.25}});COUNT('#{p}-dv', {c.s('e08')}, 0, 33.3, 1.0, v => '−' + v.toFixed(1) + '%');IN('#{p}-ds', {c.p('e08', .6)});IN('#{p}-gx', {c.p('e09', .2)});")
@@ -753,6 +770,7 @@ def cierre():
     olds = ["¿Por qué disminuyó el OEE?", "¿Por qué incumplimos la meta de productividad?"]
     news = ["¿Qué resultado esperaba el negocio?", "¿Qué resultado obtuvimos?", "¿Qué desviaciones operativas explican la diferencia?", "¿Qué decisiones necesitamos tomar para corregirla?"]
     inner = txt(f"{p}-k", "k", 150, 160, "En tu próxima reunión de resultados")
+    inner += txt(f"{p}-big", "h1 c", 0, 440, "Tu próxima reunión de resultados", "font-size:90px", 1920)
     for i, q in enumerate(olds):
         inner += txt(f"{p}-o{i}", "h3 mut", 150, 230 + i * 70, esc(q), "font-size:34px")
     inner += f'<div id="{p}-os0" class="strike" style="left:150px;top:256px;width:470px;height:4px"></div><div id="{p}-os1" class="strike" style="left:150px;top:326px;width:770px;height:4px"></div>'
@@ -761,7 +779,7 @@ def cierre():
         y = 530 + i * 105
         inner += box(f"{p}-nb{i}", 150, y, 1620, 88) + txt(f"{p}-nn{i}", "h3 teal", 190, y + 20, f"{i + 1}", "font-size:36px") + txt(f"{p}-nt{i}", "h3", 260, y + 20, esc(q), "font-size:36px")
     c.layer(0, c.s("z08"), inner)
-    c.a(f"IN('#{p}-k', {c.p('z01', .2)});IN('#{p}-o0', {c.p('z02', .2)});IN('#{p}-o1', {c.p('z02', .55)});GROW('#{p}-os0,#{p}-os1', {c.e('z02')}, .4, .2);IN('#{p}-cp', {c.s('z03')});")
+    c.a(f"IN('#{p}-big', {c.p('z01', .1)}, {{d:.8}});OUT('#{p}-big', {c.s('z02', -.1)});IN('#{p}-k', {c.s('z02')});IN('#{p}-o0', {c.p('z02', .2)});IN('#{p}-o1', {c.p('z02', .55)});GROW('#{p}-os0,#{p}-os1', {c.e('z02')}, .4, .2);IN('#{p}-cp', {c.s('z03')});")
     c.a("".join(f"IN('#{p}-nb{i},#{p}-nn{i},#{p}-nt{i}', {c.s(f'z0{4 + i}')}, {{x:-30,y:0}});" for i in range(4)))
     inner = (txt(f"{p}-q1", "h2 c", 200, 260, 'La excelencia operacional <span class="mut">no consiste en tener todos los indicadores en verde.</span>', "", 1520) +
              txt(f"{p}-q2", "h2 c", 200, 460, 'Consiste en construir un sistema capaz de <span class="teal">cumplir sus compromisos</span>, <span class="yel">controlar sus riesgos</span> y <span class="ok">generar valor económico</span> de manera sostenible.', "", 1520))
@@ -809,7 +827,7 @@ def build():
     g = built["gancho"]
     hit = g.p("g06", .78)
     audio.append(f'      <audio id="sfx-caida" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="{hit:.2f}" data-duration="{_len(ROOT + "/assets/sfx/impact-bass-1.mp3"):.2f}" data-track-index="4" data-volume="0.4"></audio>')
-    audio.append(f'      <audio id="music" class="clip" src="assets/music/bed.wav" data-start="0" data-duration="{total:.2f}" data-track-index="5" data-volume="1"></audio>')
+    audio.append(f'      <audio id="music" class="clip" src="assets/music/bed.wav" data-start="0" data-duration="{total:.2f}" data-track-index="5" data-volume="0.18"></audio>')
     html = open(f"{ROOT}/tools/index.tpl.html").read()
     html = html.replace("{{TOTAL}}", f"{total:.2f}").replace("{{HOSTS}}", "\n".join(hosts)).replace("{{AUDIO}}", "\n".join(audio))
     open(f"{ROOT}/index.html", "w").write(html)

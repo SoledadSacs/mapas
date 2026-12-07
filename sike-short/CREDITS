@@ -1,0 +1,8 @@
+Short manga · «Los 5 indicadores que todo Director de Operaciones debe dominar» (SIKE)
+- Voz: Kokoro TTS (Apache-2.0), voz ef_dora, la misma del video completo (capítulo gancho).
+- Fuentes: Bangers y Comic Neue (SIL OFL 1.1, assets/fonts/OFL-*.txt); Noto Sans (SIL OFL 1.1).
+- Logos: SIKE, del manual de identidad del cliente.
+- Música: sintetizada para el proyecto (tools/make_music.py del video completo).
+- Efectos: whoosh e impacto del video completo.
+- Regenerar: python3 tools/build_short.py y luego render de HyperFrames.
+  tools/build_corporativo.py es la primera versión (estilo corporativo), sin uso.

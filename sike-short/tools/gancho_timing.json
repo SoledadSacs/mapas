@@ -1,0 +1,50 @@
+{
+ "duration": 45.48,
+ "lines": {
+  "g01": {
+   "start": 0.6,
+   "end": 3.309,
+   "text": "Imagina que llegas a una reunión de resultados."
+  },
+  "g02": {
+   "start": 3.629,
+   "end": 7.542,
+   "text": "Tu gerente de producción te dice que alcanzó un OEE del noventa por ciento."
+  },
+  "g03": {
+   "start": 7.862,
+   "end": 11.771,
+   "text": "Tu equipo de mejora continua reporta que superó la meta de productividad."
+  },
+  "g04": {
+   "start": 12.091,
+   "end": 15.325,
+   "text": "Y mantenimiento te dice que redujo las fallas de los equipos."
+  },
+  "g05": {
+   "start": 15.645,
+   "end": 17.776,
+   "text": "Todos tus indicadores están en verde."
+  },
+  "g06": {
+   "start": 18.096,
+   "end": 25.98,
+   "text": "Pero cuando el director financiero presenta los resultados del mes, descubres que la utilidad bruta de la empresa cayó un treinta y tres por ciento."
+  },
+  "g07": {
+   "start": 26.3,
+   "end": 27.345,
+   "text": "¿Cómo es posible?"
+  },
+  "g08": {
+   "start": 28.015,
+   "end": 33.601,
+   "text": "Porque una cosa es tener procesos eficientes, y otra muy diferente es tener una operación rentable."
+  },
+  "g09": {
+   "start": 33.921,
+   "end": 44.36,
+   "text": "Hoy te voy a enseñar cinco indicadores que te ayudarán a entender cómo piensa un Director de Operaciones y, sobre todo, cómo conecta sus decisiones con el estado de resultados de una empresa."
+  }
+ }
+}

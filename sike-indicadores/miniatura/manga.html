@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:B;src:url(../../sike-short/assets/fonts/bangers-latin-400-normal.woff2)}
+@font-face{font-family:C;font-weight:700;src:url(../../sike-short/assets/fonts/comic-neue-latin-700-normal.woff2)}
+@font-face{font-family:N;font-weight:900;src:url(../assets/fonts/noto-900-latin.woff2)}
+*{margin:0;box-sizing:border-box}
+body{width:1280px;height:720px;overflow:hidden;background:#111;position:relative;font-family:C,sans-serif}
+.p{position:absolute;background:#fff;border:8px solid #111;overflow:hidden}
+.focus{position:absolute;left:50%;top:50%;width:2400px;height:2400px;margin:-1200px 0 0 -1200px;background:repeating-conic-gradient(#111 0 .8deg,transparent .8deg 4deg);-webkit-mask-image:radial-gradient(circle,transparent 14%,#000 32%)}
+.focusr{background:repeating-conic-gradient(#E30613 0 .8deg,transparent .8deg 4deg)}
+.tone{position:absolute;inset:0;background-image:radial-gradient(#111 30%,transparent 33%);background-size:12px 12px;opacity:.2}
+.bang{position:absolute;font-family:B;line-height:.92;color:#fff;-webkit-text-stroke:9px #111;paint-order:stroke fill;text-shadow:9px 9px 0 #111}
+.ball{position:absolute;background:#fff;border:6px solid #111;border-radius:50%;padding:22px 34px;font-weight:700;font-size:44px;text-align:center;line-height:1.05;white-space:nowrap}
+.ball:after{content:'';position:absolute;left:62%;bottom:-44px;border-left:18px solid transparent;border-right:18px solid transparent;border-top:44px solid #111}
+.ball:before{content:'';position:absolute;left:calc(62% + 6px);bottom:-28px;border-left:12px solid transparent;border-right:12px solid transparent;border-top:34px solid #fff;z-index:1}
+.tag{position:absolute;background:#111;color:#fff;font-weight:700;font-size:30px;padding:6px 16px}
+</style></head><body>
+<div class="p" style="left:14px;top:14px;width:470px;height:692px"><div class="tone"></div>
+ <div class="ball" style="left:34px;top:70px">¡Todo<br>en verde!</div>
+ <p class="tag" style="left:30px;top:16px">GERENTES</p>
+ <p style="position:absolute;left:40px;top:300px;font-family:N;font-weight:900;font-size:120px;color:#00A651;line-height:1">90%</p>
+ <p style="position:absolute;left:40px;top:420px;font-family:N;font-weight:900;font-size:90px;color:#00A651;line-height:1">105%</p>
+ <svg viewBox="0 0 200 240" style="position:absolute;left:250px;top:440px;width:230px;height:276px"><circle cx="100" cy="66" r="50" fill="#111"/><path d="M8 240 C10 158 48 126 100 126 C152 126 190 158 192 240 Z" fill="#111"/><path d="M92 132 L108 132 L114 200 L100 222 L86 200 Z" fill="#fff"/></svg>
+</div>
+<div class="p" style="left:498px;top:14px;width:768px;height:692px;border-color:#E30613"><div class="focus focusr"></div>
+ <p class="tag" style="left:30px;top:22px;background:#E30613;font-size:38px">UTILIDAD BRUTA</p>
+ <p class="bang" style="left:10px;top:150px;width:740px;text-align:center;font-size:330px;color:#E30613">−33%</p>
+ <p class="bang" style="left:400px;top:70px;font-size:110px;color:#FFA400;transform:rotate(-10deg)">¡CRASH!</p>
+ <p class="bang" style="left:0;top:520px;width:752px;text-align:center;font-size:96px;color:#fff">¿CÓMO ES POSIBLE?</p>
+</div>
+<img src="../assets/brand/logo-horizontal.png" style="position:absolute;left:30px;top:640px;width:150px;background:#fff;padding:6px 8px;border:4px solid #111">
+</body></html>
